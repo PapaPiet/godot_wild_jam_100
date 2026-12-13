@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dr8f0pvvanmdw"]
 
-[ext_resource type="Script" uid="uid://0res0eyl3xwb" path="res://scripts/entities/player/movement.gd" id="1_8akj5"]
+[ext_resource type="Script" uid="uid://0res0eyl3xwb" path="res://scenes/entities/player/movement.gd" id="1_8akj5"]
 [ext_resource type="SpriteFrames" uid="uid://mcfefqcgqpix" path="res://assets/textures/player/rat_tail.aseprite" id="1_bjvvg"]
 [ext_resource type="SpriteFrames" uid="uid://di2plq876tou1" path="res://assets/textures/player/rat_legs.aseprite" id="2_8akj5"]
 [ext_resource type="SpriteFrames" uid="uid://cjo47vvhivimb" path="res://assets/textures/player/rat_torso.aseprite" id="3_bj7e2"]
