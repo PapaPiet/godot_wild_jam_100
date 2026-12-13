@@ -1,6 +1,6 @@
 extends CharacterBody2D
 
-var speed = 100.0
+var speed = 63.0
 var sprint_factor = 2.2
 
 func _physics_process(_delta: float) -> void:
@@ -13,4 +13,3 @@ func _physics_process(_delta: float) -> void:
 	velocity = direction * current_speed
 
 	move_and_slide()
-	
