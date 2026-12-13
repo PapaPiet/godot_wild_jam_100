@@ -7,7 +7,7 @@ func _physics_process(_delta: float) -> void:
 	var direction := Input.get_vector("ui_left", "ui_right", "ui_up", "ui_down")
 
 	var current_speed = speed
-	if Input.is_action_pressed("sprint"):
+	if Input.is_action_pressed("ui_sprint"):
 		current_speed = speed * sprint_factor
 
 	velocity = direction * current_speed
