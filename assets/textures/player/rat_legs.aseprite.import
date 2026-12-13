@@ -3,12 +3,11 @@
 importer="aseprite_wizard.plugin.spriteframes"
 type="SpriteFrames"
 uid="uid://di2plq876tou1"
-path="res://.godot/imported/rat_legs.aseprite-38dfdb651575eadb8865b05f059f8f3a.res"
+valid=false
 
 [deps]
 
 source_file="res://assets/textures/player/rat_legs.aseprite"
-dest_files=["res://.godot/imported/rat_legs.aseprite-38dfdb651575eadb8865b05f059f8f3a.res"]
 
 [params]
 
