@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://dr8f0pvvanmdw"]
+
+[ext_resource type="Texture2D" uid="uid://kc4wphffejkg" path="res://assets/textures/placeholder.png" id="1_1hmtu"]
+[ext_resource type="Script" uid="uid://c2eli020umtle" path="res://scenes/entities/player/player.gd" id="1_635qg"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_635qg"]
+atlas = ExtResource("1_1hmtu")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yel1f"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_635qg")
+}],
+"loop": 1,
+"name": &"placeholder",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_58kc7"]
+size = Vector2(60, 30)
+
+[node name="Player" type="CharacterBody2D" unique_id=191382005]
+script = ExtResource("1_635qg")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1948840772]
+sprite_frames = SubResource("SpriteFrames_yel1f")
+animation = &"placeholder"
+autoplay = "placeholder"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=713184566]
+position = Vector2(0, 1)
+shape = SubResource("RectangleShape2D_58kc7")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=749527486]
