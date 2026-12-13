@@ -1,7 +1,6 @@
 extends CharacterBody2D
 
 @export var speed := 120.0
-@export var head_max_angle := 0.35 #radiant how far the head can rotate
 
 @onready var head: AnimatedSprite2D = $body/upper/head
 @onready var parts: Array[AnimatedSprite2D] = [
@@ -13,6 +12,7 @@ extends CharacterBody2D
 @onready var blink_timer: Timer = $blink_timer
 @onready var legs: AnimatedSprite2D = $body/legs
 @onready var upper: Node2D = $body/upper
+@onready var aim: Node = $aim
 
 const BOB := {
 	"idle": [0, 0, 1, 1],
@@ -34,6 +34,7 @@ func _ready() -> void:
 	head.sprite_frames.set_animation_loop("blink_right", false)
 	head.sprite_frames.set_animation_loop("blink_left", false)
 	legs.frame_changed.connect(_on_legs_frame_changed)
+	aim.facing_changed.connect(_on_facing_changed)
 	
 func _physics_process(delta: float) -> void:
 	# movement
@@ -41,18 +42,9 @@ func _physics_process(delta: float) -> void:
 	velocity = input * speed
 	move_and_slide()
 	
-	# mouse position & view angle
-	var mouse := get_global_mouse_position()
-	var new_facing := "right" if mouse.x >= global_position.x else "left"
-	if new_facing != facing:
-		facing = new_facing
-		_mirror_parts()
-	
 	# animation
 	var state := "walk" if velocity.length() > 1.0 else "idle"
 	_play_all(state + "_" + facing)
-	
-	_aim_head(mouse)
 
 func _play_all(anim: String) -> void:
 	if anim == current_anim:
@@ -69,13 +61,6 @@ func _mirror_parts() -> void:
 		p.position.x = base_x[p] * _sign
 		p.offset.x = base_offset_x[p] * _sign
 
-func _aim_head(mouse: Vector2) -> void:
-	var dir := mouse - head.global_position
-	if facing == "left":
-		dir.x = -dir.x
-	var angle := clampf(dir.angle(), -head_max_angle, head_max_angle)
-	head.rotation = angle if facing == "right" else -angle
-
 func _blink() -> void:
 	head.play("blink_" + facing)
 
@@ -89,3 +74,7 @@ func _on_legs_frame_changed() -> void:
 	var state := legs.animation.get_slice("_", 0)  # "idle_right" gives "idle"
 	if BOB.has(state):
 		upper.position.y = BOB[state][legs.frame]
+
+func _on_facing_changed(new_facing: String) -> void:
+	facing = new_facing
+	_mirror_parts()
