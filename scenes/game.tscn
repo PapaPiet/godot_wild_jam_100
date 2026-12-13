@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://6kddadmhu14t"]
+
+[ext_resource type="Script" uid="uid://ftmyvdrogky3" path="res://scripts/player.gd" id="1_uwrxv"]
+[ext_resource type="Texture2D" uid="uid://rggigwlxk26h" path="res://assets/textures/test_generic.png" id="2_yqjtg"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lnu2h"]
+atlas = ExtResource("2_yqjtg")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lbhrr"]
+atlas = ExtResource("2_yqjtg")
+region = Rect2(288, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_lbhrr"]
+animations = [{
+"frames": [{
+"duration": 6.0,
+"texture": SubResource("AtlasTexture_lnu2h")
+}, {
+"duration": 1.1,
+"texture": SubResource("AtlasTexture_lbhrr")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_iywne"]
+radius = 6.0
+height = 20.0
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_yqjtg"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_8fjyr"]
+
+[node name="game" type="Node2D" unique_id=1416421078]
+
+[node name="player" type="CharacterBody2D" parent="." unique_id=17935179]
+script = ExtResource("1_uwrxv")
+
+[node name="playerAnimated" type="AnimatedSprite2D" parent="player" unique_id=866491156]
+sprite_frames = SubResource("SpriteFrames_lbhrr")
+animation = &"idle"
+autoplay = "idle"
+frame_progress = 0.4461282
+
+[node name="playerCollision" type="CollisionShape2D" parent="player" unique_id=1463906251]
+position = Vector2(-2, 5)
+shape = SubResource("CapsuleShape2D_iywne")
+disabled = true
+
+[node name="playerCam" type="Camera2D" parent="player" unique_id=1603154161]
+position = Vector2(-2, 4)
+zoom = Vector2(3, 3)
+
+[node name="player2" type="CharacterBody2D" parent="." unique_id=16978039]
+
+[node name="playerAnimated" type="AnimatedSprite2D" parent="player2" unique_id=146211213]
+position = Vector2(44, 26)
+sprite_frames = SubResource("SpriteFrames_lbhrr")
+animation = &"idle"
+autoplay = "idle"
+frame_progress = 0.4461282
+
+[node name="playerCollision2" type="CollisionShape2D" parent="player2" unique_id=2087500356]
+position = Vector2(42, 31)
+shape = SubResource("CapsuleShape2D_iywne")
+disabled = true
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=2116361440]
+modulate = Color(1, 0.040183842, 0, 1)
+position = Vector2(-1, 89)
+physics_material_override = SubResource("PhysicsMaterial_yqjtg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=403772888]
+position = Vector2(1, -37)
+shape = SubResource("WorldBoundaryShape2D_8fjyr")
