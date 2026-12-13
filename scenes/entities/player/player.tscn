@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://dr8f0pvvanmdw"]
+
+[ext_resource type="Script" uid="uid://0res0eyl3xwb" path="res://scenes/entities/player/movement.gd" id="1_8akj5"]
+[ext_resource type="SpriteFrames" uid="uid://mcfefqcgqpix" path="res://assets/textures/player/rat_tail.aseprite" id="1_bjvvg"]
+[ext_resource type="SpriteFrames" uid="uid://di2plq876tou1" path="res://assets/textures/player/rat_legs.aseprite" id="2_8akj5"]
+[ext_resource type="SpriteFrames" uid="uid://cjo47vvhivimb" path="res://assets/textures/player/rat_torso.aseprite" id="3_bj7e2"]
+[ext_resource type="SpriteFrames" uid="uid://b618dqggpw176" path="res://assets/textures/player/rat_head.aseprite" id="4_1murt"]
+[ext_resource type="Texture2D" uid="uid://b3f5fdp8ow4dt" path="res://assets/textures/player/rat_side.png" id="5_5sj0x"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ovg4i"]
+size = Vector2(103, 121)
+
+[node name="player" type="CharacterBody2D" unique_id=1014712633]
+script = ExtResource("1_8akj5")
+
+[node name="col" type="CollisionShape2D" parent="." unique_id=1146320421]
+position = Vector2(-11.5, 3.5)
+shape = SubResource("RectangleShape2D_ovg4i")
+
+[node name="body" type="Node2D" parent="." unique_id=117626307]
+
+[node name="upper" type="Node2D" parent="body" unique_id=858880547]
+
+[node name="head" type="AnimatedSprite2D" parent="body/upper" unique_id=1977102381]
+z_index = 1
+position = Vector2(8, -31)
+sprite_frames = ExtResource("4_1murt")
+animation = &"idle_right"
+offset = Vector2(14, -9)
+
+[node name="torso" type="AnimatedSprite2D" parent="body/upper" unique_id=981298586]
+position = Vector2(-22, -21)
+sprite_frames = ExtResource("3_bj7e2")
+animation = &"idle_right"
+
+[node name="tail" type="AnimatedSprite2D" parent="body/upper" unique_id=1932371267]
+position = Vector2(-42, 19)
+sprite_frames = ExtResource("1_bjvvg")
+animation = &"idle_right"
+
+[node name="legs" type="AnimatedSprite2D" parent="body" unique_id=263574210]
+position = Vector2(6, 32)
+sprite_frames = ExtResource("2_8akj5")
+animation = &"idle_right"
+
+[node name="temp_body" type="Sprite2D" parent="body" unique_id=498957698]
+visible = false
+z_index = -1
+texture = ExtResource("5_5sj0x")
+
+[node name="blink_timer" type="Timer" parent="." unique_id=1691137854]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[node name="temp_camera" type="Camera2D" parent="." unique_id=933848270]
