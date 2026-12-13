@@ -12,7 +12,7 @@
 [ext_resource type="Script" uid="uid://c374d7q021n8k" path="res://scenes/entities/player/shoot.gd" id="10_ovg4i"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ovg4i"]
-size = Vector2(103, 121)
+size = Vector2(65, 121)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_n0ud2"]
 atlas = ExtResource("2_5sj0x")
@@ -1646,7 +1646,7 @@ animations = [{
 script = ExtResource("1_8akj5")
 
 [node name="col" type="CollisionShape2D" parent="." unique_id=1146320421]
-position = Vector2(-11.5, 3.5)
+position = Vector2(6.5, 3.5)
 shape = SubResource("RectangleShape2D_ovg4i")
 
 [node name="body" type="Node2D" parent="." unique_id=117626307]
