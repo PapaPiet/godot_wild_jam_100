@@ -1,15 +1,6 @@
 [gd_scene format=3 uid="uid://oq6wac4n5s2d"]
 
 [ext_resource type="Script" uid="uid://cel31kora164m" path="res://scripts/main.gd" id="1_o5qli"]
-[ext_resource type="PackedScene" uid="uid://dnmriutl65a5k" path="res://scenes/entities/player.tscn" id="2_0wfyh"]
-[ext_resource type="Texture2D" uid="uid://cn1bo55vxqos3" path="res://assets/images/istockphoto-1799972932-2048x2048.jpg" id="2_sugp2"]
 
 [node name="game" type="Node2D" unique_id=1320151514]
 script = ExtResource("1_o5qli")
-
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1901287856]
-position = Vector2(13, -480)
-texture = ExtResource("2_sugp2")
-
-[node name="Player" parent="." unique_id=1309136362 instance=ExtResource("2_0wfyh")]
-position = Vector2(3, 64)
