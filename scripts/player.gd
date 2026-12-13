@@ -11,5 +11,6 @@ func _physics_process(_delta: float) -> void:
 		current_speed = speed * sprint_factor
 
 	velocity = direction * current_speed
-	
+
 	move_and_slide()
+	
