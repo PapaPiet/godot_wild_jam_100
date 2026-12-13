@@ -11,6 +11,7 @@ config_version=5
 [application]
 
 config/name="godot_wild_jam_100"
+run/main_scene="uid://oq6wac4n5s2d"
 config/features=PackedStringArray("4.8", "Forward Plus")
 config/icon="res://icon.svg"
 
@@ -23,6 +24,30 @@ window/stretch/aspect="expand"
 
 common/auto_focus_strategy=1
 
+[input]
+
+ui_toggle_fullscreen={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,
+"resource_local_to_scene": false,
+"resource_name": "",
+"device": -1,
+"window_id": 0,
+"alt_pressed": false,
+"shift_pressed": false,
+"ctrl_pressed": false,
+"meta_pressed": false,
+"pressed": false,
+"keycode": 4194342,
+"physical_keycode": 0,
+"key_label": 0,
+"unicode": 0,
+"location": 0,
+"echo": false,
+"script": null
+)]
+}
+
 [input_devices]
 
 joypads/ignore_joypad_on_unfocused_application=true
@@ -33,5 +58,6 @@ joypads/ignore_joypad_on_unfocused_application=true
 
 [rendering]
 
+textures/canvas_textures/default_texture_filter=0
 rendering_device/driver.windows="d3d12"
 lights_and_shadows/multi_bounce_occlusion/enabled=true
