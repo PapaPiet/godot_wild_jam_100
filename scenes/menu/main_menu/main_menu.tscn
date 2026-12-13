@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://b5d1lc2livis2"]
+
+[ext_resource type="Script" uid="uid://df0ttyd7lu587" path="res://scripts/menu/main_menu/main_menu.gd" id="1_r72xf"]
+
+[node name="main_menu" type="Control" unique_id=1340640783]
+texture_filter = 1
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_r72xf")
+
+[node name="play_button" type="Button" parent="." unique_id=968166881]
+layout_mode = 0
+offset_left = 469.0
+offset_top = 185.0
+offset_right = 775.0
+offset_bottom = 256.0
+tooltip_text = "Play"
+metadata/_edit_use_anchors_ = true
+
+[node name="exit_button" type="Button" parent="." unique_id=970209511]
+layout_mode = 1
+anchors_preset = -1
+offset_left = 529.0
+offset_top = 546.0
+offset_right = 714.0
+offset_bottom = 617.0
+text = "Exit to Desktop
+"
+
+[node name="settings_button" type="Button" parent="." unique_id=14126749]
+layout_mode = 1
+anchors_preset = -1
+offset_left = 469.0
+offset_top = 283.0
+offset_right = 775.0
+offset_bottom = 354.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Settings"
