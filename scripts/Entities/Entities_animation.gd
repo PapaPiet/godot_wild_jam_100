@@ -1,6 +1,7 @@
 @abstract class_name Entities_animation
 extends Node
 
+# Sprite valiables
 var parts: Dictionary [String, AnimatedSprite2D]
 var facing: String = "right"
 var current_anim: String = ""
@@ -20,16 +21,17 @@ func mirror_parts() -> void:
 		p.position.x = base_x[p] * _sign
 		p.offset.x = base_offset_x[p] * _sign
 
+# Sprite mirror on change 
 func on_facing_changed(new_facing: String) -> void:
 	facing = new_facing
 	mirror_parts()
 
 func setup(parts: Dictionary [String, AnimatedSprite2D]) -> void:
 	self.parts = parts
-	# Takes all elements from parts (AnimatedSprite2D) and defines they're position
+	# Saves the start position, so that mirror_parts can use it
 	for p in parts.values():
 		base_x[p] = p.position.x
 		base_offset_x[p] = p.offset.x
-	
+
 func update_animation(state: String) -> void:
 	play_all(state + "_" + facing)

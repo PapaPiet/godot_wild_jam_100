@@ -1,10 +1,12 @@
 extends Entities_animation
 
+# BOB is used for the walking animation, so that the Body is always on its legs
 const BOB := {
 	"idle": [0, 0, 1, 1],
 	"walk": [0, 1, 0, -1, 0, 1, 0, -1]
 }
 
+# Sprite valiables
 var head: AnimatedSprite2D
 var legs: AnimatedSprite2D
 
@@ -25,6 +27,7 @@ func _on_legs_frame_changed() -> void:
 	if BOB.has(state):
 		upper.position.y = BOB[state][legs.frame]
 
+# Setup where the Sprits are saved and the animations are started
 func setup(parts: Dictionary [String, AnimatedSprite2D]) -> void:
 	super(parts)
 	head = parts["head"]
