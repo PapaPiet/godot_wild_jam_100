@@ -18,14 +18,14 @@ func _ready() -> void:
 	
 func spawn_enemy() -> void:
 	var enemy: Node2D = enemies.pick_random().instantiate() # Picks random enemy from the enemies list
-	var position: Node2D = spawns.get_children().pick_random() # Picks a random Spawn from the Markers so far
+	var position: Node2D = spawns.get_children().pick_random() # Picks a random Spawn from all Markers so far
 	get_parent().add_child(enemy) # Adds the enemy to the mains scene lol
 	enemy.global_position = position.global_position # Sets enemy to the spawn location wow
 	print("Spawned Enemy") # Just a dumb test if it spawns all enemies
 	
 func next_wave() -> void: 
 	wave += 1 # Wave + 1 Math
-	enemies_left = 4 # enemies that spawn are 4 because we only have 4 markers so far
+	enemies_left = 5 # enemies that spawn are 4 because we only have 4 markers so far
 	print("Wave", wave) # just prints at what fucking wave we on
 	
 	for i in enemies_left: # just spawns all the enemies that are in enemies_left
