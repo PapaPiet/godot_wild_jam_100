@@ -1,6 +1,6 @@
-[gd_scene format=3 uid="uid://dr8f0pvvanmdw"]
+[gd_scene format=3 uid="uid://crr6kv2y28x50"]
 
-[ext_resource type="Script" uid="uid://0res0eyl3xwb" path="res://scenes/entities/player/movement.gd" id="1_8akj5"]
+[ext_resource type="Script" uid="uid://0res0eyl3xwb" path="res://scenes/entities/player/player.gd" id="1_8akj5"]
 [ext_resource type="Texture2D" uid="uid://b8ifv2wtyraco" path="res://assets/textures/player/head.png" id="2_5sj0x"]
 [ext_resource type="Texture2D" uid="uid://058ipp6mg45q" path="res://assets/textures/player/torso.png" id="3_5sj0x"]
 [ext_resource type="Texture2D" uid="uid://bwnnaan8whof4" path="res://assets/textures/player/tail.png" id="4_5sj0x"]
@@ -1642,8 +1642,12 @@ animations = [{
 "speed": 10.0
 }]
 
-[node name="player" type="CharacterBody2D" unique_id=1014712633]
+[node name="player" type="CharacterBody2D" unique_id=1014712633 node_paths=PackedStringArray("parts")]
 script = ExtResource("1_8akj5")
+entity_name = "player"
+description = "The player"
+speed = 120
+parts = [NodePath("body/upper/head"), NodePath("body/upper/torso"), NodePath("body/upper/tail"), NodePath("body/upper/shoulder/weapon_front"), NodePath("body/upper/shoulder/weapon_back"), NodePath("body/legs")]
 
 [node name="col" type="CollisionShape2D" parent="." unique_id=1146320421]
 position = Vector2(-11.5, 3.5)

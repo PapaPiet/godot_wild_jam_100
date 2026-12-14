@@ -1,18 +1,18 @@
-extends CharacterBody2D
+extends Entity
 
-@export var speed := 120.0
+# inherited from Entity.parts
+@onready var head: AnimatedSprite2D = parts[parts.find("head")]
+@onready var torso: AnimatedSprite2D = parts[parts.find("torso")]
+@onready var tail: AnimatedSprite2D = parts[parts.find("tail")]
+@onready var weapon_front: AnimatedSprite2D = parts[parts.find("weapon_front")]
+@onready var weapon_back: AnimatedSprite2D = parts[parts.find("weapon_back")]
+@onready var legs: AnimatedSprite2D = parts[parts.find("legs")]
 
-@onready var head: AnimatedSprite2D = $body/upper/head
-@onready var parts: Array[AnimatedSprite2D] = [
-	$body/upper/tail,
-	$body/legs,
-	$body/upper/torso,
-	$body/upper/head
-]
-@onready var blink_timer: Timer = $blink_timer
-@onready var legs: AnimatedSprite2D = $body/legs
+#player specific
 @onready var upper: Node2D = $body/upper
 @onready var aim: Node = $aim
+@onready var blink_timer: Timer = $blink_timer
+
 
 const BOB := {
 	"idle": [0, 0, 1, 1],
@@ -30,17 +30,16 @@ func _ready() -> void:
 		base_offset_x[p] = p.offset.x
 	blink_timer.timeout.connect(_blink)
 	head.animation_finished.connect(_on_head_finished)
-	blink_timer.start(randf_range(2.0, 5.0))
-	head.sprite_frames.set_animation_loop("blink_right", false)
-	head.sprite_frames.set_animation_loop("blink_left", false)
-	legs.frame_changed.connect(_on_legs_frame_changed)
-	aim.facing_changed.connect(_on_facing_changed)
+	#blink_timer.start(randf_range(2.0, 5.0))
+	#head.sprite_frames.set_animation_loop("blink_right", false)
+	#head.sprite_frames.set_animation_loop("blink_left", false)
+	#legs.frame_changed.connect(_on_legs_frame_changed)
+	#aim.facing_changed.connect(_on_facing_changed)
 	
 func _physics_process(delta: float) -> void:
-	# movement
-	var input := Input.get_vector("move_left", "move_right", "move_up", "move_down")
-	velocity = input * speed
-	move_and_slide()
+	# movement func from Entity
+	var input: Vector2 = Input.get_vector("move_left", "move_right", "move_up", "move_down")
+	move(input) # inherited from Entity
 	
 	# animation
 	var state := "walk" if velocity.length() > 1.0 else "idle"

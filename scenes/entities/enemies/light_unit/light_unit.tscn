@@ -21,11 +21,15 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_txudq"]
 size = Vector2(62, 31)
 
-[node name="LightUnit" type="CharacterBody2D" unique_id=923311228]
+[node name="LightUnit" type="CharacterBody2D" unique_id=923311228 node_paths=PackedStringArray("parts")]
 script = ExtResource("1_i1qhl")
-health = 100
+entity_name = "Drone"
+description = "The drone ist a light unit that tracks the player and deals low demage"
+health = 10.0
+speed = 200
+parts = [NodePath("bodyPlaceholder")]
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1247173579]
+[node name="bodyPlaceholder" type="AnimatedSprite2D" parent="." unique_id=1247173579]
 sprite_frames = SubResource("SpriteFrames_t1hgd")
 animation = &"placeholder"
 autoplay = "placeholder"

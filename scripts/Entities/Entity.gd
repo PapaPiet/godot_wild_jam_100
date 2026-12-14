@@ -1,0 +1,16 @@
+@abstract class_name Entity
+extends CharacterBody2D
+
+@export var entity_name: String
+@export var description: String
+@export var health: float = 100
+@export var speed: int = 100
+@export var boni: Array[String]
+@export var parts: Array[AnimatedSprite2D]
+
+func move(input: Vector2):
+	# move needs velocity * speed to move the 2D Object. 
+	# Example 2D velocity = (0.0, 0.0) movement with WASD W = (0.0, -1.0) A = (-1.0, 0.0) S = (1.0, 0.0) D = (1.0, 0.0)
+	# function move_and_slide() automaticly takes velocity and moves the CharecterBody2D according to the velocity vector
+	velocity = input * speed # Velocity type Vector2
+	move_and_slide()
