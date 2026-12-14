@@ -1662,6 +1662,7 @@ shape = SubResource("RectangleShape2D_ovg4i")
 [node name="body" type="Node2D" parent="." unique_id=117626307]
 
 [node name="player_camera" type="Camera2D" parent="body" unique_id=933848270]
+zoom = Vector2(0.2, 0.2)
 
 [node name="upper" type="Node2D" parent="body" unique_id=858880547]
 
@@ -1670,7 +1671,6 @@ z_index = 1
 texture_filter = 1
 position = Vector2(8, -31)
 sprite_frames = SubResource("SpriteFrames_unuls")
-animation = &"walk_right"
 animation = &"blink_right"
 offset = Vector2(14, -9)
 metadata/_aseprite_wizard_interface_config_ = {
