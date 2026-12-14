@@ -1,0 +1,64 @@
+[gd_scene format=4 uid="uid://bru3hfbgnfxio"]
+
+[ext_resource type="Shader" uid="uid://bj5yvph0byp8j" path="res://shader/enviroment/ground.gdshader" id="1_4ooow"]
+[ext_resource type="Texture2D" uid="uid://by3l5uvtaf2dt" path="res://assets/textures/environment/welt/schnee.png" id="2_mpghw"]
+[ext_resource type="Texture2D" uid="uid://dbeh0fm314oip" path="res://assets/textures/environment/welt/rand.png" id="3_iq620"]
+[ext_resource type="TileSet" uid="uid://dm764ccu1vjxa" path="res://assets/textures/environment/environment.tres" id="4_3kh8m"]
+[ext_resource type="Texture2D" uid="uid://b0hbgwu76m7m6" path="res://assets/textures/environment/welt/schlamm.png" id="7_y0g2d"]
+[ext_resource type="Shader" uid="uid://byomapqdacgbb" path="res://shader/enviroment/height.gdshader" id="8_2ubv2"]
+[ext_resource type="Texture2D" uid="uid://3cu6e3utwijb" path="res://assets/textures/environment/welt/wand_erde.png" id="9_hii2a"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_upntl"]
+shader = ExtResource("1_4ooow")
+shader_parameter/_texture = ExtResource("7_y0g2d")
+shader_parameter/edge = ExtResource("3_iq620")
+shader_parameter/soft = 0.12
+shader_parameter/wavy = 0.5
+shader_parameter/steps = 4.0
+shader_parameter/heigt = 0.0
+shader_parameter/bright = 0.003
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ld05k"]
+shader = ExtResource("1_4ooow")
+shader_parameter/_texture = ExtResource("2_mpghw")
+shader_parameter/edge = ExtResource("3_iq620")
+shader_parameter/soft = 0.12
+shader_parameter/wavy = 0.5
+shader_parameter/steps = 4.0
+shader_parameter/heigt = 0.0
+shader_parameter/bright = 0.003
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_d5300"]
+shader = ExtResource("8_2ubv2")
+shader_parameter/top_tex = ExtResource("2_mpghw")
+shader_parameter/wall_tex = ExtResource("9_hii2a")
+shader_parameter/noise_tex = ExtResource("3_iq620")
+shader_parameter/step_px = 32.0
+shader_parameter/height = 32.0
+shader_parameter/lip = 1.0
+shader_parameter/brighten = 0.003
+shader_parameter/slope_light = 0.75
+shader_parameter/shadow = Color(0.74, 0.81, 0.95, 1)
+shader_parameter/outline = Color(0.16, 0.18, 0.27, 0.4)
+shader_parameter/edge_bright = 1.1
+
+[node name="first_level" type="Node2D" unique_id=810979550]
+y_sort_enabled = true
+
+[node name="mud" type="TileMapLayer" parent="." unique_id=1111735020]
+material = SubResource("ShaderMaterial_upntl")
+tile_map_data = PackedByteArray("AAAFAAMAAAADAAMAAAAGAAIAAAADAAMAAAAGAAEAAAADAAMAAAAGAAAAAAADAAMAAAAGAAMAAAADAAMAAAAGAAQAAAADAAMAAAAHAAQAAAADAAMAAAAHAAMAAAADAAMAAAAHAAIAAAADAAMAAAAHAAEAAAADAAMAAAAHAAAAAAADAAMAAAAFAAIAAAACAAMAAAAEAAMAAAACAAMAAAA=")
+tile_set = ExtResource("4_3kh8m")
+
+[node name="snow" type="TileMapLayer" parent="." unique_id=2051112964]
+material = SubResource("ShaderMaterial_ld05k")
+tile_map_data = PackedByteArray("AAAAAAAAAAADAAMAAAABAAAAAAADAAMAAAACAAAAAAADAAMAAAADAAAAAAADAAMAAAAEAAAAAAADAAMAAAAFAAAAAAADAAMAAAAAAAEAAAADAAMAAAABAAEAAAADAAMAAAACAAEAAAADAAMAAAADAAEAAAADAAMAAAAEAAEAAAADAAMAAAAFAAEAAAADAAMAAAAFAAIAAAADAAMAAAAEAAIAAAADAAMAAAADAAIAAAADAAMAAAACAAIAAAADAAMAAAABAAIAAAADAAMAAAAAAAIAAAADAAMAAAD//wIAAAADAAMAAAAAAAMAAAADAAMAAAABAAMAAAADAAMAAAACAAMAAAADAAMAAAADAAMAAAADAAMAAAAEAAMAAAADAAMAAAAEAP//AAADAAMAAAADAP//AAADAAMAAAACAP//AAADAAMAAAAAAP//AAADAAMAAAABAP//AAADAAMAAAABAP7/AAADAAMAAAACAP7/AAADAAMAAAAFAAMAAAADAAIAAAAGAAAAAAABAAAAAAAGAAIAAAAAAAIAAAAHAAAAAAADAAIAAAA=")
+tile_set = ExtResource("4_3kh8m")
+
+[node name="level_1" type="TileMapLayer" parent="." unique_id=395077191]
+y_sort_enabled = true
+material = SubResource("ShaderMaterial_d5300")
+position = Vector2(0, -32)
+tile_map_data = PackedByteArray("AAAIAAAAAAADAAMAAAAHAAAAAAADAAMAAAAGAAAAAAADAAMAAAAGAP//AAADAAMAAAAHAP//AAADAAMAAAAIAP//AAADAAMAAAAFAP//AAADAAMAAAAEAP//AAADAAMAAAADAP//AAADAAMAAAAGAP7/AQAEAAYAAAAEAP3/AQAEAAYAAAADAP3/AQAEAAYAAAD//wEAAQAIAAYAAAD//wIAAQACAAYAAAD//wMAAQACAAYAAAAAAAEAAQACAAAAAAAAAAAAAQACAAYAAAAAAP//AQACAAYAAAAAAP7/AQACAAYAAAAAAP3/AQACAAYAAAD//wQAAQACAAYAAAAAAAYAAQACAAYAAAD//wUAAQACAAYAAAD///3/AQAIAAgAAAD///7/AQAIAAgAAAD/////AQAIAAgAAAD//wAAAQAIAAgAAAD+//3/AQAIAAgAAAD+//7/AQAIAAgAAAD+////AQAIAAgAAAD+/wAAAQAIAAgAAAD+/wEAAQAIAAgAAAD+/wIAAQAIAAgAAAD+/wMAAQAIAAgAAAD+/wQAAQAIAAgAAAD+/wUAAQAIAAgAAAD//wYAAQAIAAgAAAD+/wYAAQAIAAgAAAD9//3/AQAIAAgAAAD8//3/AQAIAAgAAAD7//3/AQAIAAgAAAD6//3/AQAIAAgAAAD5//3/AQAIAAgAAAD5//7/AQAIAAgAAAD5////AQAIAAgAAAD6////AQAIAAgAAAD7////AQAIAAgAAAD7//7/AQAIAAgAAAD8////AQAIAAgAAAD9////AQAIAAgAAAD9//7/AQAIAAgAAAD8//7/AQAIAAgAAAD6//7/AQAIAAgAAAD7/wAAAQAIAAgAAAD6/wAAAQAIAAgAAAD6/wEAAQAIAAgAAAD5/wEAAQAIAAgAAAD5/wAAAQAIAAgAAAD7/wEAAQAIAAgAAAD8/wEAAQAIAAgAAAD9/wEAAQAIAAgAAAD9/wAAAQAIAAgAAAD9/wIAAQAIAAgAAAD8/wIAAQAIAAgAAAD8/wAAAQAIAAgAAAD9/wMAAQAIAAgAAAD8/wMAAQAIAAgAAAD8/wQAAQAIAAgAAAD8/wUAAQAIAAgAAAD9/wUAAQAIAAgAAAD9/wYAAQAIAAgAAAD9/wQAAQAIAAgAAAD7/wUAAQAIAAgAAAD7/wYAAQAIAAgAAAD8/wYAAQAIAAgAAAD6/wUAAQAIAAgAAAD5/wUAAQAIAAgAAAD6/wYAAQAIAAgAAAD5/wYAAQAIAAgAAAD5/wQAAQAIAAgAAAD5/wMAAQAIAAgAAAD5/wIAAQAIAAgAAAD6/wQAAQAIAAgAAAD6/wMAAQAIAAgAAAD6/wIAAQAIAAgAAAD7/wMAAQAIAAgAAAD7/wQAAQAIAAgAAAD7/wIAAQAIAAgAAAA=")
+tile_set = ExtResource("4_3kh8m")
+y_sort_origin = 34
