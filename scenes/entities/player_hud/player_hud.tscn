@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://cmedonicjakao"]
+
+[ext_resource type="PackedScene" uid="uid://cutoim8e8agfi" path="res://scenes/entities/health_bar/health_bar.tscn" id="1_ub70y"]
+
+[node name="PlayerHud" type="CanvasLayer" unique_id=925786899]
+process_mode = 3
+
+[node name="HealthBar" parent="." unique_id=1362988974 instance=ExtResource("1_ub70y")]
