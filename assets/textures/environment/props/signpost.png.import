@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bbir6erpaxa55"
-path="res://.godot/imported/wegweiser.png-3f2b292bb60097daf6a7d63ff6390e1c.ctex"
+path="res://.godot/imported/signpost.png-2f764dedf3fc9ed64a80a0ca0bef7f8a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/environment/props/wegweiser.png"
-dest_files=["res://.godot/imported/wegweiser.png-3f2b292bb60097daf6a7d63ff6390e1c.ctex"]
+source_file="res://assets/textures/environment/props/signpost.png"
+dest_files=["res://.godot/imported/signpost.png-2f764dedf3fc9ed64a80a0ca0bef7f8a.ctex"]
 
 [params]
 

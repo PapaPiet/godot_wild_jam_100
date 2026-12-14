@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b03h2tdii2de1"
-path="res://.godot/imported/pappel.png-c06f12c868efa3eec7e5b6d01a168ab9.ctex"
+path="res://.godot/imported/poplar.png-efe4bd7d4bb4cfcf4e1938ed29dced7a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/environment/props/pappel.png"
-dest_files=["res://.godot/imported/pappel.png-c06f12c868efa3eec7e5b6d01a168ab9.ctex"]
+source_file="res://assets/textures/environment/props/poplar.png"
+dest_files=["res://.godot/imported/poplar.png-efe4bd7d4bb4cfcf4e1938ed29dced7a.ctex"]
 
 [params]
 

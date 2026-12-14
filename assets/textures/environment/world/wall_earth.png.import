@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://3cu6e3utwijb"
-path="res://.godot/imported/wand_erde.png-db633936531829296cdf088ade7c427e.ctex"
+path="res://.godot/imported/wall_earth.png-4ec7f6b1d3b99954368c385bc158af31.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/environment/welt/wand_erde.png"
-dest_files=["res://.godot/imported/wand_erde.png-db633936531829296cdf088ade7c427e.ctex"]
+source_file="res://assets/textures/environment/world/wall_earth.png"
+dest_files=["res://.godot/imported/wall_earth.png-4ec7f6b1d3b99954368c385bc158af31.ctex"]
 
 [params]
 

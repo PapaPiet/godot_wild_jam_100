@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b6lpnl1aydbrm"
-path="res://.godot/imported/scheune.png-31124185df44962fcdf32dccfbc83f0e.ctex"
+path="res://.godot/imported/barn.png-715fc9a00144363f6f8d01a4cb85dff6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/environment/props/scheune.png"
-dest_files=["res://.godot/imported/scheune.png-31124185df44962fcdf32dccfbc83f0e.ctex"]
+source_file="res://assets/textures/environment/props/barn.png"
+dest_files=["res://.godot/imported/barn.png-715fc9a00144363f6f8d01a4cb85dff6.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b8pskf1u71hmt"
-path="res://.godot/imported/zaun.png-5070be768f2c43fb516bf79fe23633fb.ctex"
+path="res://.godot/imported/fence.png-fbdbcd1c44d84ff36ad00baff4babf81.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/environment/props/zaun.png"
-dest_files=["res://.godot/imported/zaun.png-5070be768f2c43fb516bf79fe23633fb.ctex"]
+source_file="res://assets/textures/environment/props/fence.png"
+dest_files=["res://.godot/imported/fence.png-fbdbcd1c44d84ff36ad00baff4babf81.ctex"]
 
 [params]
 

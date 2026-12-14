@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b4usjge1guw32"
-path="res://.godot/imported/helm.png-b0535ae75b99a916708730e684de77c1.ctex"
+path="res://.godot/imported/helmet.png-04fff87079e5622d1a7b25ec1936b324.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/environment/props/helm.png"
-dest_files=["res://.godot/imported/helm.png-b0535ae75b99a916708730e684de77c1.ctex"]
+source_file="res://assets/textures/environment/props/helmet.png"
+dest_files=["res://.godot/imported/helmet.png-04fff87079e5622d1a7b25ec1936b324.ctex"]
 
 [params]
 

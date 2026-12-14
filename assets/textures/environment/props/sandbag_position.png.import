@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://k7u2uno4337o"
-path="res://.godot/imported/sandsack_stellung.png-6dc911d247708f2b857f64611865a85f.ctex"
+path="res://.godot/imported/sandbag_position.png-9ac4aab9c962cda4623ef7929d7541cd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/environment/props/sandsack_stellung.png"
-dest_files=["res://.godot/imported/sandsack_stellung.png-6dc911d247708f2b857f64611865a85f.ctex"]
+source_file="res://assets/textures/environment/props/sandbag_position.png"
+dest_files=["res://.godot/imported/sandbag_position.png-9ac4aab9c962cda4623ef7929d7541cd.ctex"]
 
 [params]
 

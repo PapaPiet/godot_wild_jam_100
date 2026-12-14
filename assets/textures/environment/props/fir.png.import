@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ppwxtsuro8jd"
-path="res://.godot/imported/tanne.png-d53cb04f1f9aae4c1e24eb03c5aaf5fa.ctex"
+path="res://.godot/imported/fir.png-866b7f86813b40592817efb413b9a807.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/environment/props/tanne.png"
-dest_files=["res://.godot/imported/tanne.png-d53cb04f1f9aae4c1e24eb03c5aaf5fa.ctex"]
+source_file="res://assets/textures/environment/props/fir.png"
+dest_files=["res://.godot/imported/fir.png-866b7f86813b40592817efb413b9a807.ctex"]
 
 [params]
 

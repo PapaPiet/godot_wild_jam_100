@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c7wfp7jx0jtfp"
-path="res://.godot/imported/busch.png-4ead0e5ce0cf4052b00b29aea991a488.ctex"
+path="res://.godot/imported/bush.png-24e067494e63005ba31670c52af4850a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/environment/props/busch.png"
-dest_files=["res://.godot/imported/busch.png-4ead0e5ce0cf4052b00b29aea991a488.ctex"]
+source_file="res://assets/textures/environment/props/bush.png"
+dest_files=["res://.godot/imported/bush.png-24e067494e63005ba31670c52af4850a.ctex"]
 
 [params]
 

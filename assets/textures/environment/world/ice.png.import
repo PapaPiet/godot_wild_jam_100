@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://hfljhj4cw53c"
-path="res://.godot/imported/eis.png-259e85942bc1b64ac0352c7e5a8527c9.ctex"
+path="res://.godot/imported/ice.png-6592df3aadb3161711ade486c5a16648.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/environment/welt/eis.png"
-dest_files=["res://.godot/imported/eis.png-259e85942bc1b64ac0352c7e5a8527c9.ctex"]
+source_file="res://assets/textures/environment/world/ice.png"
+dest_files=["res://.godot/imported/ice.png-6592df3aadb3161711ade486c5a16648.ctex"]
 
 [params]
 

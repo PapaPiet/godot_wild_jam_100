@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b0hbgwu76m7m6"
-path="res://.godot/imported/schlamm.png-c8722c7c5d745384cd41727d64329189.ctex"
+path="res://.godot/imported/mud.png-87bffa5f345a628b31a207c9e9182fd2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/environment/welt/schlamm.png"
-dest_files=["res://.godot/imported/schlamm.png-c8722c7c5d745384cd41727d64329189.ctex"]
+source_file="res://assets/textures/environment/world/mud.png"
+dest_files=["res://.godot/imported/mud.png-87bffa5f345a628b31a207c9e9182fd2.ctex"]
 
 [params]
 

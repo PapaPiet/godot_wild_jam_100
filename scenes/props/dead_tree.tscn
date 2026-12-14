@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/environment/props/dead_tree.png" id="1_tex"]
+
+[node name="dead_tree" type="StaticBody2D"]
+
+[node name="sprite" type="Sprite2D" parent="."]
+texture = ExtResource("1_tex")
+centered = false
+offset = Vector2(-110, -316)
+
+[node name="collision" type="CollisionPolygon2D" parent="."]
+polygon = PackedVector2Array(21.75, 0, 20.09, 4.16, 15.38, 7.69, 8.32, 10.05, 0, 10.88, -8.32, 10.05, -15.38, 7.69, -20.09, 4.16, -21.75, 0, -20.09, -4.16, -15.38, -7.69, -8.32, -10.05, 0, -10.88, 8.32, -10.05, 15.38, -7.69, 20.09, -4.16)

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dbeh0fm314oip"
-path="res://.godot/imported/rand.png-50f5c5497b060d1cf7f2f9ef3b377475.ctex"
+path="res://.godot/imported/noise.png-aee0314ae3a8ba15f06dcc0af387d363.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/environment/welt/rand.png"
-dest_files=["res://.godot/imported/rand.png-50f5c5497b060d1cf7f2f9ef3b377475.ctex"]
+source_file="res://assets/textures/environment/world/noise.png"
+dest_files=["res://.godot/imported/noise.png-aee0314ae3a8ba15f06dcc0af387d363.ctex"]
 
 [params]
 

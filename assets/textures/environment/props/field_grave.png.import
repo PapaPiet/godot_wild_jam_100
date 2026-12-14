@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dd4b0gjvd05uu"
-path="res://.godot/imported/feldgrab.png-2bbe1938e1de5be8dad77f47ccdb2309.ctex"
+path="res://.godot/imported/field_grave.png-4d08c962a9f040d1c95d72ac942697fc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/environment/props/feldgrab.png"
-dest_files=["res://.godot/imported/feldgrab.png-2bbe1938e1de5be8dad77f47ccdb2309.ctex"]
+source_file="res://assets/textures/environment/props/field_grave.png"
+dest_files=["res://.godot/imported/field_grave.png-4d08c962a9f040d1c95d72ac942697fc.ctex"]
 
 [params]
 

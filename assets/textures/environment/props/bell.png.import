@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c5bhbefr4mr6b"
-path="res://.godot/imported/glocke.png-492397e04f49b86601c05b6062b48c12.ctex"
+path="res://.godot/imported/bell.png-1434a027e3c5cb3afe2edec4196afd15.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/environment/props/glocke.png"
-dest_files=["res://.godot/imported/glocke.png-492397e04f49b86601c05b6062b48c12.ctex"]
+source_file="res://assets/textures/environment/props/bell.png"
+dest_files=["res://.godot/imported/bell.png-1434a027e3c5cb3afe2edec4196afd15.ctex"]
 
 [params]
 

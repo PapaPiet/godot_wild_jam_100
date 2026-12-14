@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dq41y0ti1umtf"
-path="res://.godot/imported/ratte_schatten.png-1332de1a097cd393f3680a1721b1a9f0.ctex"
+path="res://.godot/imported/rat_shadow.png-9c48e20ec48089338aedb1a89ed8e3e2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/environment/effekte/ratte_schatten.png"
-dest_files=["res://.godot/imported/ratte_schatten.png-1332de1a097cd393f3680a1721b1a9f0.ctex"]
+source_file="res://assets/textures/environment/effects/rat_shadow.png"
+dest_files=["res://.godot/imported/rat_shadow.png-9c48e20ec48089338aedb1a89ed8e3e2.ctex"]
 
 [params]
 

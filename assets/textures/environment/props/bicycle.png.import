@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b45vlsriu4ii7"
-path="res://.godot/imported/fahrrad.png-da90675750d6f078e247e30c9c8658fa.ctex"
+path="res://.godot/imported/bicycle.png-2924e09a69ab5efa998dcc707433f3d9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/environment/props/fahrrad.png"
-dest_files=["res://.godot/imported/fahrrad.png-da90675750d6f078e247e30c9c8658fa.ctex"]
+source_file="res://assets/textures/environment/props/bicycle.png"
+dest_files=["res://.godot/imported/bicycle.png-2924e09a69ab5efa998dcc707433f3d9.ctex"]
 
 [params]
 

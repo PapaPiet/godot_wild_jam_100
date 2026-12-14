@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://xyidbiyc0xbx"
-path="res://.godot/imported/blutfleck.png-6d7f6fc70b36ea1274feec0bcf5c57e2.ctex"
+path="res://.godot/imported/blood_stain.png-f01d7fbe4a99010fc7788d3e1b9293f7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/environment/props/blutfleck.png"
-dest_files=["res://.godot/imported/blutfleck.png-6d7f6fc70b36ea1274feec0bcf5c57e2.ctex"]
+source_file="res://assets/textures/environment/props/blood_stain.png"
+dest_files=["res://.godot/imported/blood_stain.png-f01d7fbe4a99010fc7788d3e1b9293f7.ctex"]
 
 [params]
 

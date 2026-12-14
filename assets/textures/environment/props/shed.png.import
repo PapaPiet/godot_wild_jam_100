@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://gs5vg54odhil"
-path="res://.godot/imported/schuppen.png-0b4b4f12eee747ec34e7d6d3b8d48728.ctex"
+path="res://.godot/imported/shed.png-6b96dbcc06076e0688a374ead40196df.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/environment/props/schuppen.png"
-dest_files=["res://.godot/imported/schuppen.png-0b4b4f12eee747ec34e7d6d3b8d48728.ctex"]
+source_file="res://assets/textures/environment/props/shed.png"
+dest_files=["res://.godot/imported/shed.png-6b96dbcc06076e0688a374ead40196df.ctex"]
 
 [params]
 

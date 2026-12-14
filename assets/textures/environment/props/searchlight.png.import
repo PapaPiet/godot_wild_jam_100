@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://42k6wn76q2sc"
-path="res://.godot/imported/scheinwerfer.png-118053d60bf199ae1a89c206cee5c304.ctex"
+path="res://.godot/imported/searchlight.png-0b1568fc04d058dfd728fabc0df9a74a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/environment/props/scheinwerfer.png"
-dest_files=["res://.godot/imported/scheinwerfer.png-118053d60bf199ae1a89c206cee5c304.ctex"]
+source_file="res://assets/textures/environment/props/searchlight.png"
+dest_files=["res://.godot/imported/searchlight.png-0b1568fc04d058dfd728fabc0df9a74a.ctex"]
 
 [params]
 

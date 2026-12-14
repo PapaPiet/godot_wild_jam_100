@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c4lddg6cxbya"
-path="res://.godot/imported/telegrafenmast.png-cda04a02dba4230344d89970321cb42e.ctex"
+path="res://.godot/imported/telegraph_pole.png-e735c3b41c097e4d20966c6ae271ff09.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/environment/props/telegrafenmast.png"
-dest_files=["res://.godot/imported/telegrafenmast.png-cda04a02dba4230344d89970321cb42e.ctex"]
+source_file="res://assets/textures/environment/props/telegraph_pole.png"
+dest_files=["res://.godot/imported/telegraph_pole.png-e735c3b41c097e4d20966c6ae271ff09.ctex"]
 
 [params]
 

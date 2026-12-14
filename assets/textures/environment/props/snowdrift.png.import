@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cco7byr3d26ox"
-path="res://.godot/imported/schneewehe.png-dd6a2206e7a6f0ffeea08f12ec696b07.ctex"
+path="res://.godot/imported/snowdrift.png-5c737e73f4ea6ece1cc70226702ca795.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/environment/props/schneewehe.png"
-dest_files=["res://.godot/imported/schneewehe.png-dd6a2206e7a6f0ffeea08f12ec696b07.ctex"]
+source_file="res://assets/textures/environment/props/snowdrift.png"
+dest_files=["res://.godot/imported/snowdrift.png-5c737e73f4ea6ece1cc70226702ca795.ctex"]
 
 [params]
 

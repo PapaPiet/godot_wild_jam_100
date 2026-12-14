@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dh4fxy6nu7j4v"
-path="res://.godot/imported/wand_stein.png-6c3fd498c352cb578eab8ec68e702860.ctex"
+path="res://.godot/imported/wall_stone.png-b597ee3fd8e17b14ffaf1f01ce199e87.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/environment/welt/wand_stein.png"
-dest_files=["res://.godot/imported/wand_stein.png-6c3fd498c352cb578eab8ec68e702860.ctex"]
+source_file="res://assets/textures/environment/world/wall_stone.png"
+dest_files=["res://.godot/imported/wall_stone.png-b597ee3fd8e17b14ffaf1f01ce199e87.ctex"]
 
 [params]
 

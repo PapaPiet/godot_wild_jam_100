@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cot2rsj26tsoh"
-path="res://.godot/imported/eiche.png-d53b36185cffedf95dcb4d2875f94a5f.ctex"
+path="res://.godot/imported/oak.png-8790c3a5c64e7a1beda131ebdd2f9212.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/environment/props/eiche.png"
-dest_files=["res://.godot/imported/eiche.png-d53b36185cffedf95dcb4d2875f94a5f.ctex"]
+source_file="res://assets/textures/environment/props/oak.png"
+dest_files=["res://.godot/imported/oak.png-8790c3a5c64e7a1beda131ebdd2f9212.ctex"]
 
 [params]
 

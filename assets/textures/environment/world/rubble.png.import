@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://xqlukja3flnr"
-path="res://.godot/imported/schutt.png-40d25053091cc541346892e5c23c2634.ctex"
+path="res://.godot/imported/rubble.png-c8e6a8125b7d1953ec4696e9ad5254e0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/environment/welt/schutt.png"
-dest_files=["res://.godot/imported/schutt.png-40d25053091cc541346892e5c23c2634.ctex"]
+source_file="res://assets/textures/environment/world/rubble.png"
+dest_files=["res://.godot/imported/rubble.png-c8e6a8125b7d1953ec4696e9ad5254e0.ctex"]
 
 [params]
 

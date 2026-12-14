@@ -1,8 +1,8 @@
 [gd_resource type="TileSet" format=3 uid="uid://dm764ccu1vjxa"]
 
-[ext_resource type="Texture2D" uid="uid://u7ky2fa40rbd" path="res://assets/textures/environment/welt/maske.png" id="1_jvo1m"]
-[ext_resource type="Texture2D" uid="uid://ciohfkrs5kr6j" path="res://assets/textures/environment/welt/gelaende.png" id="2_x2dgq"]
-[ext_resource type="Texture2D" uid="uid://de627f5owrier" path="res://assets/textures/environment/welt/mauern_codes.png" id="3_c33ho"]
+[ext_resource type="Texture2D" uid="uid://u7ky2fa40rbd" path="res://assets/textures/environment/world/mask.png" id="1_jvo1m"]
+[ext_resource type="Texture2D" uid="uid://ciohfkrs5kr6j" path="res://assets/textures/environment/world/terrain.png" id="2_x2dgq"]
+[ext_resource type="Texture2D" uid="uid://de627f5owrier" path="res://assets/textures/environment/world/wall_codes.png" id="3_c33ho"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jvo1m"]
 texture = ExtResource("1_jvo1m")
@@ -206,19 +206,18 @@ texture_region_size = Vector2i(64, 64)
 0:2/0/texture_origin = Vector2i(0, -16)
 0:2/0/terrain_set = 0
 0:2/0/terrain = 2
-0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(0, -16, -32, 0, 0, 16, 32, 0)
 0:2/0/terrains_peering_bit/bottom_corner = 2
 1:2/0 = 0
 1:2/0/texture_origin = Vector2i(0, -16)
 1:2/0/terrain_set = 0
 1:2/0/terrain = 1
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(0, -16, -32, 0, 0, 16, 32, 0)
 1:2/0/terrains_peering_bit/bottom_corner = 2
 1:2/0/terrains_peering_bit/top_corner = 1
 2:2/0 = 0
 2:2/0/texture_origin = Vector2i(0, -16)
 2:2/0/terrain_set = 0
 2:2/0/terrain = 2
-2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(0, -16, -32, 0, 0, 16, 32, 0)
 2:2/0/terrains_peering_bit/bottom_corner = 2
 2:2/0/terrains_peering_bit/top_corner = 2
 3:2/0 = 0
@@ -232,6 +231,7 @@ texture_region_size = Vector2i(64, 64)
 4:2/0/texture_origin = Vector2i(0, -16)
 4:2/0/terrain_set = 0
 4:2/0/terrain = 1
+4:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(0, -16, -32, 0, 0, 16, 32, 0)
 4:2/0/terrains_peering_bit/right_corner = 1
 4:2/0/terrains_peering_bit/bottom_corner = 2
 4:2/0/terrains_peering_bit/top_corner = 1
@@ -478,19 +478,18 @@ texture_region_size = Vector2i(64, 64)
 0:6/0/texture_origin = Vector2i(0, -16)
 0:6/0/terrain_set = 0
 0:6/0/terrain = 2
-0:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(0, -16, -32, 0, 0, 16, 32, 0)
 0:6/0/terrains_peering_bit/left_corner = 2
 1:6/0 = 0
 1:6/0/texture_origin = Vector2i(0, -16)
 1:6/0/terrain_set = 0
 1:6/0/terrain = 1
+1:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(0, -16, -32, 0, 0, 16, 32, 0)
 1:6/0/terrains_peering_bit/left_corner = 2
 1:6/0/terrains_peering_bit/top_corner = 1
 2:6/0 = 0
 2:6/0/texture_origin = Vector2i(0, -16)
 2:6/0/terrain_set = 0
 2:6/0/terrain = 2
-2:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(0, -16, -32, 0, 0, 16, 32, 0)
 2:6/0/terrains_peering_bit/left_corner = 2
 2:6/0/terrains_peering_bit/top_corner = 2
 3:6/0 = 0
@@ -504,6 +503,7 @@ texture_region_size = Vector2i(64, 64)
 4:6/0/texture_origin = Vector2i(0, -16)
 4:6/0/terrain_set = 0
 4:6/0/terrain = 1
+4:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(0, -16, -32, 0, 0, 16, 32, 0)
 4:6/0/terrains_peering_bit/right_corner = 1
 4:6/0/terrains_peering_bit/left_corner = 2
 4:6/0/terrains_peering_bit/top_corner = 1

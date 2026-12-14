@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dh1yoqxwlmlgl"
-path="res://.godot/imported/bauernhaus.png-84e2127aa64f12c0193a0c452fb6d4a9.ctex"
+path="res://.godot/imported/farmhouse.png-d089296f2f42d6b42211eba00aec45ad.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/environment/props/bauernhaus.png"
-dest_files=["res://.godot/imported/bauernhaus.png-84e2127aa64f12c0193a0c452fb6d4a9.ctex"]
+source_file="res://assets/textures/environment/props/farmhouse.png"
+dest_files=["res://.godot/imported/farmhouse.png-d089296f2f42d6b42211eba00aec45ad.ctex"]
 
 [params]
 

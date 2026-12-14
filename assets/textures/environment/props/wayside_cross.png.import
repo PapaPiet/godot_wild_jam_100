@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cuno4v3ohjl18"
-path="res://.godot/imported/wegkreuz.png-51e693f34ffc261106b7bc3b8b059714.ctex"
+path="res://.godot/imported/wayside_cross.png-2983e0d4db94a90f31c2f82111a77605.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/environment/props/wegkreuz.png"
-dest_files=["res://.godot/imported/wegkreuz.png-51e693f34ffc261106b7bc3b8b059714.ctex"]
+source_file="res://assets/textures/environment/props/wayside_cross.png"
+dest_files=["res://.godot/imported/wayside_cross.png-2983e0d4db94a90f31c2f82111a77605.ctex"]
 
 [params]
 

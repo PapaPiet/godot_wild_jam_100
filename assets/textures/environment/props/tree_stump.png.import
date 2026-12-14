@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bs2d5b1qn3hue"
-path="res://.godot/imported/baumstumpf.png-7180cbae35297c3ba6998343995cf122.ctex"
+path="res://.godot/imported/tree_stump.png-2bb3edb47d766ac0ed08e7a5158aff40.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/environment/props/baumstumpf.png"
-dest_files=["res://.godot/imported/baumstumpf.png-7180cbae35297c3ba6998343995cf122.ctex"]
+source_file="res://assets/textures/environment/props/tree_stump.png"
+dest_files=["res://.godot/imported/tree_stump.png-2bb3edb47d766ac0ed08e7a5158aff40.ctex"]
 
 [params]
 

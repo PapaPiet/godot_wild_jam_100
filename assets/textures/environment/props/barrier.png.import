@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://jh5x0dsdcco2"
-path="res://.godot/imported/schlagbaum.png-c1e60bae465cdd04877cbf0bb815b04e.ctex"
+path="res://.godot/imported/barrier.png-9fce7f83d49e062edde9c8b0f2b364ee.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/environment/props/schlagbaum.png"
-dest_files=["res://.godot/imported/schlagbaum.png-c1e60bae465cdd04877cbf0bb815b04e.ctex"]
+source_file="res://assets/textures/environment/props/barrier.png"
+dest_files=["res://.godot/imported/barrier.png-9fce7f83d49e062edde9c8b0f2b364ee.ctex"]
 
 [params]
 

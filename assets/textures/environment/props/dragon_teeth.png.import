@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bnec7q81d3hl5"
-path="res://.godot/imported/hoecker.png-6eeaf68b91492d78d652f25e2b7fa24d.ctex"
+path="res://.godot/imported/dragon_teeth.png-48b17c7f78284b3c9d08f1dddb857f31.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/environment/props/hoecker.png"
-dest_files=["res://.godot/imported/hoecker.png-6eeaf68b91492d78d652f25e2b7fa24d.ctex"]
+source_file="res://assets/textures/environment/props/dragon_teeth.png"
+dest_files=["res://.godot/imported/dragon_teeth.png-48b17c7f78284b3c9d08f1dddb857f31.ctex"]
 
 [params]
 

@@ -1,32 +1,148 @@
-[gd_scene format=4 uid="uid://bru3hfbgnfxio"]
+[gd_scene format=3 uid="uid://bru3hfbgnfxio"]
 
-[ext_resource type="Shader" uid="uid://bj5yvph0byp8j" path="res://shader/enviroment/ground.gdshader" id="1_4ooow"]
-[ext_resource type="Texture2D" uid="uid://by3l5uvtaf2dt" path="res://assets/textures/environment/welt/schnee.png" id="2_mpghw"]
-[ext_resource type="Texture2D" uid="uid://dbeh0fm314oip" path="res://assets/textures/environment/welt/rand.png" id="3_iq620"]
+[ext_resource type="Shader" uid="uid://bj5yvph0byp8j" path="res://shader/environment/ground.gdshader" id="1_4ooow"]
+[ext_resource type="Texture2D" uid="uid://by3l5uvtaf2dt" path="res://assets/textures/environment/world/snow.png" id="2_mpghw"]
+[ext_resource type="Texture2D" uid="uid://dbeh0fm314oip" path="res://assets/textures/environment/world/noise.png" id="3_iq620"]
 [ext_resource type="TileSet" uid="uid://dm764ccu1vjxa" path="res://assets/textures/environment/environment.tres" id="4_3kh8m"]
-[ext_resource type="Texture2D" uid="uid://b0hbgwu76m7m6" path="res://assets/textures/environment/welt/schlamm.png" id="7_y0g2d"]
-[ext_resource type="Shader" uid="uid://byomapqdacgbb" path="res://shader/enviroment/height.gdshader" id="8_2ubv2"]
-[ext_resource type="Texture2D" uid="uid://3cu6e3utwijb" path="res://assets/textures/environment/welt/wand_erde.png" id="9_hii2a"]
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_upntl"]
-shader = ExtResource("1_4ooow")
-shader_parameter/_texture = ExtResource("7_y0g2d")
-shader_parameter/edge = ExtResource("3_iq620")
-shader_parameter/soft = 0.12
-shader_parameter/wavy = 0.5
-shader_parameter/steps = 4.0
-shader_parameter/heigt = 0.0
-shader_parameter/bright = 0.003
+[ext_resource type="Texture2D" uid="uid://b0hbgwu76m7m6" path="res://assets/textures/environment/world/mud.png" id="7_y0g2d"]
+[ext_resource type="Shader" uid="uid://byomapqdacgbb" path="res://shader/environment/height.gdshader" id="8_2ubv2"]
+[ext_resource type="Texture2D" uid="uid://3cu6e3utwijb" path="res://assets/textures/environment/world/wall_earth.png" id="9_hii2a"]
+[ext_resource type="Texture2D" uid="uid://bocvnkjmgira8" path="res://assets/textures/environment/world/field.png" id="10_field"]
+[ext_resource type="Texture2D" uid="uid://dle6hpejqq5bg" path="res://assets/textures/environment/world/ash.png" id="11_ash"]
+[ext_resource type="Texture2D" uid="uid://hfljhj4cw53c" path="res://assets/textures/environment/world/ice.png" id="12_ice"]
+[ext_resource type="Texture2D" uid="uid://c8g46wmdyktmh" path="res://assets/textures/environment/world/frost_grass.png" id="13_frostgrass"]
+[ext_resource type="Texture2D" uid="uid://b6tuj2nf2x1cj" path="res://assets/textures/environment/world/wood.png" id="14_wood"]
+[ext_resource type="Texture2D" uid="uid://dam2klfc82cc" path="res://assets/textures/environment/world/leaves.png" id="15_leaves"]
+[ext_resource type="Texture2D" uid="uid://c1d0h6i242uoq" path="res://assets/textures/environment/world/cobblestone.png" id="16_cobble"]
+[ext_resource type="Texture2D" uid="uid://b2dfnfmunmk5n" path="res://assets/textures/environment/world/slabs.png" id="17_slabs"]
+[ext_resource type="Texture2D" uid="uid://b46d6el6shxt" path="res://assets/textures/environment/world/gravel.png" id="18_gravel"]
+[ext_resource type="Texture2D" uid="uid://xqlukja3flnr" path="res://assets/textures/environment/world/rubble.png" id="19_rubble"]
+[ext_resource type="Texture2D" uid="uid://dh4fxy6nu7j4v" path="res://assets/textures/environment/world/wall_stone.png" id="20_w_stone"]
+[ext_resource type="Texture2D" uid="uid://cbfy373ge1yat" path="res://assets/textures/environment/world/wall_brick.png" id="21_w_brick"]
+[ext_resource type="Texture2D" uid="uid://rl2xs4v1vais" path="res://assets/textures/environment/world/wall_planks.png" id="22_w_planks"]
+[ext_resource type="Texture2D" uid="uid://dlnky0thp25pi" path="res://assets/textures/environment/world/wall_concrete.png" id="23_w_concrete"]
+[ext_resource type="Texture2D" uid="uid://c8vgqcnitl4xc" path="res://assets/textures/environment/world/wall_sandbag.png" id="24_w_sandbag"]
+[ext_resource type="Texture2D" uid="uid://cnx67aptvxjkm" path="res://assets/textures/environment/world/wall_drystone.png" id="25_w_drystone"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_ld05k"]
 shader = ExtResource("1_4ooow")
-shader_parameter/_texture = ExtResource("2_mpghw")
-shader_parameter/edge = ExtResource("3_iq620")
-shader_parameter/soft = 0.12
-shader_parameter/wavy = 0.5
+shader_parameter/ground_tex = ExtResource("2_mpghw")
+shader_parameter/noise_tex = ExtResource("3_iq620")
+shader_parameter/softness = 0.12
+shader_parameter/waviness = 0.5
 shader_parameter/steps = 4.0
-shader_parameter/heigt = 0.0
-shader_parameter/bright = 0.003
+shader_parameter/height = 0.0
+shader_parameter/brighten = 0.003
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_upntl"]
+shader = ExtResource("1_4ooow")
+shader_parameter/ground_tex = ExtResource("7_y0g2d")
+shader_parameter/noise_tex = ExtResource("3_iq620")
+shader_parameter/softness = 0.12
+shader_parameter/waviness = 0.5
+shader_parameter/steps = 4.0
+shader_parameter/height = 0.0
+shader_parameter/brighten = 0.003
+
+[sub_resource type="ShaderMaterial" id="Mat_field"]
+shader = ExtResource("1_4ooow")
+shader_parameter/ground_tex = ExtResource("10_field")
+shader_parameter/noise_tex = ExtResource("3_iq620")
+shader_parameter/softness = 0.12
+shader_parameter/waviness = 0.5
+shader_parameter/steps = 4.0
+shader_parameter/height = 0.0
+shader_parameter/brighten = 0.003
+
+[sub_resource type="ShaderMaterial" id="Mat_ash"]
+shader = ExtResource("1_4ooow")
+shader_parameter/ground_tex = ExtResource("11_ash")
+shader_parameter/noise_tex = ExtResource("3_iq620")
+shader_parameter/softness = 0.12
+shader_parameter/waviness = 0.5
+shader_parameter/steps = 4.0
+shader_parameter/height = 0.0
+shader_parameter/brighten = 0.003
+
+[sub_resource type="ShaderMaterial" id="Mat_ice"]
+shader = ExtResource("1_4ooow")
+shader_parameter/ground_tex = ExtResource("12_ice")
+shader_parameter/noise_tex = ExtResource("3_iq620")
+shader_parameter/softness = 0.12
+shader_parameter/waviness = 0.5
+shader_parameter/steps = 4.0
+shader_parameter/height = 0.0
+shader_parameter/brighten = 0.003
+
+[sub_resource type="ShaderMaterial" id="Mat_frost_grass"]
+shader = ExtResource("1_4ooow")
+shader_parameter/ground_tex = ExtResource("13_frostgrass")
+shader_parameter/noise_tex = ExtResource("3_iq620")
+shader_parameter/softness = 0.12
+shader_parameter/waviness = 0.5
+shader_parameter/steps = 4.0
+shader_parameter/height = 0.0
+shader_parameter/brighten = 0.003
+
+[sub_resource type="ShaderMaterial" id="Mat_wood"]
+shader = ExtResource("1_4ooow")
+shader_parameter/ground_tex = ExtResource("14_wood")
+shader_parameter/noise_tex = ExtResource("3_iq620")
+shader_parameter/softness = 0.12
+shader_parameter/waviness = 0.5
+shader_parameter/steps = 4.0
+shader_parameter/height = 0.0
+shader_parameter/brighten = 0.003
+
+[sub_resource type="ShaderMaterial" id="Mat_leaves"]
+shader = ExtResource("1_4ooow")
+shader_parameter/ground_tex = ExtResource("15_leaves")
+shader_parameter/noise_tex = ExtResource("3_iq620")
+shader_parameter/softness = 0.12
+shader_parameter/waviness = 0.5
+shader_parameter/steps = 4.0
+shader_parameter/height = 0.0
+shader_parameter/brighten = 0.003
+
+[sub_resource type="ShaderMaterial" id="Mat_cobblestone"]
+shader = ExtResource("1_4ooow")
+shader_parameter/ground_tex = ExtResource("16_cobble")
+shader_parameter/noise_tex = ExtResource("3_iq620")
+shader_parameter/softness = 0.12
+shader_parameter/waviness = 0.5
+shader_parameter/steps = 4.0
+shader_parameter/height = 0.0
+shader_parameter/brighten = 0.003
+
+[sub_resource type="ShaderMaterial" id="Mat_slabs"]
+shader = ExtResource("1_4ooow")
+shader_parameter/ground_tex = ExtResource("17_slabs")
+shader_parameter/noise_tex = ExtResource("3_iq620")
+shader_parameter/softness = 0.12
+shader_parameter/waviness = 0.5
+shader_parameter/steps = 4.0
+shader_parameter/height = 0.0
+shader_parameter/brighten = 0.003
+
+[sub_resource type="ShaderMaterial" id="Mat_gravel"]
+shader = ExtResource("1_4ooow")
+shader_parameter/ground_tex = ExtResource("18_gravel")
+shader_parameter/noise_tex = ExtResource("3_iq620")
+shader_parameter/softness = 0.12
+shader_parameter/waviness = 0.5
+shader_parameter/steps = 4.0
+shader_parameter/height = 0.0
+shader_parameter/brighten = 0.003
+
+[sub_resource type="ShaderMaterial" id="Mat_rubble"]
+shader = ExtResource("1_4ooow")
+shader_parameter/ground_tex = ExtResource("19_rubble")
+shader_parameter/noise_tex = ExtResource("3_iq620")
+shader_parameter/softness = 0.12
+shader_parameter/waviness = 0.5
+shader_parameter/steps = 4.0
+shader_parameter/height = 0.0
+shader_parameter/brighten = 0.003
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_d5300"]
 shader = ExtResource("8_2ubv2")
@@ -42,23 +158,243 @@ shader_parameter/shadow = Color(0.74, 0.81, 0.95, 1)
 shader_parameter/outline = Color(0.16, 0.18, 0.27, 0.4)
 shader_parameter/edge_bright = 1.1
 
+[sub_resource type="ShaderMaterial" id="Mat_level_1_grass"]
+shader = ExtResource("1_4ooow")
+shader_parameter/ground_tex = ExtResource("13_frostgrass")
+shader_parameter/noise_tex = ExtResource("3_iq620")
+shader_parameter/softness = 0.12
+shader_parameter/waviness = 0.5
+shader_parameter/steps = 4.0
+shader_parameter/height = 32.0
+shader_parameter/brighten = 0.003
+
+[sub_resource type="ShaderMaterial" id="Mat_level_2"]
+shader = ExtResource("8_2ubv2")
+shader_parameter/top_tex = ExtResource("2_mpghw")
+shader_parameter/wall_tex = ExtResource("9_hii2a")
+shader_parameter/noise_tex = ExtResource("3_iq620")
+shader_parameter/step_px = 32.0
+shader_parameter/height = 64.0
+shader_parameter/lip = 1.0
+shader_parameter/brighten = 0.003
+shader_parameter/slope_light = 0.75
+shader_parameter/shadow = Color(0.74, 0.81, 0.95, 1)
+shader_parameter/outline = Color(0.16, 0.18, 0.27, 0.4)
+shader_parameter/edge_bright = 1.1
+
+[sub_resource type="ShaderMaterial" id="Mat_walls_stone"]
+shader = ExtResource("8_2ubv2")
+shader_parameter/top_tex = ExtResource("2_mpghw")
+shader_parameter/wall_tex = ExtResource("20_w_stone")
+shader_parameter/noise_tex = ExtResource("3_iq620")
+shader_parameter/step_px = 180.0
+shader_parameter/height = 180.0
+shader_parameter/lip = 1.0
+shader_parameter/brighten = 0.003
+shader_parameter/slope_light = 0.75
+shader_parameter/shadow = Color(0.74, 0.81, 0.95, 1)
+shader_parameter/outline = Color(0.16, 0.18, 0.27, 0.4)
+shader_parameter/edge_bright = 1.1
+
+[sub_resource type="ShaderMaterial" id="Mat_walls_brick"]
+shader = ExtResource("8_2ubv2")
+shader_parameter/top_tex = ExtResource("2_mpghw")
+shader_parameter/wall_tex = ExtResource("21_w_brick")
+shader_parameter/noise_tex = ExtResource("3_iq620")
+shader_parameter/step_px = 180.0
+shader_parameter/height = 180.0
+shader_parameter/lip = 1.0
+shader_parameter/brighten = 0.003
+shader_parameter/slope_light = 0.75
+shader_parameter/shadow = Color(0.74, 0.81, 0.95, 1)
+shader_parameter/outline = Color(0.16, 0.18, 0.27, 0.4)
+shader_parameter/edge_bright = 1.1
+
+[sub_resource type="ShaderMaterial" id="Mat_walls_planks"]
+shader = ExtResource("8_2ubv2")
+shader_parameter/top_tex = ExtResource("2_mpghw")
+shader_parameter/wall_tex = ExtResource("22_w_planks")
+shader_parameter/noise_tex = ExtResource("3_iq620")
+shader_parameter/step_px = 180.0
+shader_parameter/height = 180.0
+shader_parameter/lip = 1.0
+shader_parameter/brighten = 0.003
+shader_parameter/slope_light = 0.75
+shader_parameter/shadow = Color(0.74, 0.81, 0.95, 1)
+shader_parameter/outline = Color(0.16, 0.18, 0.27, 0.4)
+shader_parameter/edge_bright = 1.1
+
+[sub_resource type="ShaderMaterial" id="Mat_walls_concrete"]
+shader = ExtResource("8_2ubv2")
+shader_parameter/top_tex = ExtResource("2_mpghw")
+shader_parameter/wall_tex = ExtResource("23_w_concrete")
+shader_parameter/noise_tex = ExtResource("3_iq620")
+shader_parameter/step_px = 180.0
+shader_parameter/height = 180.0
+shader_parameter/lip = 1.0
+shader_parameter/brighten = 0.003
+shader_parameter/slope_light = 0.75
+shader_parameter/shadow = Color(0.74, 0.81, 0.95, 1)
+shader_parameter/outline = Color(0.16, 0.18, 0.27, 0.4)
+shader_parameter/edge_bright = 1.1
+
+[sub_resource type="ShaderMaterial" id="Mat_walls_sandbag"]
+shader = ExtResource("8_2ubv2")
+shader_parameter/top_tex = ExtResource("2_mpghw")
+shader_parameter/wall_tex = ExtResource("24_w_sandbag")
+shader_parameter/noise_tex = ExtResource("3_iq620")
+shader_parameter/step_px = 180.0
+shader_parameter/height = 180.0
+shader_parameter/lip = 1.0
+shader_parameter/brighten = 0.003
+shader_parameter/slope_light = 0.75
+shader_parameter/shadow = Color(0.74, 0.81, 0.95, 1)
+shader_parameter/outline = Color(0.16, 0.18, 0.27, 0.4)
+shader_parameter/edge_bright = 1.1
+
+[sub_resource type="ShaderMaterial" id="Mat_walls_drystone"]
+shader = ExtResource("8_2ubv2")
+shader_parameter/top_tex = ExtResource("2_mpghw")
+shader_parameter/wall_tex = ExtResource("25_w_drystone")
+shader_parameter/noise_tex = ExtResource("3_iq620")
+shader_parameter/step_px = 180.0
+shader_parameter/height = 180.0
+shader_parameter/lip = 1.0
+shader_parameter/brighten = 0.003
+shader_parameter/slope_light = 0.75
+shader_parameter/shadow = Color(0.74, 0.81, 0.95, 1)
+shader_parameter/outline = Color(0.16, 0.18, 0.27, 0.4)
+shader_parameter/edge_bright = 1.1
+
+[sub_resource type="ShaderMaterial" id="Mat_walls_earth"]
+shader = ExtResource("8_2ubv2")
+shader_parameter/top_tex = ExtResource("2_mpghw")
+shader_parameter/wall_tex = ExtResource("9_hii2a")
+shader_parameter/noise_tex = ExtResource("3_iq620")
+shader_parameter/step_px = 180.0
+shader_parameter/height = 180.0
+shader_parameter/lip = 1.0
+shader_parameter/brighten = 0.003
+shader_parameter/slope_light = 0.75
+shader_parameter/shadow = Color(0.74, 0.81, 0.95, 1)
+shader_parameter/outline = Color(0.16, 0.18, 0.27, 0.4)
+shader_parameter/edge_bright = 1.1
+
 [node name="first_level" type="Node2D" unique_id=810979550]
 y_sort_enabled = true
 
-[node name="mud" type="TileMapLayer" parent="." unique_id=1111735020]
-material = SubResource("ShaderMaterial_upntl")
-tile_map_data = PackedByteArray("AAAFAAMAAAADAAMAAAAGAAIAAAADAAMAAAAGAAEAAAADAAMAAAAGAAAAAAADAAMAAAAGAAMAAAADAAMAAAAGAAQAAAADAAMAAAAHAAQAAAADAAMAAAAHAAMAAAADAAMAAAAHAAIAAAADAAMAAAAHAAEAAAADAAMAAAAHAAAAAAADAAMAAAAFAAIAAAACAAMAAAAEAAMAAAACAAMAAAA=")
-tile_set = ExtResource("4_3kh8m")
+[node name="floor" type="Node2D" parent="." unique_id=1677645624]
 
-[node name="snow" type="TileMapLayer" parent="." unique_id=2051112964]
+[node name="snow" type="TileMapLayer" parent="floor" unique_id=2051112964]
 material = SubResource("ShaderMaterial_ld05k")
-tile_map_data = PackedByteArray("AAAAAAAAAAADAAMAAAABAAAAAAADAAMAAAACAAAAAAADAAMAAAADAAAAAAADAAMAAAAEAAAAAAADAAMAAAAFAAAAAAADAAMAAAAAAAEAAAADAAMAAAABAAEAAAADAAMAAAACAAEAAAADAAMAAAADAAEAAAADAAMAAAAEAAEAAAADAAMAAAAFAAEAAAADAAMAAAAFAAIAAAADAAMAAAAEAAIAAAADAAMAAAADAAIAAAADAAMAAAACAAIAAAADAAMAAAABAAIAAAADAAMAAAAAAAIAAAADAAMAAAD//wIAAAADAAMAAAAAAAMAAAADAAMAAAABAAMAAAADAAMAAAACAAMAAAADAAMAAAADAAMAAAADAAMAAAAEAAMAAAADAAMAAAAEAP//AAADAAMAAAADAP//AAADAAMAAAACAP//AAADAAMAAAAAAP//AAADAAMAAAABAP//AAADAAMAAAABAP7/AAADAAMAAAACAP7/AAADAAMAAAAFAAMAAAADAAIAAAAGAAAAAAABAAAAAAAGAAIAAAAAAAIAAAAHAAAAAAADAAIAAAA=")
 tile_set = ExtResource("4_3kh8m")
 
-[node name="level_1" type="TileMapLayer" parent="." unique_id=395077191]
+[node name="mud" type="TileMapLayer" parent="floor" unique_id=1111735020]
+material = SubResource("ShaderMaterial_upntl")
+tile_set = ExtResource("4_3kh8m")
+
+[node name="field" type="TileMapLayer" parent="floor" unique_id=1112094769]
+material = SubResource("Mat_field")
+tile_set = ExtResource("4_3kh8m")
+
+[node name="ash" type="TileMapLayer" parent="floor" unique_id=901068068]
+material = SubResource("Mat_ash")
+tile_set = ExtResource("4_3kh8m")
+
+[node name="ice" type="TileMapLayer" parent="floor" unique_id=1903267400]
+material = SubResource("Mat_ice")
+tile_set = ExtResource("4_3kh8m")
+
+[node name="frost_grass" type="TileMapLayer" parent="floor" unique_id=1781519377]
+material = SubResource("Mat_frost_grass")
+tile_set = ExtResource("4_3kh8m")
+
+[node name="wood" type="TileMapLayer" parent="floor" unique_id=222725819]
+material = SubResource("Mat_wood")
+tile_set = ExtResource("4_3kh8m")
+
+[node name="leaves" type="TileMapLayer" parent="floor" unique_id=1215364629]
+material = SubResource("Mat_leaves")
+tile_set = ExtResource("4_3kh8m")
+
+[node name="cobblestone" type="TileMapLayer" parent="floor" unique_id=1037846783]
+material = SubResource("Mat_cobblestone")
+tile_set = ExtResource("4_3kh8m")
+
+[node name="slabs" type="TileMapLayer" parent="floor" unique_id=1066434214]
+material = SubResource("Mat_slabs")
+tile_set = ExtResource("4_3kh8m")
+
+[node name="gravel" type="TileMapLayer" parent="floor" unique_id=1995775150]
+material = SubResource("Mat_gravel")
+tile_set = ExtResource("4_3kh8m")
+
+[node name="rubble" type="TileMapLayer" parent="floor" unique_id=1537964358]
+material = SubResource("Mat_rubble")
+tile_set = ExtResource("4_3kh8m")
+
+[node name="levels" type="Node2D" parent="." unique_id=68271590]
+y_sort_enabled = true
+
+[node name="level_1" type="TileMapLayer" parent="levels" unique_id=395077191]
 y_sort_enabled = true
 material = SubResource("ShaderMaterial_d5300")
 position = Vector2(0, -32)
-tile_map_data = PackedByteArray("AAAIAAAAAAADAAMAAAAHAAAAAAADAAMAAAAGAAAAAAADAAMAAAAGAP//AAADAAMAAAAHAP//AAADAAMAAAAIAP//AAADAAMAAAAFAP//AAADAAMAAAAEAP//AAADAAMAAAADAP//AAADAAMAAAAGAP7/AQAEAAYAAAAEAP3/AQAEAAYAAAADAP3/AQAEAAYAAAD//wEAAQAIAAYAAAD//wIAAQACAAYAAAD//wMAAQACAAYAAAAAAAEAAQACAAAAAAAAAAAAAQACAAYAAAAAAP//AQACAAYAAAAAAP7/AQACAAYAAAAAAP3/AQACAAYAAAD//wQAAQACAAYAAAAAAAYAAQACAAYAAAD//wUAAQACAAYAAAD///3/AQAIAAgAAAD///7/AQAIAAgAAAD/////AQAIAAgAAAD//wAAAQAIAAgAAAD+//3/AQAIAAgAAAD+//7/AQAIAAgAAAD+////AQAIAAgAAAD+/wAAAQAIAAgAAAD+/wEAAQAIAAgAAAD+/wIAAQAIAAgAAAD+/wMAAQAIAAgAAAD+/wQAAQAIAAgAAAD+/wUAAQAIAAgAAAD//wYAAQAIAAgAAAD+/wYAAQAIAAgAAAD9//3/AQAIAAgAAAD8//3/AQAIAAgAAAD7//3/AQAIAAgAAAD6//3/AQAIAAgAAAD5//3/AQAIAAgAAAD5//7/AQAIAAgAAAD5////AQAIAAgAAAD6////AQAIAAgAAAD7////AQAIAAgAAAD7//7/AQAIAAgAAAD8////AQAIAAgAAAD9////AQAIAAgAAAD9//7/AQAIAAgAAAD8//7/AQAIAAgAAAD6//7/AQAIAAgAAAD7/wAAAQAIAAgAAAD6/wAAAQAIAAgAAAD6/wEAAQAIAAgAAAD5/wEAAQAIAAgAAAD5/wAAAQAIAAgAAAD7/wEAAQAIAAgAAAD8/wEAAQAIAAgAAAD9/wEAAQAIAAgAAAD9/wAAAQAIAAgAAAD9/wIAAQAIAAgAAAD8/wIAAQAIAAgAAAD8/wAAAQAIAAgAAAD9/wMAAQAIAAgAAAD8/wMAAQAIAAgAAAD8/wQAAQAIAAgAAAD8/wUAAQAIAAgAAAD9/wUAAQAIAAgAAAD9/wYAAQAIAAgAAAD9/wQAAQAIAAgAAAD7/wUAAQAIAAgAAAD7/wYAAQAIAAgAAAD8/wYAAQAIAAgAAAD6/wUAAQAIAAgAAAD5/wUAAQAIAAgAAAD6/wYAAQAIAAgAAAD5/wYAAQAIAAgAAAD5/wQAAQAIAAgAAAD5/wMAAQAIAAgAAAD5/wIAAQAIAAgAAAD6/wQAAQAIAAgAAAD6/wMAAQAIAAgAAAD6/wIAAQAIAAgAAAD7/wMAAQAIAAgAAAD7/wQAAQAIAAgAAAD7/wIAAQAIAAgAAAA=")
 tile_set = ExtResource("4_3kh8m")
 y_sort_origin = 34
+
+[node name="level_1_grass" type="TileMapLayer" parent="levels" unique_id=1026387931]
+y_sort_enabled = true
+material = SubResource("Mat_level_1_grass")
+position = Vector2(0, -32)
+tile_set = ExtResource("4_3kh8m")
+y_sort_origin = 35
+
+[node name="level_2" type="TileMapLayer" parent="levels" unique_id=1895228055]
+y_sort_enabled = true
+material = SubResource("Mat_level_2")
+position = Vector2(0, -64)
+tile_set = ExtResource("4_3kh8m")
+y_sort_origin = 68
+
+[node name="walls_stone" type="TileMapLayer" parent="levels" unique_id=1451408414]
+y_sort_enabled = true
+material = SubResource("Mat_walls_stone")
+tile_set = ExtResource("4_3kh8m")
+y_sort_origin = 1
+
+[node name="walls_brick" type="TileMapLayer" parent="levels" unique_id=1812056659]
+y_sort_enabled = true
+material = SubResource("Mat_walls_brick")
+tile_set = ExtResource("4_3kh8m")
+y_sort_origin = 1
+
+[node name="walls_planks" type="TileMapLayer" parent="levels" unique_id=189721745]
+y_sort_enabled = true
+material = SubResource("Mat_walls_planks")
+tile_set = ExtResource("4_3kh8m")
+y_sort_origin = 1
+
+[node name="walls_concrete" type="TileMapLayer" parent="levels" unique_id=1875950456]
+y_sort_enabled = true
+material = SubResource("Mat_walls_concrete")
+tile_set = ExtResource("4_3kh8m")
+y_sort_origin = 1
+
+[node name="walls_sandbag" type="TileMapLayer" parent="levels" unique_id=1139710534]
+y_sort_enabled = true
+material = SubResource("Mat_walls_sandbag")
+tile_set = ExtResource("4_3kh8m")
+y_sort_origin = 1
+
+[node name="walls_drystone" type="TileMapLayer" parent="levels" unique_id=207658410]
+y_sort_enabled = true
+material = SubResource("Mat_walls_drystone")
+tile_set = ExtResource("4_3kh8m")
+y_sort_origin = 1
+
+[node name="walls_earth" type="TileMapLayer" parent="levels" unique_id=681041829]
+y_sort_enabled = true
+material = SubResource("Mat_walls_earth")
+tile_set = ExtResource("4_3kh8m")
+y_sort_origin = 1

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b2dfnfmunmk5n"
-path="res://.godot/imported/platten.png-3eb0ba05a846fb45930efd10b06ca5cb.ctex"
+path="res://.godot/imported/slabs.png-024258076f6896b235bf50d0d8a51bc9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/environment/welt/platten.png"
-dest_files=["res://.godot/imported/platten.png-3eb0ba05a846fb45930efd10b06ca5cb.ctex"]
+source_file="res://assets/textures/environment/world/slabs.png"
+dest_files=["res://.godot/imported/slabs.png-024258076f6896b235bf50d0d8a51bc9.ctex"]
 
 [params]
 

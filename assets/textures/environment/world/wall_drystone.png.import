@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cnx67aptvxjkm"
-path="res://.godot/imported/wand_trocken.png-cb02d3a69a5664286ed6d1b29a98c13f.ctex"
+path="res://.godot/imported/wall_drystone.png-587d2a951e65a22ddc73421f6b1375f9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/environment/welt/wand_trocken.png"
-dest_files=["res://.godot/imported/wand_trocken.png-cb02d3a69a5664286ed6d1b29a98c13f.ctex"]
+source_file="res://assets/textures/environment/world/wall_drystone.png"
+dest_files=["res://.godot/imported/wall_drystone.png-587d2a951e65a22ddc73421f6b1375f9.ctex"]
 
 [params]
 

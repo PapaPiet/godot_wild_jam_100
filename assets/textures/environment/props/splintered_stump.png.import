@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dhlk5uhu4w4gj"
-path="res://.godot/imported/stumpf_splitter.png-c188054e93b6e80f3e698a6f7dae1086.ctex"
+path="res://.godot/imported/splintered_stump.png-57862d951eec01568c6d92ec5b677706.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/environment/props/stumpf_splitter.png"
-dest_files=["res://.godot/imported/stumpf_splitter.png-c188054e93b6e80f3e698a6f7dae1086.ctex"]
+source_file="res://assets/textures/environment/props/splintered_stump.png"
+dest_files=["res://.godot/imported/splintered_stump.png-57862d951eec01568c6d92ec5b677706.ctex"]
 
 [params]
 

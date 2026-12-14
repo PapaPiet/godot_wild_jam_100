@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cpsa1d8yhwlrh"
-path="res://.godot/imported/truemmer_klein.png-975a873c241497e7d6cac71d9a3414ca.ctex"
+path="res://.godot/imported/debris_small.png-e3ea5c038addd1aa92615f16bc92027d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/environment/props/truemmer_klein.png"
-dest_files=["res://.godot/imported/truemmer_klein.png-975a873c241497e7d6cac71d9a3414ca.ctex"]
+source_file="res://assets/textures/environment/props/debris_small.png"
+dest_files=["res://.godot/imported/debris_small.png-e3ea5c038addd1aa92615f16bc92027d.ctex"]
 
 [params]
 
