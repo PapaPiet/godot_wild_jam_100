@@ -20,6 +20,10 @@ func mirror_parts() -> void:
 		p.position.x = base_x[p] * _sign
 		p.offset.x = base_offset_x[p] * _sign
 
+func on_facing_changed(new_facing: String) -> void:
+	facing = new_facing
+	mirror_parts()
+
 func setup(parts: Dictionary [String, AnimatedSprite2D]) -> void:
 	self.parts = parts
 	# Takes all elements from parts (AnimatedSprite2D) and defines they're position

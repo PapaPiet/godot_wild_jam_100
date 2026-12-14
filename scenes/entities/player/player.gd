@@ -5,7 +5,7 @@ extends Entity
 
 func _ready() -> void:
 	animation.setup(parts)
-	aim.facing_changed.connect(animation._on_facing_changed)
+	aim.facing_changed.connect(animation.on_facing_changed)
 		
 func _physics_process(delta: float) -> void:
 	var input: Vector2 = Input.get_vector("move_left", "move_right", "move_up", "move_down")

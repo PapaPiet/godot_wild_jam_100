@@ -25,10 +25,6 @@ func _on_legs_frame_changed() -> void:
 	if BOB.has(state):
 		upper.position.y = BOB[state][legs.frame]
 
-func _on_facing_changed(new_facing: String) -> void:
-	facing = new_facing
-	mirror_parts()
-
 func setup(parts: Dictionary [String, AnimatedSprite2D]) -> void:
 	super(parts)
 	head = parts["head"]
