@@ -18,10 +18,4 @@ func move(input: Vector2):
 	# function move_and_slide() automaticly takes velocity and moves the CharecterBody2D according to the velocity vector
 	velocity = input * speed # Velocity type Vector2
 	move_and_slide()
-
-func get_sprite_position():
-	# Takes all elements from parts (AnimatedSprite2D) and defines they're position
-	for p in parts.values():
-		base_x[p] = p.position.x
-		base_offset_x[p] = p.offset.x
 		

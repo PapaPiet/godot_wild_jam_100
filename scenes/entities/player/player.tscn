@@ -1848,5 +1848,7 @@ shoulder = NodePath("../body/upper/shoulder")
 weapon_back = NodePath("../body/upper/shoulder/weapon_back")
 weapon_front = NodePath("../body/upper/shoulder/weapon_front")
 
-[node name="animation" type="Node" parent="." unique_id=1260137953]
+[node name="animation" type="Node" parent="." unique_id=1260137953 node_paths=PackedStringArray("upper", "blink_timer")]
 script = ExtResource("11_7wli1")
+upper = NodePath("../body/upper")
+blink_timer = NodePath("../blink_timer")
