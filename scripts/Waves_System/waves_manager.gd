@@ -25,7 +25,8 @@ func spawn_enemy() -> void:
 	
 func next_wave() -> void: 
 	wave += 1 # Wave + 1 Math
-	enemies_left = 5 # enemies that spawn are 4 because we only have 4 markers so far
+	enemies_left = 4 # enemies that spawn are 4 because we only have 4 markers so
+	# Issue enemies can spawn in the same marker even if there is already an enemy fuck Piet for that
 	print("Wave", wave) # just prints at what fucking wave we on
 	
 	for i in enemies_left: # just spawns all the enemies that are in enemies_left
