@@ -2,7 +2,7 @@ extends Node
 # Spawns Node so we can use were to Spawn them
 @export var spawns: Node2D
 # Takes the light_unit  
-@export var enemies: Array[PackedScene] = [preload("res://scenes/entities/enemies/light_unit/light_unit.tscn")]
+@export var enemies: Array[PackedScene] = [preload("res://scenes/entities/enemy/light_unit/light_unit.tscn")]
 # Timer node under waves_manager so we can pause between the waves
 @onready var timer: Timer = $Timer
 
