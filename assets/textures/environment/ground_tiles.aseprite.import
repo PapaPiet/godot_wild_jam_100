@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://cup8x0fsqp4j"
+path="res://.godot/imported/ground_tiles.aseprite-96978832fdd7be170af6592a37703d7e.res"
+
+[deps]
+
+source_file="res://assets/textures/environment/ground_tiles.aseprite"
+dest_files=["res://.godot/imported/ground_tiles.aseprite-96978832fdd7be170af6592a37703d7e.res"]
+
+[params]
+
