@@ -1,13 +1,13 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://b2gp5ak63q503"]
 
-[ext_resource type="Texture2D" path="res://assets/textures/environment/props/log.png" id="1_tex"]
+[ext_resource type="Texture2D" uid="uid://c20ruxj1ik0fg" path="res://assets/textures/environment/props/log.png" id="1_tex"]
 
-[node name="log" type="StaticBody2D"]
+[node name="log" type="StaticBody2D" unique_id=1722921507]
 
-[node name="sprite" type="Sprite2D" parent="."]
+[node name="sprite" type="Sprite2D" parent="." unique_id=1445306328]
 texture = ExtResource("1_tex")
 centered = false
 offset = Vector2(-117, -182.5)
 
-[node name="collision" type="CollisionPolygon2D" parent="."]
-polygon = PackedVector2Array(63.9, -51.75, 103.5, -31.95, -63.9, 51.75, -103.5, 31.95)
+[node name="collision" type="CollisionPolygon2D" parent="." unique_id=1911685984]
+polygon = PackedVector2Array(69, -97, 116, -82, -63.9, 51.75, -103.5, 31.95)

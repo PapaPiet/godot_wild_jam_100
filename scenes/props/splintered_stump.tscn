@@ -1,13 +1,15 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://dyy0yawe35foe"]
 
-[ext_resource type="Texture2D" path="res://assets/textures/environment/props/splintered_stump.png" id="1_tex"]
+[ext_resource type="Texture2D" uid="uid://dhlk5uhu4w4gj" path="res://assets/textures/environment/props/splintered_stump.png" id="1_tex"]
 
-[node name="splintered_stump" type="StaticBody2D"]
+[node name="splintered_stump" type="StaticBody2D" unique_id=1007040398]
 
-[node name="sprite" type="Sprite2D" parent="."]
+[node name="sprite" type="Sprite2D" parent="." unique_id=1431560974]
 texture = ExtResource("1_tex")
 centered = false
 offset = Vector2(-49, -116)
 
-[node name="collision" type="CollisionPolygon2D" parent="."]
+[node name="collision" type="CollisionPolygon2D" parent="." unique_id=1527355387]
+position = Vector2(-1, -17)
+scale = Vector2(1.7643679, 1.9073989)
 polygon = PackedVector2Array(21.75, 0, 20.09, 4.16, 15.38, 7.69, 8.32, 10.05, 0, 10.88, -8.32, 10.05, -15.38, 7.69, -20.09, 4.16, -21.75, 0, -20.09, -4.16, -15.38, -7.69, -8.32, -10.05, 0, -10.88, 8.32, -10.05, 15.38, -7.69, 20.09, -4.16)

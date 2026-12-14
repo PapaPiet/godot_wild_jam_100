@@ -1,13 +1,13 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://cs6x7ero7laan"]
 
-[ext_resource type="Texture2D" path="res://assets/textures/environment/props/wayside_cross.png" id="1_tex"]
+[ext_resource type="Texture2D" uid="uid://cuno4v3ohjl18" path="res://assets/textures/environment/props/wayside_cross.png" id="1_tex"]
 
-[node name="wayside_cross" type="StaticBody2D"]
+[node name="wayside_cross" type="StaticBody2D" unique_id=649106290]
 
-[node name="sprite" type="Sprite2D" parent="."]
+[node name="sprite" type="Sprite2D" parent="." unique_id=765907585]
 texture = ExtResource("1_tex")
 centered = false
 offset = Vector2(-73, -196.5)
 
-[node name="collision" type="CollisionPolygon2D" parent="."]
-polygon = PackedVector2Array(1.8, -31.95, 63.9, 0.9, -1.8, 31.95, -63.9, 0.9)
+[node name="collision" type="CollisionPolygon2D" parent="." unique_id=1974559947]
+polygon = PackedVector2Array(-1, -56, 72, -11, -1.8, 31.95, -71, -8)

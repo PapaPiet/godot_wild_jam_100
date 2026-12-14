@@ -1,13 +1,15 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://cftgytb5y2dkf"]
 
-[ext_resource type="Texture2D" path="res://assets/textures/environment/props/oak.png" id="1_tex"]
+[ext_resource type="Texture2D" uid="uid://cot2rsj26tsoh" path="res://assets/textures/environment/props/oak.png" id="1_tex"]
 
-[node name="oak" type="StaticBody2D"]
+[node name="oak" type="StaticBody2D" unique_id=1854613844]
 
-[node name="sprite" type="Sprite2D" parent="."]
+[node name="sprite" type="Sprite2D" parent="." unique_id=1023141950]
 texture = ExtResource("1_tex")
 centered = false
 offset = Vector2(-185, -398)
 
-[node name="collision" type="CollisionPolygon2D" parent="."]
+[node name="collision" type="CollisionPolygon2D" parent="." unique_id=1265252589]
+position = Vector2(41, -50)
+scale = Vector2(1.249179, 1.3828844)
 polygon = PackedVector2Array(30.45, 0, 28.13, 5.83, 21.53, 10.77, 11.65, 14.07, 0, 15.22, -11.65, 14.07, -21.53, 10.77, -28.13, 5.83, -30.45, 0, -28.13, -5.83, -21.53, -10.77, -11.65, -14.07, 0, -15.22, 11.65, -14.07, 21.53, -10.77, 28.13, -5.83)

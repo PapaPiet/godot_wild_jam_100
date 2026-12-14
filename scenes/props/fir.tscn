@@ -1,13 +1,13 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://boyeh7yjraepo"]
 
-[ext_resource type="Texture2D" path="res://assets/textures/environment/props/fir.png" id="1_tex"]
+[ext_resource type="Texture2D" uid="uid://ppwxtsuro8jd" path="res://assets/textures/environment/props/fir.png" id="1_tex"]
 
-[node name="fir" type="StaticBody2D"]
+[node name="fir" type="StaticBody2D" unique_id=1550779698]
 
-[node name="sprite" type="Sprite2D" parent="."]
+[node name="sprite" type="Sprite2D" parent="." unique_id=592131436]
 texture = ExtResource("1_tex")
 centered = false
 offset = Vector2(-133, -346)
 
-[node name="collision" type="CollisionPolygon2D" parent="."]
-polygon = PackedVector2Array(26.1, 0, 24.11, 4.99, 18.46, 9.23, 9.99, 12.06, 0, 13.05, -9.99, 12.06, -18.46, 9.23, -24.11, 4.99, -26.1, 0, -24.11, -4.99, -18.46, -9.23, -9.99, -12.06, 0, -13.05, 9.99, -12.06, 18.46, -9.23, 24.11, -4.99)
+[node name="collision" type="CollisionPolygon2D" parent="." unique_id=354392086]
+polygon = PackedVector2Array(24.099998, -6, 22.11, -1.0100021, 16.46, 3.2299995, 7.99, 6.0600014, -2, 7.049999, -11.99, 6.0600014, -20.46, 3.2299995, -26.11, -1.0100021, -28.1, -6, -26.11, -10.989998, -20.46, -15.229996, -11.99, -18.059998, -2, -19.050003, 7.99, -18.059998, 16.46, -15.229996, 22.11, -10.989998)

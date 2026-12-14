@@ -1,13 +1,15 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://dr7vnw56r5pnd"]
 
-[ext_resource type="Texture2D" path="res://assets/textures/environment/props/dead_tree.png" id="1_tex"]
+[ext_resource type="Texture2D" uid="uid://bcmbtvnljfttr" path="res://assets/textures/environment/props/dead_tree.png" id="1_tex"]
 
-[node name="dead_tree" type="StaticBody2D"]
+[node name="dead_tree" type="StaticBody2D" unique_id=1149646507]
 
-[node name="sprite" type="Sprite2D" parent="."]
+[node name="sprite" type="Sprite2D" parent="." unique_id=149546650]
 texture = ExtResource("1_tex")
 centered = false
 offset = Vector2(-110, -316)
 
-[node name="collision" type="CollisionPolygon2D" parent="."]
-polygon = PackedVector2Array(21.75, 0, 20.09, 4.16, 15.38, 7.69, 8.32, 10.05, 0, 10.88, -8.32, 10.05, -15.38, 7.69, -20.09, 4.16, -21.75, 0, -20.09, -4.16, -15.38, -7.69, -8.32, -10.05, 0, -10.88, 8.32, -10.05, 15.38, -7.69, 20.09, -4.16)
+[node name="collision" type="CollisionPolygon2D" parent="." unique_id=1024297164]
+position = Vector2(22.100002, 7.761215)
+scale = Vector2(1.6350576, 2.0222886)
+polygon = PackedVector2Array(10.741217, -20.055107, 9.081215, -15.895107, 4.371214, -12.365107, -2.6887875, -10.005107, -11.008787, -9.175107, -19.328785, -10.005107, -26.388783, -12.365107, -31.098782, -15.895107, -32.75878, -20.055107, -31.098782, -24.215107, -26.388783, -27.745108, -19.328785, -30.105104, -11.008787, -30.935104, -2.6887875, -30.105104, 4.371214, -27.745108, 9.081215, -24.215107)
