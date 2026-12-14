@@ -1671,6 +1671,7 @@ texture_filter = 1
 position = Vector2(8, -31)
 sprite_frames = SubResource("SpriteFrames_unuls")
 animation = &"walk_right"
+animation = &"blink_right"
 offset = Vector2(14, -9)
 metadata/_aseprite_wizard_interface_config_ = {
 "animation_section": false,
