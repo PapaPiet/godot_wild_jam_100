@@ -9,6 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://5rtbtj5kyfq" path="res://assets/textures/player/weapon_front.png" id="5_ovg4i"]
 [ext_resource type="Texture2D" uid="uid://bqb5d540vhi3u" path="res://assets/textures/player/legs.png" id="7_5sj0x"]
 [ext_resource type="Script" uid="uid://d288jnw8a1wb1" path="res://scenes/entities/player/aim.gd" id="7_bj7e2"]
+[ext_resource type="Script" uid="uid://c374d7q021n8k" path="res://scenes/entities/player/shoot.gd" id="10_ovg4i"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ovg4i"]
 size = Vector2(103, 121)
@@ -1650,6 +1651,8 @@ shape = SubResource("RectangleShape2D_ovg4i")
 
 [node name="body" type="Node2D" parent="." unique_id=117626307]
 
+[node name="player_camera" type="Camera2D" parent="body" unique_id=933848270]
+
 [node name="upper" type="Node2D" parent="body" unique_id=858880547]
 
 [node name="head" type="AnimatedSprite2D" parent="body/upper" unique_id=1977102381]
@@ -1821,11 +1824,16 @@ wait_time = 2.0
 one_shot = true
 autostart = true
 
-[node name="temp_camera" type="Camera2D" parent="." unique_id=933848270]
-
 [node name="aim" type="Node" parent="." unique_id=2135530839 node_paths=PackedStringArray("head", "shoulder", "weapon_back", "weapon_front")]
 script = ExtResource("7_bj7e2")
 head = NodePath("../body/upper/head")
+shoulder = NodePath("../body/upper/shoulder")
+weapon_back = NodePath("../body/upper/shoulder/weapon_back")
+weapon_front = NodePath("../body/upper/shoulder/weapon_front")
+
+[node name="shoot" type="Node" parent="." unique_id=337293207 node_paths=PackedStringArray("aim", "shoulder", "weapon_back", "weapon_front")]
+script = ExtResource("10_ovg4i")
+aim = NodePath("../aim")
 shoulder = NodePath("../body/upper/shoulder")
 weapon_back = NodePath("../body/upper/shoulder/weapon_back")
 weapon_front = NodePath("../body/upper/shoulder/weapon_front")

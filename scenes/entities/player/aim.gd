@@ -17,7 +17,6 @@ var base_x := {}
 func _ready() -> void:
 	for n in [shoulder, weapon_back, weapon_front]:
 		base_x[n] = n.position.x
-	_weapon_switch_side()
 
 func _physics_process(_delta: float) -> void:
 	var mouse := player.get_global_mouse_position()
@@ -31,7 +30,6 @@ func _update_facing(mouse: Vector2) -> void:
 		facing = new_facing
 		facing_changed.emit(facing)
 		_mirror_weapon()
-		_weapon_switch_side()
 
 # turns node towards the mouse
 func _aim_node(node: Node2D, mouse: Vector2, max_angle: float) -> void:
@@ -45,14 +43,3 @@ func _mirror_weapon() -> void:
 	var _sign := 1.0 if facing == "right" else -1.0
 	for n in [shoulder, weapon_back, weapon_front]:
 		n.position.x = base_x[n] * _sign
-
-# same anim + same frame
-func _weapon_switch_side() -> void:
-	for w: AnimatedSprite2D in [weapon_back, weapon_front]:
-		var f := w.frame
-		var action := w.animation.get_slice("_", 0) # "reload_right" gives "reload"
-		if w.is_playing():
-			w.play(action + "_" + facing)
-		else:
-			w.animation = action + "_" + facing
-		w.frame = f
