@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cc7x6c3a5tsah"]
+
+[ext_resource type="Texture2D" uid="uid://c4lddg6cxbya" path="res://assets/textures/environment/props/telegraph_pole.png" id="1_tex"]
+
+[node name="telegraph_pole" type="StaticBody2D" unique_id=91260663]
+
+[node name="sprite" type="Sprite2D" parent="." unique_id=1689081899]
+texture = ExtResource("1_tex")
+centered = false
+offset = Vector2(-92, -436)
+
+[node name="collision" type="CollisionPolygon2D" parent="." unique_id=779416515]
+position = Vector2(-2.000002, -2.999999)
+scale = Vector2(1.6673851, 1.8769158)
+polygon = PackedVector2Array(10.44, 0, 9.65, 2, 7.38, 3.69, 4, 4.82, 0, 5.22, -4, 4.82, -7.38, 3.69, -9.65, 2, -10.44, 0, -9.65, -2, -7.38, -3.69, -4, -4.82, 0, -5.22, 4, -4.82, 7.38, -3.69, 9.65, -2)

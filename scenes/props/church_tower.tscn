@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://cwksudxmyihut"]
+
+[ext_resource type="Texture2D" uid="uid://bc73fc7ghowd" path="res://assets/textures/environment/props/church_tower.png" id="1_tex"]
+
+[node name="church_tower" type="StaticBody2D" unique_id=1706366415]
+
+[node name="sprite" type="Sprite2D" parent="." unique_id=763195901]
+texture = ExtResource("1_tex")
+centered = false
+offset = Vector2(-280, -745)
+
+[node name="collision" type="CollisionPolygon2D" parent="." unique_id=15176086]
+polygon = PackedVector2Array(-9, -282, 255, -83, 6.3, 125.1, -269, -114)

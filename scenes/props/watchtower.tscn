@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://5g3axwe82boe"]
+
+[ext_resource type="Texture2D" uid="uid://b4ptxfovfh07t" path="res://assets/textures/environment/props/watchtower.png" id="1_tex"]
+
+[node name="watchtower" type="StaticBody2D" unique_id=210776437]
+
+[node name="sprite" type="Sprite2D" parent="." unique_id=548331254]
+texture = ExtResource("1_tex")
+centered = false
+offset = Vector2(-123, -482.5)
+
+[node name="collision" type="CollisionPolygon2D" parent="." unique_id=2053271618]
+polygon = PackedVector2Array(9, -109, 120, -38, -12.6, 55.35, -117, -41)

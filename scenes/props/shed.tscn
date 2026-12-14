@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://bs4pg3lhrt2i"]
+
+[ext_resource type="Texture2D" uid="uid://gs5vg54odhil" path="res://assets/textures/environment/props/shed.png" id="1_tex"]
+
+[node name="shed" type="StaticBody2D" unique_id=388869922]
+
+[node name="sprite" type="Sprite2D" parent="." unique_id=1354238417]
+texture = ExtResource("1_tex")
+centered = false
+offset = Vector2(-146, -231)
+
+[node name="collision" type="CollisionPolygon2D" parent="." unique_id=1661819433]
+polygon = PackedVector2Array(-1.8, -63.9, 120, -18, 1.8, 63.9, -116, -16)

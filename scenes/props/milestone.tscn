@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/environment/props/milestone.png" id="1_tex"]
+
+[node name="milestone" type="StaticBody2D"]
+
+[node name="sprite" type="Sprite2D" parent="."]
+texture = ExtResource("1_tex")
+centered = false
+offset = Vector2(-20, -50)
+
+[node name="collision" type="CollisionPolygon2D" parent="."]
+polygon = PackedVector2Array(13.05, 0, 12.06, 2.5, 9.23, 4.61, 4.99, 6.03, 0, 6.52, -4.99, 6.03, -9.23, 4.61, -12.06, 2.5, -13.05, 0, -12.06, -2.5, -9.23, -4.61, -4.99, -6.03, 0, -6.52, 4.99, -6.03, 9.23, -4.61, 12.06, -2.5)

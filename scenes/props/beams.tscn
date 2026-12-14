@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://o6f7ok87vugy"]
+
+[ext_resource type="Texture2D" uid="uid://tic7g0pietyl" path="res://assets/textures/environment/props/beams.png" id="1_tex"]
+
+[node name="beams" type="StaticBody2D" unique_id=530113533]
+
+[node name="sprite" type="Sprite2D" parent="." unique_id=1500516804]
+texture = ExtResource("1_tex")
+centered = false
+offset = Vector2(-96, -108)
+
+[node name="collision" type="CollisionPolygon2D" parent="." unique_id=333364890]
+polygon = PackedVector2Array(1, -102, 86, -34, 0.9, 43.2, -92, -35)

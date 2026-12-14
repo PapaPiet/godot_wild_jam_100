@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://d1bcqdl18h36n"]
+
+[ext_resource type="Texture2D" uid="uid://fk5q1w8eebjy" path="res://assets/textures/environment/props/tank_wreck.png" id="1_tex"]
+
+[node name="tank_wreck" type="StaticBody2D" unique_id=590885593]
+
+[node name="sprite" type="Sprite2D" parent="." unique_id=1349689456]
+texture = ExtResource("1_tex")
+centered = false
+offset = Vector2(-231, -387.5)
+
+[node name="collision" type="CollisionPolygon2D" parent="." unique_id=485168691]
+polygon = PackedVector2Array(30, -119, 217, -33, -30.6, 103.05, -204, -5)
