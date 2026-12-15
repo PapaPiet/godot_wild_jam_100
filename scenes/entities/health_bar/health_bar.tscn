@@ -17,10 +17,10 @@ colors = PackedColorArray(0.484375, 0, 0.029588848, 1, 0.484375, 0, 0.029588848,
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_s6tem"]
 gradient = SubResource("Gradient_dtr21")
 
-[node name="HealthBar" type="CanvasLayer" unique_id=1362988974]
+[node name="HealthBarCanvas" type="CanvasLayer" unique_id=1362988974]
 process_mode = 3
 
-[node name="Control" type="Control" parent="." unique_id=2069388563]
+[node name="HealthBarControl" type="Control" parent="." unique_id=2069388563]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -29,7 +29,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="HealthBarContainer" type="MarginContainer" parent="Control" unique_id=132167360]
+[node name="HealthBarContainer" type="MarginContainer" parent="HealthBarControl" unique_id=132167360]
 custom_minimum_size = Vector2(100, 30)
 custom_maximum_size = Vector2(400, 120)
 layout_mode = 0
@@ -38,12 +38,12 @@ offset_top = 500.0
 offset_right = 750.0
 offset_bottom = 555.0
 
-[node name="HealthBarCover" type="NinePatchRect" parent="Control/HealthBarContainer" unique_id=1759748604]
+[node name="HealthBarCover" type="NinePatchRect" parent="HealthBarControl/HealthBarContainer" unique_id=1759748604]
 layout_mode = 2
 texture = ExtResource("1_7o6l8")
 region_rect = Rect2(0, 0, 1000, 220)
 
-[node name="HealthBar" type="TextureProgressBar" parent="Control/HealthBarContainer/HealthBarCover" unique_id=1197545444]
+[node name="HealthBar" type="TextureProgressBar" parent="HealthBarControl/HealthBarContainer/HealthBarCover" unique_id=1197545444]
 show_behind_parent = true
 layout_mode = 1
 anchors_preset = 15

@@ -1,0 +1,84 @@
+[gd_scene format=3 uid="uid://br27gxc8wtdbt"]
+
+[ext_resource type="PackedScene" uid="uid://dr8f0pvvanmdw" path="res://scenes/entities/player/player.tscn" id="1_0wfyh"]
+[ext_resource type="PackedScene" uid="uid://kq8xsbv45qbx" path="res://scenes/entities/enemy/light_unit/light_unit.tscn" id="2_sugp2"]
+[ext_resource type="Script" uid="uid://dqj4jsoqxk7rt" path="res://scripts/Waves_System/waves_manager.gd" id="3_sugp2"]
+[ext_resource type="PackedScene" uid="uid://bru3hfbgnfxio" path="res://scenes/levels/first_level.tscn" id="4_jyhfs"]
+[ext_resource type="PackedScene" uid="uid://cutoim8e8agfi" path="res://scenes/entities/health_bar/health_bar.tscn" id="5_tbgi4"]
+
+[sub_resource type="GDScript" id="GDScript_0wfyh"]
+script/source = "extends Node
+
+# Enum changes the list into numbers 0, 1, 2
+enum window_mode {Windowed,Borderless,Fullscreen}
+
+# set the default window mode to windowed 
+var current_window_mode: window_mode = window_mode.Windowed
+
+# Set the window to windowed mode (on start)
+func _ready() -> void:
+	set_window_mode(window_mode.Windowed)
+
+func _input(event: InputEvent) -> void:
+	if event.is_action_pressed(\"ui_toggle_fullscreen\"):
+		change_window_mode()
+
+# match is basically the same as a switch statement, it checks the value of window_mode and executes the corresponding code block
+func set_window_mode(mode: window_mode) -> void:
+	current_window_mode = mode
+	match mode:
+		window_mode.Windowed:
+			DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_WINDOWED)
+			print(\"Windowed\")
+		window_mode.Borderless:
+			DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_FULLSCREEN)
+			print(\"Borderless\")
+		window_mode.Fullscreen:
+			DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_EXCLUSIVE_FULLSCREEN)
+			print(\"Fullscreen\")
+
+# changes the window mode in a cycle (Windowed -> Borderless -> Fullscreen -> Windowed)
+func change_window_mode() -> void:
+	var next_mode: int = (current_window_mode + 1) % window_mode.size()
+	set_window_mode(next_mode as window_mode)
+"
+
+[node name="Main" type="Node2D" unique_id=488277562]
+script = SubResource("GDScript_0wfyh")
+
+[node name="Player" parent="." unique_id=191382005 node_paths=PackedStringArray("parts") instance=ExtResource("1_0wfyh")]
+parts = {
+"head": NodePath("body/upper/head"),
+"legs": NodePath("body/legs"),
+"tail": NodePath("body/upper/tail"),
+"torso": NodePath("body/upper/torso")
+}
+
+[node name="LightUnit" parent="." unique_id=923311228 instance=ExtResource("2_sugp2")]
+visible = false
+position = Vector2(735, -81)
+health = 100.0
+
+[node name="WavesManager" type="Node" parent="." unique_id=120056199 node_paths=PackedStringArray("spawns")]
+script = ExtResource("3_sugp2")
+spawns = NodePath("../Spawns")
+
+[node name="Timer" type="Timer" parent="WavesManager" unique_id=919615047]
+
+[node name="Spawns" type="Node2D" parent="." unique_id=1306412359]
+
+[node name="Marker2D" type="Marker2D" parent="Spawns" unique_id=2017743099]
+position = Vector2(-385, 214)
+
+[node name="Marker2D2" type="Marker2D" parent="Spawns" unique_id=440288255]
+position = Vector2(228, 305)
+
+[node name="Marker2D3" type="Marker2D" parent="Spawns" unique_id=374566694]
+position = Vector2(468, -235)
+
+[node name="Marker2D4" type="Marker2D" parent="Spawns" unique_id=1530048873]
+position = Vector2(-311, -203)
+
+[node name="first_level" parent="." unique_id=810979550 instance=ExtResource("4_jyhfs")]
+
+[node name="HealthBarCanvas" parent="." unique_id=1362988974 instance=ExtResource("5_tbgi4")]

@@ -3,6 +3,7 @@ extends Entity
 @onready var aim: Node = $aim
 @onready var animation: Entities_animation = $animation
 
+
 func _ready() -> void: 
 	animation.setup(parts)
 	aim.facing_changed.connect(animation.on_facing_changed) # waits on changes and changes the sprite 

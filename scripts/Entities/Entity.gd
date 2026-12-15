@@ -14,6 +14,8 @@ extends CharacterBody2D
 @export var base_x: Dictionary
 @export var base_offset_x: Dictionary
 
+@onready var health_bar: TextureProgressBar = $HealthBar
+
 func move(input: Vector2):
 	# move needs velocity * speed to move the 2D Object. 
 	# Example 2D velocity = (0.0, 0.0) movement with WASD W = (0.0, -1.0) A = (-1.0, 0.0) S = (0.0, 1.0) D = (1.0, 0.0)
@@ -24,15 +26,19 @@ func move(input: Vector2):
 # Mutate base variables
 func add_health(value: int):
 	self.health += value
+	health_bar.add_health(value)
 	
 func reduce_health(value: int):
 	self.health -= value	
+	health_bar.reduce_health(value)
 	
 func add_max_health(value: int):
 	self.max_health += value
+	health_bar.add_max_health(value)
 	
 func reduce_max_health(value: int):
 	self.max_health -= value
+	health_bar.reduce_max_health(value)
 	
 func increase_speed(value: int):
 	self.speed += value

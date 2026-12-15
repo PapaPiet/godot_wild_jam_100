@@ -1,7 +1,19 @@
 class_name HealthBar
 extends TextureProgressBar
 
-func set_current_value(damageValue: float) -> void:
-	print("old: %f" % [self.value])
-	var value = (self.value)
-	print("new: %f" % [self.value])
+func add_health(value: int) -> void:
+	var new_value = self.value+value
+	self.value = new_value
+	
+func reduce_health(value: int) -> void:
+	var new_value = self.value-value
+	self.value = new_value
+	
+func add_max_health(value: int):
+	var new_value = self.max_value+value
+	self.max_value = new_value
+	
+func reduce_max_health(value: int):
+	var new_value = self.max_value-value
+	self.max_value = new_value
+	
