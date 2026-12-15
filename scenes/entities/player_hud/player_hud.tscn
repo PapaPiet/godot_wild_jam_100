@@ -1,8 +1,10 @@
 [gd_scene format=3 uid="uid://cmedonicjakao"]
 
+[ext_resource type="Script" uid="uid://dhh68o47a1qxo" path="res://scenes/entities/player_hud/player_hud.gd" id="1_df61a"]
 [ext_resource type="PackedScene" uid="uid://cutoim8e8agfi" path="res://scenes/entities/health_bar/health_bar.tscn" id="1_ub70y"]
 
 [node name="PlayerHud" type="CanvasLayer" unique_id=925786899]
 process_mode = 3
+script = ExtResource("1_df61a")
 
 [node name="HealthBar" parent="." unique_id=1362988974 instance=ExtResource("1_ub70y")]
