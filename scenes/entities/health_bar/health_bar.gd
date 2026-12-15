@@ -1,9 +1,7 @@
 class_name HealthBar
-extends Node
+extends TextureProgressBar
 
-
-func _hit(damageValue: float) -> void:
-	pass
-
-func _heal(healValue) -> void:
-	pass
+func set_current_value(damageValue: float) -> void:
+	print("old: %f" % [self.value])
+	var value = (self.value)
+	print("new: %f" % [self.value])

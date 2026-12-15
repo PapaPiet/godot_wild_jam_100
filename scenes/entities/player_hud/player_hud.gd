@@ -1,5 +1,8 @@
 class_name PlayerHud
-extends HealthBar
+extends CanvasLayer
 
 @onready var player: Entity = get_parent()
-@onready var health_bar: CanvasLayer = $HealthBar
+@onready var health_bar: TextureProgressBar = $HealthBar
+
+func test() -> void:
+	

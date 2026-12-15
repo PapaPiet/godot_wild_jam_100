@@ -1663,7 +1663,6 @@ shape = SubResource("RectangleShape2D_ovg4i")
 [node name="body" type="Node2D" parent="." unique_id=117626307]
 
 [node name="player_camera" type="Camera2D" parent="body" unique_id=933848270]
-zoom = Vector2(0.2, 0.2)
 
 [node name="upper" type="Node2D" parent="body" unique_id=858880547]
 

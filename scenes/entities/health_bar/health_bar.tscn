@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cutoim8e8agfi"]
 
 [ext_resource type="Texture2D" uid="uid://fxtrlwab1gqu" path="res://assets/images/health_bar_frame_test.png" id="1_7o6l8"]
+[ext_resource type="Script" uid="uid://72w6n37u6507" path="res://scenes/entities/health_bar/health_bar.gd" id="2_liwin"]
 
 [sub_resource type="Gradient" id="Gradient_df61a"]
 colors = PackedColorArray(0, 0, 0, 1, 0, 0, 0, 1)
@@ -60,3 +61,4 @@ allow_lesser = true
 nine_patch_stretch = true
 texture_under = SubResource("GradientTexture2D_fs5lt")
 texture_progress = SubResource("GradientTexture2D_s6tem")
+script = ExtResource("2_liwin")
