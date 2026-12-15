@@ -14,7 +14,7 @@
 [ext_resource type="PackedScene" uid="uid://cmedonicjakao" path="res://scenes/entities/player_hud/player_hud.tscn" id="12_j0oqr"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ovg4i"]
-size = Vector2(103, 121)
+size = Vector2(65, 121)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_n0ud2"]
 atlas = ExtResource("2_5sj0x")
@@ -1657,12 +1657,13 @@ parts = {
 }
 
 [node name="col" type="CollisionShape2D" parent="." unique_id=1146320421]
-position = Vector2(-11.5, 3.5)
+position = Vector2(6.5, 3.5)
 shape = SubResource("RectangleShape2D_ovg4i")
 
 [node name="body" type="Node2D" parent="." unique_id=117626307]
 
 [node name="player_camera" type="Camera2D" parent="body" unique_id=933848270]
+zoom = Vector2(0.2, 0.2)
 
 [node name="upper" type="Node2D" parent="body" unique_id=858880547]
 

@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cn8pv0dde6ov0"]
+
+[ext_resource type="Texture2D" uid="uid://db08xnn5rb7f1" path="res://assets/textures/environment/props/flag.png" id="1_tex"]
+
+[node name="flag" type="StaticBody2D" unique_id=931181987]
+
+[node name="sprite" type="Sprite2D" parent="." unique_id=690947260]
+texture = ExtResource("1_tex")
+centered = false
+offset = Vector2(-126, -286)
+
+[node name="collision" type="CollisionPolygon2D" parent="." unique_id=1347511618]
+position = Vector2(27.092297, -32.784004)
+scale = Vector2(3.0862067, 4.1426377)
+polygon = PackedVector2Array(4.452941, -4.5864496, 3.4629412, -2.0864496, 0.6329403, 0.02355051, -3.6070595, 1.4435506, -8.59706, 1.9335504, -13.587057, 1.4435506, -17.827059, 0.02355051, -20.65706, -2.0864496, -21.647058, -4.5864496, -20.65706, -7.0864496, -17.827059, -9.19645, -13.587057, -10.61645, -8.59706, -11.10645, -3.6070595, -10.61645, 0.6329403, -9.19645, 3.4629412, -7.0864496)

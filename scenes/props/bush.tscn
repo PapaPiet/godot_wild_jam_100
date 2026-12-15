@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/environment/props/bush.png" id="1_tex"]
+
+[node name="bush" type="StaticBody2D"]
+
+[node name="sprite" type="Sprite2D" parent="."]
+texture = ExtResource("1_tex")
+centered = false
+offset = Vector2(-49, -57.5)
+
+[node name="collision" type="CollisionPolygon2D" parent="."]
+polygon = PackedVector2Array(-12.6, -18.45, 36.9, 6.3, 12.6, 18.45, -36.9, -6.3)

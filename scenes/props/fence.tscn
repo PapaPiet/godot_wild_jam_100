@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/environment/props/fence.png" id="1_tex"]
+
+[node name="fence" type="StaticBody2D"]
+
+[node name="sprite" type="Sprite2D" parent="."]
+texture = ExtResource("1_tex")
+centered = false
+offset = Vector2(-87, -101.5)
+
+[node name="collision" type="CollisionPolygon2D" parent="."]
+polygon = PackedVector2Array(46.8, -38.25, 76.5, -23.4, -46.8, 38.25, -76.5, 23.4)

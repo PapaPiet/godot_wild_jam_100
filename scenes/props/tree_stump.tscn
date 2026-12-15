@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://brpuw3ev0fyfp"]
+
+[ext_resource type="Texture2D" uid="uid://bs2d5b1qn3hue" path="res://assets/textures/environment/props/tree_stump.png" id="1_tex"]
+
+[node name="tree_stump" type="StaticBody2D" unique_id=2010505358]
+
+[node name="sprite" type="Sprite2D" parent="." unique_id=377794508]
+texture = ExtResource("1_tex")
+centered = false
+offset = Vector2(-34, -44)
+
+[node name="collision" type="CollisionPolygon2D" parent="." unique_id=1490645990]
+position = Vector2(5.999999, -10)
+scale = Vector2(1.204023, 1.3903952)
+polygon = PackedVector2Array(21.75, 0, 20.09, 4.16, 15.38, 7.69, 8.32, 10.05, 0, 10.88, -8.32, 10.05, -15.38, 7.69, -20.09, 4.16, -21.75, 0, -20.09, -4.16, -15.38, -7.69, -8.32, -10.05, 0, -10.88, 8.32, -10.05, 15.38, -7.69, 20.09, -4.16)

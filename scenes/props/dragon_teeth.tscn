@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/environment/props/dragon_teeth.png" id="1_tex"]
+
+[node name="dragon_teeth" type="StaticBody2D"]
+
+[node name="sprite" type="Sprite2D" parent="."]
+texture = ExtResource("1_tex")
+centered = false
+offset = Vector2(-87, -49.5)
+
+[node name="collision" type="CollisionPolygon2D" parent="."]
+polygon = PackedVector2Array(2.7, -38.25, 76.5, -1.35, -2.7, 38.25, -76.5, 1.35)

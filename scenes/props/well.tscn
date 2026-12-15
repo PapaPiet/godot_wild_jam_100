@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://b6lmujojpxwxk"]
+
+[ext_resource type="Texture2D" uid="uid://du46twonxqf7s" path="res://assets/textures/environment/props/well.png" id="1_tex"]
+
+[node name="well" type="StaticBody2D" unique_id=2001082174]
+
+[node name="sprite" type="Sprite2D" parent="." unique_id=1699715505]
+texture = ExtResource("1_tex")
+centered = false
+offset = Vector2(-82, -181)
+
+[node name="collision" type="CollisionPolygon2D" parent="." unique_id=925811274]
+polygon = PackedVector2Array(0, -36.9, 52, -32, 79, -6, 52, 26, 0, 36.9, -51, 28, -78, -1, -52, -30)
