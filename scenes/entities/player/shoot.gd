@@ -9,6 +9,8 @@ signal shot_fired(direction: Vector2)
 @export var weapon_front: AnimatedSprite2D
 @export var mag_size := 30
 @export var automatic := true # hold = fire
+@export var projectile_scene: PackedScene
+@export var muzzle_distance := 20.0
 
 var ammo := 0
 var shooting := false
@@ -41,10 +43,16 @@ func _wants_to_shoot() -> bool:
 	return Input.is_action_just_pressed("shoot")
 
 func _shoot() -> void:
+	var dir := _aim_direction()
 	shooting = true
 	ammo -= 1
 	ammo_changed.emit(ammo, mag_size)
 	shot_fired.emit(_aim_direction())
+	var bullet := projectile_scene.instantiate()
+	bullet.direction = dir
+	bullet.rotation = dir.angle()
+	get_tree().current_scene.add_child(bullet)
+	bullet.global_position = shoulder.global_position + dir * muzzle_distance
 	_play_weapon("shoot")
 	print("Schuss! Munition: ", ammo, "/", mag_size) # test TODO!! delete me
 

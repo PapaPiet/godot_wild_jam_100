@@ -21,17 +21,25 @@ func move(input: Vector2):
 	velocity = input * speed # Velocity type Vector2
 	move_and_slide()
 
+func die() -> void:
+	queue_free()
+	
 # Mutate base variables
-func add_health(value: int):
+func add_health(value: float):
 	self.health += value
 	
-func reduce_health(value: int):
-	self.health -= value	
+func reduce_health(value: float):
+	self.health -= value
+	modulate = Color.RED
+	create_tween().tween_property(self, "modulate", Color.WHITE, 0.15)
+
+	if(self.health <= 0):
+		self.die()
 	
-func add_max_health(value: int):
+func add_max_health(value: float):
 	self.max_health += value
 	
-func reduce_max_health(value: int):
+func reduce_max_health(value: float):
 	self.max_health -= value
 	
 func increase_speed(value: int):

@@ -11,6 +11,7 @@
 [ext_resource type="Script" uid="uid://d288jnw8a1wb1" path="res://scenes/entities/player/aim.gd" id="7_bj7e2"]
 [ext_resource type="Script" uid="uid://c374d7q021n8k" path="res://scenes/entities/player/shoot.gd" id="10_ovg4i"]
 [ext_resource type="Script" uid="uid://don5cqpmjj4bd" path="res://scenes/entities/player/player_animation.gd" id="11_7wli1"]
+[ext_resource type="PackedScene" uid="uid://c1xfuvrann75v" path="res://scenes/entities/projectile/projectile.tscn" id="11_j0oqr"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ovg4i"]
 size = Vector2(65, 121)
@@ -1670,7 +1671,6 @@ z_index = 1
 texture_filter = 1
 position = Vector2(8, -31)
 sprite_frames = SubResource("SpriteFrames_unuls")
-animation = &"walk_right"
 animation = &"blink_right"
 offset = Vector2(14, -9)
 metadata/_aseprite_wizard_interface_config_ = {
@@ -1848,6 +1848,7 @@ aim = NodePath("../aim")
 shoulder = NodePath("../body/upper/shoulder")
 weapon_back = NodePath("../body/upper/shoulder/weapon_back")
 weapon_front = NodePath("../body/upper/shoulder/weapon_front")
+projectile_scene = ExtResource("11_j0oqr")
 
 [node name="animation" type="Node" parent="." unique_id=1260137953 node_paths=PackedStringArray("upper", "blink_timer")]
 script = ExtResource("11_7wli1")
