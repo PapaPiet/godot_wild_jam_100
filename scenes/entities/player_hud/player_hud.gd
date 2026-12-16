@@ -3,6 +3,6 @@ extends CanvasLayer
 
 @onready var player: Entity = get_parent()
 
-func test() -> void:
+func _ready() -> void:
 	pass
 	

@@ -1,6 +1,9 @@
 class_name HealthBar
 extends TextureProgressBar
 
+func _ready() -> void:
+	pass
+
 func add_health(value: int) -> void:
 	var new_value = self.value+value
 	self.value = new_value
