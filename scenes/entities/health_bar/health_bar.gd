@@ -19,4 +19,9 @@ func add_max_health(value: int):
 func reduce_max_health(value: int):
 	var new_value = self.max_value-value
 	self.max_value = new_value
+
+func set_health(value: int) -> void:
+	self.max_value = value
 	
+func set_max_health(value: int) -> void:
+	self.value = value

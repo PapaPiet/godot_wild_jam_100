@@ -1855,4 +1855,4 @@ script = ExtResource("11_7wli1")
 upper = NodePath("../body/upper")
 blink_timer = NodePath("../blink_timer")
 
-[node name="PlayerHud" parent="." unique_id=925786899 instance=ExtResource("12_j0oqr")]
+[node name="PlayerHudCanvas" parent="." unique_id=925786899 instance=ExtResource("12_j0oqr")]
