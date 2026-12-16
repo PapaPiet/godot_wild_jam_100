@@ -11,6 +11,7 @@
 [ext_resource type="Script" uid="uid://d288jnw8a1wb1" path="res://scenes/entities/player/aim.gd" id="7_bj7e2"]
 [ext_resource type="Script" uid="uid://c374d7q021n8k" path="res://scenes/entities/player/shoot.gd" id="10_ovg4i"]
 [ext_resource type="Script" uid="uid://don5cqpmjj4bd" path="res://scenes/entities/player/player_animation.gd" id="11_7wli1"]
+[ext_resource type="PackedScene" uid="uid://c1xfuvrann75v" path="res://scenes/entities/projectile/projectile.tscn" id="11_j0oqr"]
 [ext_resource type="PackedScene" uid="uid://cmedonicjakao" path="res://scenes/entities/player_hud/player_hud.tscn" id="12_j0oqr"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ovg4i"]
@@ -1644,10 +1645,13 @@ animations = [{
 "speed": 10.0
 }]
 
-[node name="player" type="CharacterBody2D" unique_id=1014712633 node_paths=PackedStringArray("parts")]
+[node name="player" type="CharacterBody2D" unique_id=1014712633 node_paths=PackedStringArray("parts") groups=["player"]]
+collision_layer = 2
+collision_mask = 5
 script = ExtResource("1_8akj5")
 entity_name = "player"
 description = "The player"
+health = 1000.0
 speed = 120
 parts = {
 "head": NodePath("body/upper/head"),
@@ -1673,6 +1677,7 @@ texture_filter = 1
 position = Vector2(8, -31)
 sprite_frames = SubResource("SpriteFrames_unuls")
 animation = &"blink_right"
+frame_progress = 0.4948011
 offset = Vector2(14, -9)
 metadata/_aseprite_wizard_interface_config_ = {
 "animation_section": false,
@@ -1805,7 +1810,8 @@ metadata/_aseprite_wizard_source_file_hash_ = "22bda28b5751b14b45e59aff842071b4"
 texture_filter = 1
 position = Vector2(6, 32)
 sprite_frames = SubResource("SpriteFrames_yrf86")
-animation = &"idle_right"
+animation = &"walk_right"
+frame_progress = 0.4144243
 metadata/_aseprite_wizard_interface_config_ = {
 "layer_section": true,
 "output_section": true,
@@ -1849,6 +1855,7 @@ aim = NodePath("../aim")
 shoulder = NodePath("../body/upper/shoulder")
 weapon_back = NodePath("../body/upper/shoulder/weapon_back")
 weapon_front = NodePath("../body/upper/shoulder/weapon_front")
+projectile_scene = ExtResource("11_j0oqr")
 
 [node name="animation" type="Node" parent="." unique_id=1260137953 node_paths=PackedStringArray("upper", "blink_timer")]
 script = ExtResource("11_7wli1")
