@@ -14,6 +14,7 @@ extends CharacterBody2D
 @export var base_x: Dictionary
 @export var base_offset_x: Dictionary
 
+
 func move(input: Vector2):
 	# move needs velocity * speed to move the 2D Object. 
 	# Example 2D velocity = (0.0, 0.0) movement with WASD W = (0.0, -1.0) A = (-1.0, 0.0) S = (0.0, 1.0) D = (1.0, 0.0)
