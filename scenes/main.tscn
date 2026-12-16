@@ -43,6 +43,7 @@ func change_window_mode() -> void:
 "
 
 [node name="Main" type="Node2D" unique_id=488277562]
+z_index = -999
 script = SubResource("GDScript_0wfyh")
 
 [node name="Player" parent="." unique_id=191382005 node_paths=PackedStringArray("parts") instance=ExtResource("1_0wfyh")]
