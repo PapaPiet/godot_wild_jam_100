@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://kq8xsbv45qbx" path="res://scenes/entities/enemy/light_unit/light_unit.tscn" id="2_sugp2"]
 [ext_resource type="Script" uid="uid://dqj4jsoqxk7rt" path="res://scripts/Waves_System/waves_manager.gd" id="3_sugp2"]
 [ext_resource type="PackedScene" uid="uid://bru3hfbgnfxio" path="res://scenes/levels/first_level.tscn" id="4_jyhfs"]
+[ext_resource type="PackedScene" uid="uid://cmedonicjakao" path="res://scenes/entities/player_hud/player_hud.tscn" id="5_tbgi4"]
 
 [sub_resource type="GDScript" id="GDScript_0wfyh"]
 script/source = "extends Node
@@ -83,3 +84,5 @@ position = Vector2(-311, -203)
 
 [node name="first_level" parent="." unique_id=810979550 instance=ExtResource("4_jyhfs")]
 z_index = -2
+
+[node name="PlayerHudCanvas" parent="." unique_id=925786899 groups=["player"] instance=ExtResource("5_tbgi4")]

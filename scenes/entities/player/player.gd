@@ -2,11 +2,11 @@ extends Entity
 
 @onready var aim: Node = $aim
 @onready var animation: Entities_animation = $animation
-@onready var health_bar: TextureProgressBar = $PlayerHudCanvas/HealthBarCanvas/HealthBarControl/HealthBarContainer/HealthBarCover/HealthBar
+#@onready var health_bar: TextureProgressBar = $PlayerHudCanvas/HealthBarCanvas/HealthBarControl/HealthBarContainer/HealthBarCover/HealthBar
 
 func _ready() -> void: 
 	animation.setup(parts)
-	health_bar.set_max_health(100)
+	#health_bar.set_max_health(100)
 	aim.facing_changed.connect(animation.on_facing_changed) # waits on changes and changes the sprite 
 		
 func _physics_process(delta: float) -> void:

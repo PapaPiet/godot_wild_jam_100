@@ -12,7 +12,6 @@
 [ext_resource type="Script" uid="uid://c374d7q021n8k" path="res://scenes/entities/player/shoot.gd" id="10_ovg4i"]
 [ext_resource type="Script" uid="uid://don5cqpmjj4bd" path="res://scenes/entities/player/player_animation.gd" id="11_7wli1"]
 [ext_resource type="PackedScene" uid="uid://c1xfuvrann75v" path="res://scenes/entities/projectile/projectile.tscn" id="11_j0oqr"]
-[ext_resource type="PackedScene" uid="uid://cmedonicjakao" path="res://scenes/entities/player_hud/player_hud.tscn" id="12_j0oqr"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ovg4i"]
 size = Vector2(65, 121)
@@ -1861,5 +1860,3 @@ projectile_scene = ExtResource("11_j0oqr")
 script = ExtResource("11_7wli1")
 upper = NodePath("../body/upper")
 blink_timer = NodePath("../blink_timer")
-
-[node name="PlayerHudCanvas" parent="." unique_id=925786899 instance=ExtResource("12_j0oqr")]
