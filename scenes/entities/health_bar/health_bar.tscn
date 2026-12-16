@@ -17,7 +17,7 @@ colors = PackedColorArray(0.484375, 0, 0.029588848, 1, 0.484375, 0, 0.029588848,
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_s6tem"]
 gradient = SubResource("Gradient_dtr21")
 
-[node name="HealthBarCanvas" type="CanvasLayer" unique_id=1362988974]
+[node name="HealthBarCanvas" type="CanvasLayer" unique_id=1524119314]
 process_mode = 3
 
 [node name="HealthBarControl" type="Control" parent="." unique_id=2069388563]
@@ -32,11 +32,14 @@ mouse_filter = 2
 [node name="HealthBarContainer" type="MarginContainer" parent="HealthBarControl" unique_id=132167360]
 custom_minimum_size = Vector2(100, 30)
 custom_maximum_size = Vector2(400, 120)
-layout_mode = 0
-offset_left = 500.0
-offset_top = 500.0
-offset_right = 750.0
-offset_bottom = 555.0
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 454.0
+offset_top = 533.0
+offset_right = -448.0
+offset_bottom = -60.0
 
 [node name="HealthBarCover" type="NinePatchRect" parent="HealthBarControl/HealthBarContainer" unique_id=1759748604]
 layout_mode = 2

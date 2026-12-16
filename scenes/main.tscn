@@ -47,6 +47,7 @@ z_index = -999
 script = SubResource("GDScript_0wfyh")
 
 [node name="Player" parent="." unique_id=191382005 node_paths=PackedStringArray("parts") instance=ExtResource("1_0wfyh")]
+up_direction = Vector2(0, 1)
 parts = {
 "head": NodePath("body/upper/head"),
 "legs": NodePath("body/legs"),
@@ -66,6 +67,7 @@ spawns = NodePath("../Spawns")
 [node name="Timer" type="Timer" parent="WavesManager" unique_id=919615047]
 
 [node name="Spawns" type="Node2D" parent="." unique_id=1306412359]
+z_index = 1
 
 [node name="Marker2D" type="Marker2D" parent="Spawns" unique_id=2017743099]
 position = Vector2(-385, 214)
@@ -80,3 +82,4 @@ position = Vector2(468, -235)
 position = Vector2(-311, -203)
 
 [node name="first_level" parent="." unique_id=810979550 instance=ExtResource("4_jyhfs")]
+z_index = -2
