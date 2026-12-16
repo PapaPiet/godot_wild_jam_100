@@ -4,6 +4,8 @@ var direction: Vector2
 @export var speed: float
 @export var damage: float
 
+var shooter: Node2D
+
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -20,6 +22,6 @@ func _on_timer_timeout() -> void:
 
 
 func _on_body_entered(body: Node2D) -> void:
-	if (body is Enemy):
+	if (body != shooter and body is Entity):
 		body.reduce_health(damage)
 		queue_free()

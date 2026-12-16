@@ -13,6 +13,8 @@ extends CharacterBody2D
 @export var parts: Dictionary [String, AnimatedSprite2D]
 @export var base_x: Dictionary
 @export var base_offset_x: Dictionary
+@export var projectile_scene: PackedScene
+@export var muzzle: Marker2D
 
 func move(input: Vector2):
 	# move needs velocity * speed to move the 2D Object. 
@@ -21,6 +23,14 @@ func move(input: Vector2):
 	velocity = input * speed # Velocity type Vector2
 	move_and_slide()
 
+func spawn_bullet(dir: Vector2):
+	var bullet := projectile_scene.instantiate()
+	bullet.shooter = self
+	bullet.direction = dir
+	bullet.rotation = dir.angle()
+	get_tree().current_scene.add_child(bullet)
+	bullet.global_position = muzzle.global_position
+	
 func die() -> void:
 	queue_free()
 	

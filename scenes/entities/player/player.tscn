@@ -1644,10 +1644,13 @@ animations = [{
 "speed": 10.0
 }]
 
-[node name="player" type="CharacterBody2D" unique_id=1014712633 node_paths=PackedStringArray("parts")]
+[node name="player" type="CharacterBody2D" unique_id=1014712633 node_paths=PackedStringArray("parts") groups=["player"]]
+collision_layer = 2
+collision_mask = 5
 script = ExtResource("1_8akj5")
 entity_name = "player"
 description = "The player"
+health = 1000.0
 speed = 120
 parts = {
 "head": NodePath("body/upper/head"),
@@ -1672,6 +1675,7 @@ texture_filter = 1
 position = Vector2(8, -31)
 sprite_frames = SubResource("SpriteFrames_unuls")
 animation = &"blink_right"
+frame_progress = 0.4948011
 offset = Vector2(14, -9)
 metadata/_aseprite_wizard_interface_config_ = {
 "animation_section": false,
@@ -1804,7 +1808,8 @@ metadata/_aseprite_wizard_source_file_hash_ = "22bda28b5751b14b45e59aff842071b4"
 texture_filter = 1
 position = Vector2(6, 32)
 sprite_frames = SubResource("SpriteFrames_yrf86")
-animation = &"idle_right"
+animation = &"walk_right"
+frame_progress = 0.4144243
 metadata/_aseprite_wizard_interface_config_ = {
 "layer_section": true,
 "output_section": true,

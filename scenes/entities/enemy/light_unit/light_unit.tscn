@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://b4c1bcvux1wik" path="res://scenes/entities/enemy/light_unit/light_unit.gd" id="1_xtvdx"]
 [ext_resource type="Texture2D" uid="uid://b8ifv2wtyraco" path="res://assets/textures/player/head.png" id="2_jo43n"]
+[ext_resource type="PackedScene" uid="uid://dpc6g1x1kp2fo" path="res://scenes/entities/projectile/projectile_enemy.tscn" id="2_vorig"]
 [ext_resource type="Texture2D" uid="uid://d2c5gqplgsy8g" path="res://assets/textures/placeholder4.png" id="3_vorig"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_sd7po"]
@@ -142,12 +143,17 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_txudq"]
 size = Vector2(62, 31)
 
-[node name="LightUnit" type="CharacterBody2D" unique_id=923311228]
+[node name="LightUnit" type="CharacterBody2D" unique_id=923311228 node_paths=PackedStringArray("muzzle")]
+collision_layer = 4
+collision_mask = 3
 script = ExtResource("1_xtvdx")
+attack_range = 450.0
 entity_name = "Drone"
 description = "The drone ist a light unit that tracks the player and deals low demage"
 speed = 200
 current_anim = "idle"
+projectile_scene = ExtResource("2_vorig")
+muzzle = NodePath("bullet_start_point")
 
 [node name="head" type="AnimatedSprite2D" parent="." unique_id=1247173579]
 sprite_frames = SubResource("SpriteFrames_t1hgd")
@@ -156,3 +162,12 @@ animation = &"idle"
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1182556288]
 position = Vector2(0, 0.5)
 shape = SubResource("RectangleShape2D_txudq")
+
+[node name="bullet_start_point" type="Marker2D" parent="." unique_id=1763789738]
+position = Vector2(15, 7)
+
+[node name="wait_to_shoot" type="Timer" parent="." unique_id=1961833697]
+wait_time = 2.0
+autostart = true
+
+[connection signal="timeout" from="wait_to_shoot" to="." method="_on_wait_to_shoot_timeout"]

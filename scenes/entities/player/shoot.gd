@@ -35,7 +35,7 @@ func _physics_process(_delta: float) -> void:
 		if ammo > 0:
 			_shoot()
 		elif Input.is_action_just_pressed("shoot"):
-			_start_reload() # empty mag > reload
+			_start_reload() # empty mag reload
 
 func _wants_to_shoot() -> bool:
 	if automatic:
