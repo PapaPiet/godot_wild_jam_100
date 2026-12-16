@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://cutoim8e8agfi"]
+
+[ext_resource type="Texture2D" uid="uid://fxtrlwab1gqu" path="res://assets/images/health_bar_frame_test.png" id="1_7o6l8"]
+[ext_resource type="Script" uid="uid://72w6n37u6507" path="res://scenes/entities/health_bar/health_bar.gd" id="2_liwin"]
+
+[sub_resource type="Gradient" id="Gradient_df61a"]
+colors = PackedColorArray(0, 0, 0, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_fs5lt"]
+gradient = SubResource("Gradient_df61a")
+fill_from = Vector2(1, 0)
+fill_to = Vector2(0, 0)
+
+[sub_resource type="Gradient" id="Gradient_dtr21"]
+colors = PackedColorArray(0.484375, 0, 0.029588848, 1, 0.484375, 0, 0.029588848, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_s6tem"]
+gradient = SubResource("Gradient_dtr21")
+
+[node name="HealthBarCanvas" type="CanvasLayer" unique_id=1524119314]
+process_mode = 3
+
+[node name="HealthBarControl" type="Control" parent="." unique_id=2069388563]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="HealthBarContainer" type="MarginContainer" parent="HealthBarControl" unique_id=132167360]
+custom_minimum_size = Vector2(100, 30)
+custom_maximum_size = Vector2(400, 120)
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 454.0
+offset_top = 533.0
+offset_right = -448.0
+offset_bottom = -60.0
+
+[node name="HealthBarCover" type="NinePatchRect" parent="HealthBarControl/HealthBarContainer" unique_id=1759748604]
+layout_mode = 2
+texture = ExtResource("1_7o6l8")
+region_rect = Rect2(0, 0, 1000, 220)
+
+[node name="HealthBar" type="TextureProgressBar" parent="HealthBarControl/HealthBarContainer/HealthBarCover" unique_id=1197545444]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 41.0
+offset_top = 19.0
+offset_right = -41.0
+offset_bottom = -16.0
+grow_horizontal = 2
+grow_vertical = 2
+value = 20.0
+allow_greater = true
+allow_lesser = true
+nine_patch_stretch = true
+texture_under = SubResource("GradientTexture2D_fs5lt")
+texture_progress = SubResource("GradientTexture2D_s6tem")
+script = ExtResource("2_liwin")

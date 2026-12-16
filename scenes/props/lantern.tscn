@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dwk4k5733m647"]
+
+[ext_resource type="Texture2D" uid="uid://8piqoxv37451" path="res://assets/textures/environment/props/lantern.png" id="1_tex"]
+
+[node name="lantern" type="StaticBody2D" unique_id=285324675]
+
+[node name="sprite" type="Sprite2D" parent="." unique_id=929681107]
+texture = ExtResource("1_tex")
+centered = false
+offset = Vector2(-61, -256)
+
+[node name="collision" type="CollisionPolygon2D" parent="." unique_id=371822362]
+position = Vector2(17.039995, -13.52)
+scale = Vector2(2.2241375, 2.9425287)
+polygon = PackedVector2Array(1.0565877, 0, 0.39658785, 1.66, -1.493412, 3.08, -4.313412, 4.02, -7.6434126, 4.35, -10.9734125, 4.02, -13.793412, 3.08, -15.6834135, 1.66, -16.34341, 0, -15.6834135, -1.66, -13.793412, -3.08, -10.9734125, -4.02, -7.6434126, -4.35, -4.313412, -4.02, -1.493412, -3.08, 0.39658785, -1.66)

@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://b41ea6dqthnrh"]
+
+[ext_resource type="Texture2D" uid="uid://k7u2uno4337o" path="res://assets/textures/environment/props/sandbag_position.png" id="1_tex"]
+
+[node name="sandbag_position" type="StaticBody2D" unique_id=1301934642]
+
+[node name="sprite" type="Sprite2D" parent="." unique_id=496219831]
+texture = ExtResource("1_tex")
+centered = false
+offset = Vector2(-120, -104)
+
+[node name="collision" type="CollisionPolygon2D" parent="." unique_id=82521070]
+polygon = PackedVector2Array(-36, -28, 45, -33, 120, 2, 91, 25, 34, -3, -17, 1, -79, 57, -113, 36)

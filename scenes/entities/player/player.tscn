@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://crr6kv2y28x50"]
+[gd_scene format=3 uid="uid://dr8f0pvvanmdw"]
 
 [ext_resource type="Script" uid="uid://0res0eyl3xwb" path="res://scenes/entities/player/player.gd" id="1_8akj5"]
 [ext_resource type="Texture2D" uid="uid://b8ifv2wtyraco" path="res://assets/textures/player/head.png" id="2_5sj0x"]
@@ -12,6 +12,7 @@
 [ext_resource type="Script" uid="uid://c374d7q021n8k" path="res://scenes/entities/player/shoot.gd" id="10_ovg4i"]
 [ext_resource type="Script" uid="uid://don5cqpmjj4bd" path="res://scenes/entities/player/player_animation.gd" id="11_7wli1"]
 [ext_resource type="PackedScene" uid="uid://c1xfuvrann75v" path="res://scenes/entities/projectile/projectile.tscn" id="11_j0oqr"]
+[ext_resource type="PackedScene" uid="uid://cmedonicjakao" path="res://scenes/entities/player_hud/player_hud.tscn" id="12_j0oqr"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ovg4i"]
 size = Vector2(65, 121)
@@ -1666,6 +1667,7 @@ shape = SubResource("RectangleShape2D_ovg4i")
 [node name="body" type="Node2D" parent="." unique_id=117626307]
 
 [node name="player_camera" type="Camera2D" parent="body" unique_id=933848270]
+zoom = Vector2(0.6, 0.6)
 
 [node name="upper" type="Node2D" parent="body" unique_id=858880547]
 
@@ -1859,3 +1861,5 @@ projectile_scene = ExtResource("11_j0oqr")
 script = ExtResource("11_7wli1")
 upper = NodePath("../body/upper")
 blink_timer = NodePath("../blink_timer")
+
+[node name="PlayerHudCanvas" parent="." unique_id=925786899 instance=ExtResource("12_j0oqr")]

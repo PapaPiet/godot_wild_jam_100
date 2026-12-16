@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://cyign7m6mctv5"]
+
+[ext_resource type="Texture2D" uid="uid://dh1yoqxwlmlgl" path="res://assets/textures/environment/props/farmhouse.png" id="1_tex"]
+
+[node name="farmhouse" type="StaticBody2D" unique_id=1292345915]
+
+[node name="sprite" type="Sprite2D" parent="." unique_id=1244969340]
+texture = ExtResource("1_tex")
+centered = false
+offset = Vector2(-343, -591.5)
+
+[node name="collision" type="CollisionPolygon2D" parent="." unique_id=1858583629]
+polygon = PackedVector2Array(-15, -246, 322, -59, 1.8, 153.45, -318, -53)
