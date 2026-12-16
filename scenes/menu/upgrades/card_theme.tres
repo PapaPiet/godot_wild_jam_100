@@ -1,0 +1,29 @@
+[gd_resource type="Theme" format=3 uid="uid://do3vyj3vmrwo7"]
+
+[ext_resource type="FontFile" uid="uid://6bwr3vcnox4e" path="res://assets/fonts/normal/m6x11plus.ttf" id="1_6ufo4"]
+
+[resource]
+default_font = ExtResource("1_6ufo4")
+default_font_size = 18
+CardText/base_type = &"Label"
+CardText/colors/font_color = Color(0.9098039, 0.8627451, 0.7529412, 1)
+CardText/colors/font_shadow_color = Color(0, 0, 0, 0.85)
+CardText/constants/line_spacing = 0
+CardText/constants/shadow_offset_x = 1
+CardText/constants/shadow_offset_y = 1
+CardText/constants/shadow_outline_size = 0
+CardText/font_sizes/font_size = 18
+CardTitle/base_type = &"Label"
+CardTitle/colors/font_color = Color(1, 0.8509804, 0.5411765, 1)
+CardTitle/colors/font_shadow_color = Color(0, 0, 0, 0.85)
+CardTitle/constants/line_spacing = 0
+CardTitle/constants/shadow_offset_x = 1
+CardTitle/constants/shadow_offset_y = 1
+CardTitle/constants/shadow_outline_size = 0
+CardTitle/font_sizes/font_size = 18
+Label/colors/font_color = Color(0.9098039, 0.8627451, 0.7529412, 1)
+Label/colors/font_shadow_color = Color(0, 0, 0, 0.85)
+Label/constants/line_spacing = 0
+Label/constants/shadow_offset_x = 1
+Label/constants/shadow_offset_y = 1
+Label/constants/shadow_outline_size = 0
