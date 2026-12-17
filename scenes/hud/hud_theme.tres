@@ -1,0 +1,257 @@
+[gd_resource type="Theme" format=3 uid="uid://dftmrn3nr1vk7"]
+
+[ext_resource type="Texture2D" uid="uid://cg2mc3dey2kig" path="res://assets/textures/healthbar/bars/boss_back.png" id="1_k345t"]
+[ext_resource type="Texture2D" uid="uid://xqbd7jx4knst" path="res://assets/textures/healthbar/bars/boss_fill_red.png" id="2_rt3vh"]
+[ext_resource type="Texture2D" uid="uid://ddkt4po7ni3jc" path="res://assets/textures/healthbar/bars/boss_fill_amber.png" id="3_o7rbq"]
+[ext_resource type="Texture2D" uid="uid://ccx0s8t2wkdfm" path="res://assets/textures/healthbar/bars/boss_fill_green.png" id="4_cjtcd"]
+[ext_resource type="Texture2D" uid="uid://b4ntdgodp6xxl" path="res://assets/textures/healthbar/bars/boss_fill_steel.png" id="5_u08n1"]
+[ext_resource type="Texture2D" uid="uid://ltuy77s6xt7e" path="res://assets/textures/healthbar/bars/enemy_back.png" id="6_pcseh"]
+[ext_resource type="Texture2D" uid="uid://c5n61s1xxjbjl" path="res://assets/textures/healthbar/bars/enemy_fill_red.png" id="7_bjf1h"]
+[ext_resource type="Texture2D" uid="uid://bl8ko5g50g78r" path="res://assets/textures/healthbar/bars/enemy_fill_amber.png" id="8_bxub2"]
+[ext_resource type="Texture2D" uid="uid://b8gb7d8i1csc5" path="res://assets/textures/healthbar/bars/enemy_fill_green.png" id="9_bgb38"]
+[ext_resource type="Texture2D" uid="uid://c3quonopilm1e" path="res://assets/textures/healthbar/bars/enemy_fill_steel.png" id="10_2w54n"]
+[ext_resource type="Texture2D" uid="uid://d05iddjgf0avo" path="res://assets/textures/menu/key.png" id="11_c5ae1"]
+[ext_resource type="Texture2D" uid="uid://sqr7v210kipj" path="res://assets/textures/menu/field.png" id="12_ok1cs"]
+[ext_resource type="Texture2D" uid="uid://cyja878bbw5m8" path="res://assets/textures/healthbar/bars/player_back.png" id="13_pipc2"]
+[ext_resource type="Texture2D" uid="uid://e27veb0ppwvg" path="res://assets/textures/healthbar/bars/player_fill_red.png" id="14_6alg8"]
+[ext_resource type="Texture2D" uid="uid://bhlkjs70xk4w0" path="res://assets/textures/healthbar/bars/player_fill_amber.png" id="15_w8fyp"]
+[ext_resource type="Texture2D" uid="uid://gjbsvafcq7rj" path="res://assets/textures/healthbar/bars/player_fill_green.png" id="16_wsylf"]
+[ext_resource type="Texture2D" uid="uid://b88p4y3jumcba" path="res://assets/textures/healthbar/bars/player_fill_steel.png" id="17_cqiha"]
+[ext_resource type="FontFile" uid="uid://6bwr3vcnox4e" path="res://assets/fonts/normal/m6x11plus.ttf" id="18_isetv"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_2wgmo"]
+content_margin_left = 36.0
+content_margin_top = 16.0
+content_margin_right = 36.0
+content_margin_bottom = 16.0
+texture = ExtResource("1_k345t")
+texture_margin_left = 36.0
+texture_margin_right = 36.0
+axis_stretch_horizontal = 1
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_30r06"]
+content_margin_left = 35.0
+content_margin_top = 16.0
+content_margin_right = 38.0
+content_margin_bottom = 16.0
+texture = ExtResource("2_rt3vh")
+texture_margin_left = 35.0
+texture_margin_right = 38.0
+axis_stretch_horizontal = 1
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_66j5w"]
+content_margin_left = 35.0
+content_margin_top = 16.0
+content_margin_right = 38.0
+content_margin_bottom = 16.0
+texture = ExtResource("3_o7rbq")
+texture_margin_left = 35.0
+texture_margin_right = 38.0
+axis_stretch_horizontal = 1
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rvjya"]
+content_margin_left = 35.0
+content_margin_top = 16.0
+content_margin_right = 38.0
+content_margin_bottom = 16.0
+texture = ExtResource("4_cjtcd")
+texture_margin_left = 35.0
+texture_margin_right = 38.0
+axis_stretch_horizontal = 1
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_w6afy"]
+content_margin_left = 35.0
+content_margin_top = 16.0
+content_margin_right = 38.0
+content_margin_bottom = 16.0
+texture = ExtResource("5_u08n1")
+texture_margin_left = 35.0
+texture_margin_right = 38.0
+axis_stretch_horizontal = 1
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_fh1kx"]
+content_margin_left = 6.0
+content_margin_top = 4.0
+content_margin_right = 6.0
+content_margin_bottom = 5.0
+texture = ExtResource("6_pcseh")
+texture_margin_left = 6.0
+texture_margin_right = 6.0
+axis_stretch_horizontal = 1
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1isel"]
+content_margin_left = 5.0
+content_margin_top = 4.0
+content_margin_right = 6.0
+content_margin_bottom = 5.0
+texture = ExtResource("7_bjf1h")
+texture_margin_left = 5.0
+texture_margin_right = 6.0
+axis_stretch_horizontal = 1
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3p84b"]
+content_margin_left = 5.0
+content_margin_top = 4.0
+content_margin_right = 6.0
+content_margin_bottom = 5.0
+texture = ExtResource("8_bxub2")
+texture_margin_left = 5.0
+texture_margin_right = 6.0
+axis_stretch_horizontal = 1
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3g623"]
+content_margin_left = 5.0
+content_margin_top = 4.0
+content_margin_right = 6.0
+content_margin_bottom = 5.0
+texture = ExtResource("9_bgb38")
+texture_margin_left = 5.0
+texture_margin_right = 6.0
+axis_stretch_horizontal = 1
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_tpiex"]
+content_margin_left = 5.0
+content_margin_top = 4.0
+content_margin_right = 6.0
+content_margin_bottom = 5.0
+texture = ExtResource("10_2w54n")
+texture_margin_left = 5.0
+texture_margin_right = 6.0
+axis_stretch_horizontal = 1
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mnyd1"]
+content_margin_left = 9.0
+content_margin_top = 1.0
+content_margin_right = 9.0
+content_margin_bottom = 5.0
+texture = ExtResource("11_c5ae1")
+texture_margin_left = 5.0
+texture_margin_top = 4.0
+texture_margin_right = 5.0
+texture_margin_bottom = 7.0
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_020i2"]
+content_margin_left = 10.0
+content_margin_top = 8.0
+content_margin_right = 10.0
+content_margin_bottom = 8.0
+texture = ExtResource("12_ok1cs")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3y0fv"]
+content_margin_left = 23.0
+content_margin_top = 16.0
+content_margin_right = 24.0
+content_margin_bottom = 17.0
+texture = ExtResource("13_pipc2")
+texture_margin_left = 23.0
+texture_margin_right = 24.0
+axis_stretch_horizontal = 1
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_h5tym"]
+content_margin_left = 22.0
+content_margin_top = 16.0
+content_margin_right = 26.0
+content_margin_bottom = 17.0
+texture = ExtResource("14_6alg8")
+texture_margin_left = 22.0
+texture_margin_right = 26.0
+axis_stretch_horizontal = 1
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_bufil"]
+content_margin_left = 22.0
+content_margin_top = 16.0
+content_margin_right = 26.0
+content_margin_bottom = 17.0
+texture = ExtResource("15_w8fyp")
+texture_margin_left = 22.0
+texture_margin_right = 26.0
+axis_stretch_horizontal = 1
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_vib0n"]
+content_margin_left = 22.0
+content_margin_top = 16.0
+content_margin_right = 26.0
+content_margin_bottom = 17.0
+texture = ExtResource("16_wsylf")
+texture_margin_left = 22.0
+texture_margin_right = 26.0
+axis_stretch_horizontal = 1
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mdbwy"]
+content_margin_left = 22.0
+content_margin_top = 16.0
+content_margin_right = 26.0
+content_margin_bottom = 17.0
+texture = ExtResource("17_cqiha")
+texture_margin_left = 22.0
+texture_margin_right = 26.0
+axis_stretch_horizontal = 1
+
+[resource]
+default_font = ExtResource("18_isetv")
+default_font_size = 18
+BossBar/base_type = &"ProgressBar"
+BossBar/styles/background = SubResource("StyleBoxTexture_2wgmo")
+BossBar/styles/fill = SubResource("StyleBoxTexture_30r06")
+BossBarAmber/base_type = &"ProgressBar"
+BossBarAmber/styles/background = SubResource("StyleBoxTexture_2wgmo")
+BossBarAmber/styles/fill = SubResource("StyleBoxTexture_66j5w")
+BossBarGreen/base_type = &"ProgressBar"
+BossBarGreen/styles/background = SubResource("StyleBoxTexture_2wgmo")
+BossBarGreen/styles/fill = SubResource("StyleBoxTexture_rvjya")
+BossBarSteel/base_type = &"ProgressBar"
+BossBarSteel/styles/background = SubResource("StyleBoxTexture_2wgmo")
+BossBarSteel/styles/fill = SubResource("StyleBoxTexture_w6afy")
+EnemyBar/base_type = &"ProgressBar"
+EnemyBar/styles/background = SubResource("StyleBoxTexture_fh1kx")
+EnemyBar/styles/fill = SubResource("StyleBoxTexture_1isel")
+EnemyBarAmber/base_type = &"ProgressBar"
+EnemyBarAmber/styles/background = SubResource("StyleBoxTexture_fh1kx")
+EnemyBarAmber/styles/fill = SubResource("StyleBoxTexture_3p84b")
+EnemyBarGreen/base_type = &"ProgressBar"
+EnemyBarGreen/styles/background = SubResource("StyleBoxTexture_fh1kx")
+EnemyBarGreen/styles/fill = SubResource("StyleBoxTexture_3g623")
+EnemyBarSteel/base_type = &"ProgressBar"
+EnemyBarSteel/styles/background = SubResource("StyleBoxTexture_fh1kx")
+EnemyBarSteel/styles/fill = SubResource("StyleBoxTexture_tpiex")
+HudNumber/base_type = &"Label"
+HudNumber/colors/font_color = Color(0.94509804, 0.92156863, 0.74509805, 1)
+HudNumber/colors/font_outline_color = Color(0.05490196, 0.043137256, 0.043137256, 1)
+HudNumber/constants/outline_size = 8
+HudNumber/font_sizes/font_size = 36
+HudTitle/base_type = &"Label"
+HudTitle/colors/font_color = Color(0.94509804, 0.92156863, 0.74509805, 1)
+HudTitle/colors/font_outline_color = Color(0.05490196, 0.043137256, 0.043137256, 1)
+HudTitle/constants/outline_size = 4
+HudTitle/font_sizes/font_size = 18
+KeyHint/base_type = &"Label"
+KeyHint/colors/font_color = Color(0.08235294, 0.05490196, 0.047058824, 1)
+KeyHint/constants/outline_size = 0
+KeyHint/styles/normal = SubResource("StyleBoxTexture_mnyd1")
+Label/colors/font_color = Color(0.8784314, 0.81960785, 0.7058824, 1)
+Label/colors/font_outline_color = Color(0.05490196, 0.043137256, 0.043137256, 1)
+Label/constants/outline_size = 4
+Label/font_sizes/font_size = 18
+PanelContainer/styles/panel = SubResource("StyleBoxTexture_020i2")
+PlayerBar/base_type = &"ProgressBar"
+PlayerBar/styles/background = SubResource("StyleBoxTexture_3y0fv")
+PlayerBar/styles/fill = SubResource("StyleBoxTexture_h5tym")
+PlayerBarAmber/base_type = &"ProgressBar"
+PlayerBarAmber/styles/background = SubResource("StyleBoxTexture_3y0fv")
+PlayerBarAmber/styles/fill = SubResource("StyleBoxTexture_bufil")
+PlayerBarGreen/base_type = &"ProgressBar"
+PlayerBarGreen/styles/background = SubResource("StyleBoxTexture_3y0fv")
+PlayerBarGreen/styles/fill = SubResource("StyleBoxTexture_vib0n")
+PlayerBarSteel/base_type = &"ProgressBar"
+PlayerBarSteel/styles/background = SubResource("StyleBoxTexture_3y0fv")
+PlayerBarSteel/styles/fill = SubResource("StyleBoxTexture_mdbwy")
+ProgressBar/styles/background = SubResource("StyleBoxTexture_3y0fv")
+ProgressBar/styles/fill = SubResource("StyleBoxTexture_h5tym")
