@@ -24,6 +24,10 @@ window/stretch/aspect="expand"
 
 enabled=PackedStringArray("res://addons/AsepriteWizard/plugin.cfg", "res://addons/godot_git/plugin.cfg")
 
+[global_group]
+
+player=""
+
 [gui]
 
 common/auto_focus_strategy=1
@@ -182,6 +186,14 @@ move_down={
 [input_devices]
 
 joypads/ignore_joypad_on_unfocused_application=true
+
+[layer_names]
+
+2d_physics/layer_1="world"
+2d_physics/layer_2="player"
+2d_physics/layer_3="enemy"
+2d_physics/layer_4="player_bullet"
+2d_physics/layer_5="enemy_bullet"
 
 [physics]
 

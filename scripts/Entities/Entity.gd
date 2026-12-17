@@ -13,6 +13,9 @@ extends CharacterBody2D
 @export var parts: Dictionary [String, AnimatedSprite2D]
 @export var base_x: Dictionary
 @export var base_offset_x: Dictionary
+@export var projectile_scene: PackedScene
+@export var muzzle: Marker2D
+
 
 func move(input: Vector2):
 	# move needs velocity * speed to move the 2D Object. 
@@ -21,17 +24,33 @@ func move(input: Vector2):
 	velocity = input * speed # Velocity type Vector2
 	move_and_slide()
 
+func spawn_bullet(dir: Vector2):
+	var bullet := projectile_scene.instantiate()
+	bullet.shooter = self
+	bullet.direction = dir
+	bullet.rotation = dir.angle()
+	get_tree().current_scene.add_child(bullet)
+	bullet.global_position = muzzle.global_position
+	
+func die() -> void:
+	queue_free()
+	
 # Mutate base variables
-func add_health(value: int):
+func add_health(value: float):
 	self.health += value
 	
-func reduce_health(value: int):
-	self.health -= value	
+func reduce_health(value: float):
+	self.health -= value
+	modulate = Color.RED
+	create_tween().tween_property(self, "modulate", Color.WHITE, 0.15)
+
+	if(self.health <= 0):
+		self.die()
 	
-func add_max_health(value: int):
+func add_max_health(value: float):
 	self.max_health += value
 	
-func reduce_max_health(value: int):
+func reduce_max_health(value: float):
 	self.max_health -= value
 	
 func increase_speed(value: int):
