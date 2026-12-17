@@ -58,7 +58,6 @@ parts = {
 [node name="LightUnit" parent="." unique_id=923311228 instance=ExtResource("2_sugp2")]
 visible = false
 position = Vector2(735, -81)
-health = 100.0
 
 [node name="WavesManager" type="Node" parent="." unique_id=120056199 node_paths=PackedStringArray("spawns")]
 script = ExtResource("3_sugp2")

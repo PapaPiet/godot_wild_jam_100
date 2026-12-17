@@ -1,27 +1,45 @@
 extends Control
 
-# Test scene for the upgrade cards, start it with F6
-
 const CARD := preload("res://scenes/menu/upgrades/card.tscn")
+
+# Array for all different upgrade types
+@export var all_upgrades: Array[UpgradeData] = []
+@export var player: Entity
 
 @onready var row: HBoxContainer = $row
 
-func _ready() -> void:
-	_add_card("Schnellfeuer", "Du schießt 20 % schneller.", Card.Rarity.COMMON)
-	_add_card("Panzerung", "+25 Leben", Card.Rarity.EPIC)
-	_add_card("Magazin", "+6 Schuss pro Magazin.", Card.Rarity.LEGENDARY)
 
-	await get_tree().create_timer(1.0).timeout
+func _ready() -> void:
+	process_mode = Node.PROCESS_MODE_ALWAYS
+	hide()
+
+# Initializes upgrade overlay, shuffles the array and
+# chooses the first three upgrades
+func show_upgrades() -> void:
+	for child in row.get_children():
+		child.queue_free()
+
+	var pool := all_upgrades.duplicate()
+	pool.shuffle()
+	
+	for data in pool.slice(0, min(3, pool.size())):
+		var card = CARD.instantiate()
+		card.setup(data)
+		card.chosen.connect(_on_card_chosen)
+		row.add_child(card)
+
+# Show the upgrade screen and pause game
+	show()
+	get_tree().paused = true
+
+	await get_tree().create_timer(0.5, true).timeout
 	for card: Card in row.get_children():
 		card.reveal()
 
-func _add_card(title: String, text: String, rarity: Card.Rarity) -> void:
-	var card: Card = CARD.instantiate()
-	card.title = title
-	card.text = text
-	card.rarity = rarity
-	card.chosen.connect(_on_card_chosen)
-	row.add_child(card)
-
 func _on_card_chosen(card: Card) -> void:
 	print("Gewählt: ", card.title)
+	if player != null:
+		card.apply(player)
+	# Hides upgrade menu again after the player chose an upgrade
+	hide()
+	get_tree().paused = false

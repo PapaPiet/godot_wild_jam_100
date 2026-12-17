@@ -3,11 +3,12 @@
 importer="aseprite_wizard.plugin.noop"
 type="PackedDataContainer"
 uid="uid://b618dqggpw176"
-valid=false
+path="res://.godot/imported/rat_head.aseprite-414c0d4427ae28d766bccea600dba911.res"
 
 [deps]
 
 source_file="res://assets/textures/player/rat_head.aseprite"
+dest_files=["res://.godot/imported/rat_head.aseprite-414c0d4427ae28d766bccea600dba911.res"]
 
 [params]
 

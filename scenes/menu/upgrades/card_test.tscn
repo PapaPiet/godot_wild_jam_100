@@ -1,8 +1,10 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://bwi7f8j43mqd8"]
 
-[ext_resource type="Script" path="res://scenes/menu/upgrades/card_test.gd" id="1_test"]
+[ext_resource type="Script" uid="uid://d3860y1qaumy3" path="res://scenes/menu/upgrades/card_test.gd" id="1_test"]
+[ext_resource type="Script" uid="uid://dy0pj5i0io2al" path="res://scenes/menu/upgrades/upgrade_data.gd" id="2_xdeqe"]
+[ext_resource type="Resource" uid="uid://d1qv0fy48blth" path="res://scenes/menu/upgrades/upgrade_health.tres" id="3_rsbvu"]
 
-[node name="card_test" type="Control"]
+[node name="card_test" type="Control" unique_id=1181093438]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -10,8 +12,9 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_test")
+all_upgrades = Array[ExtResource("2_xdeqe")]([ExtResource("3_rsbvu")])
 
-[node name="background" type="ColorRect" parent="."]
+[node name="background" type="ColorRect" parent="." unique_id=693829280]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -21,7 +24,7 @@ grow_vertical = 2
 mouse_filter = 2
 color = Color(0.16, 0.18, 0.21, 1)
 
-[node name="row" type="HBoxContainer" parent="."]
+[node name="row" type="HBoxContainer" parent="." unique_id=84067520]
 layout_mode = 0
 offset_left = 46.0
 offset_top = 64.0
