@@ -5,6 +5,8 @@ extends Node
 @export var enemies: Array[PackedScene] = [preload("res://scenes/entities/enemy/light_unit/light_unit.tscn")]
 # Timer node under waves_manager so we can pause between the waves
 @onready var timer: Timer = $Timer
+# Control for upgrade pop up
+@export var upgrade_menu: Control
 
 # wave number and how many enemies are left
 var wave := 0
@@ -25,9 +27,22 @@ func spawn_enemy() -> void:
 	
 func next_wave() -> void: 
 	wave += 1 # Wave + 1 Math
+	# Upgrade every fifth wave (modulo 5 = 0)
+	if wave % 5 == 0 and upgrade_menu != null:
+		upgrade_menu.show_upgrades()
 	enemies_left = 4 # enemies that spawn are 4 because we only have 4 markers so
 	# Issue enemies can spawn in the same marker even if there is already an enemy fuck Piet for that
 	print("Wave", wave) # just prints at what fucking wave we on
 	
 	for i in enemies_left: # just spawns all the enemies that are in enemies_left
 		spawn_enemy() 
+		
+func skip_wave() -> void:
+	timer.stop()
+	for enemy in get_tree().get_nodes_in_group("enemy"):
+		enemy.queue_free()
+	next_wave()
+	
+func _input(event: InputEvent) -> void:
+	if event.is_action_pressed("ui_accept"):
+		skip_wave()
