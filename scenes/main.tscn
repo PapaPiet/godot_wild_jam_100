@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://kq8xsbv45qbx" path="res://scenes/entities/enemy/light_unit/light_unit.tscn" id="2_sugp2"]
 [ext_resource type="Script" uid="uid://dqj4jsoqxk7rt" path="res://scripts/waves_system/waves_manager.gd" id="3_sugp2"]
 [ext_resource type="PackedScene" uid="uid://bru3hfbgnfxio" path="res://scenes/levels/first_level.tscn" id="4_jyhfs"]
+[ext_resource type="PackedScene" path="res://scenes/menu/upgrades/card_test.tscn" id="5_tbgi4"]
 
 [sub_resource type="GDScript" id="GDScript_0wfyh"]
 script/source = "extends Node
@@ -59,9 +60,10 @@ parts = {
 visible = false
 position = Vector2(735, -81)
 
-[node name="WavesManager" type="Node" parent="." unique_id=120056199 node_paths=PackedStringArray("spawns")]
+[node name="WavesManager" type="Node" parent="." unique_id=120056199 node_paths=PackedStringArray("spawns", "upgrade_menu")]
 script = ExtResource("3_sugp2")
 spawns = NodePath("../Spawns")
+upgrade_menu = NodePath("../CanvasLayer/card_test")
 
 [node name="Timer" type="Timer" parent="WavesManager" unique_id=919615047]
 
@@ -82,3 +84,8 @@ position = Vector2(-311, -203)
 
 [node name="first_level" parent="." unique_id=810979550 instance=ExtResource("4_jyhfs")]
 z_index = -2
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2015197437]
+
+[node name="card_test" parent="CanvasLayer" unique_id=1181093438 node_paths=PackedStringArray("player") instance=ExtResource("5_tbgi4")]
+player = NodePath("../../Player")
