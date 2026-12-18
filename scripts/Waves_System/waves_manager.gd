@@ -4,8 +4,8 @@ extends Node
 # Level node so we can grab the floor tiles
 @export var level: Node2D
 # Min and max spawn distance around the player lol
-@export var min_spawn_radius := 400.0
-@export var max_spawn_radius := 800.0
+@export var min_spawn_radius := 800.0
+@export var max_spawn_radius := 1200.0
 # Takes the light_unit
 @export var enemies: Array[PackedScene] = [preload("res://scenes/entities/enemy/light_unit/light_unit.tscn")]
 # Timer node under waves_manager so we can pause between the waves
