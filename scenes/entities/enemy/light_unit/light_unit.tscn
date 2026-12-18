@@ -143,11 +143,12 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_txudq"]
 size = Vector2(62, 31)
 
-[node name="LightUnit" type="CharacterBody2D" unique_id=923311228 node_paths=PackedStringArray("muzzle")]
+[node name="LightUnit" type="CharacterBody2D" unique_id=923311228 node_paths=PackedStringArray("nav_agent", "muzzle")]
 collision_layer = 4
 collision_mask = 3
 script = ExtResource("1_xtvdx")
 attack_range = 450.0
+nav_agent = NodePath("NavigationAgent2D")
 entity_name = "Drone"
 description = "The drone ist a light unit that tracks the player and deals low demage"
 speed = 200
@@ -169,5 +170,10 @@ position = Vector2(15, 7)
 [node name="wait_to_shoot" type="Timer" parent="." unique_id=1961833697]
 wait_time = 2.0
 autostart = true
+
+[node name="NavigationAgent2D" type="NavigationAgent2D" parent="." unique_id=886977992]
+path_desired_distance = 15.0
+target_desired_distance = 15.0
+debug_enabled = true
 
 [connection signal="timeout" from="wait_to_shoot" to="." method="_on_wait_to_shoot_timeout"]
