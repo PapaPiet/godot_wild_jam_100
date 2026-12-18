@@ -15,6 +15,8 @@ signal shot_fired(direction: Vector2)
 var ammo := 0
 var shooting := false
 var reloading := false
+## No shooting (sprinting); reloading still works
+var blocked := false
 
 func _ready() -> void:
 	for w: AnimatedSprite2D in [weapon_back, weapon_front]:
@@ -31,6 +33,8 @@ func _physics_process(_delta: float) -> void:
 		return
 	if Input.is_action_just_pressed("reload") and ammo < mag_size:
 		_start_reload()
+	elif blocked:
+		return
 	elif _wants_to_shoot() and not shooting:
 		if ammo > 0:
 			_shoot()
