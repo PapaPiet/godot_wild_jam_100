@@ -1,0 +1,59 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bwgpt0b0rc54e"]
+
+[ext_resource type="Texture2D" uid="uid://dy4fhgqgyvfpy" path="res://assets/textures/enemies/drone/drone_gun_idle.png" id="1_vwugv"]
+[ext_resource type="Texture2D" uid="uid://kd6aiit2khau" path="res://assets/textures/enemies/drone/drone_gun_shoot.png" id="2_j4gy4"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_plv25"]
+atlas = ExtResource("1_vwugv")
+region = Rect2(0, 0, 83, 69)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pwwah"]
+atlas = ExtResource("1_vwugv")
+region = Rect2(83, 0, 83, 69)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_popql"]
+atlas = ExtResource("2_j4gy4")
+region = Rect2(0, 0, 83, 69)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kquvm"]
+atlas = ExtResource("2_j4gy4")
+region = Rect2(83, 0, 83, 69)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dw7vi"]
+atlas = ExtResource("2_j4gy4")
+region = Rect2(166, 0, 83, 69)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_deyrq"]
+atlas = ExtResource("2_j4gy4")
+region = Rect2(249, 0, 83, 69)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_plv25")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pwwah")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 2.2222222222222223
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_popql")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kquvm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dw7vi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_deyrq")
+}],
+"loop": 0,
+"name": &"shoot",
+"speed": 20.0
+}]

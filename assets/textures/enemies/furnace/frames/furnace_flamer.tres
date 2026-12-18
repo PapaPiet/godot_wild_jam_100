@@ -1,0 +1,45 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://kyy71p4s33sh"]
+
+[ext_resource type="Texture2D" uid="uid://cxg7i6lxuyigg" path="res://assets/textures/enemies/furnace/furnace_flamer_burn.png" id="1_2jukv"]
+[ext_resource type="Texture2D" uid="uid://ds6q0fky785vx" path="res://assets/textures/enemies/furnace/furnace_flamer_idle.png" id="2_808u1"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_soroy"]
+atlas = ExtResource("1_2jukv")
+region = Rect2(0, 0, 193, 91)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y8h68"]
+atlas = ExtResource("1_2jukv")
+region = Rect2(193, 0, 193, 91)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3vf56"]
+atlas = ExtResource("2_808u1")
+region = Rect2(0, 0, 193, 91)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d7o3n"]
+atlas = ExtResource("2_808u1")
+region = Rect2(193, 0, 193, 91)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_soroy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y8h68")
+}],
+"loop": 1,
+"name": &"burn",
+"speed": 16.666666666666668
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3vf56")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d7o3n")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 7.142857142857143
+}]
