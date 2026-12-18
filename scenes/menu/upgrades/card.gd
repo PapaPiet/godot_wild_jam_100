@@ -34,6 +34,7 @@ const FLIP_TIME := 0.12
 
 var face_up: bool = false
 var highlighted: bool = false
+var upgrade_data: UpgradeData
 
 @onready var visual: Control = $visual
 @onready var hover_glow: AnimatedSprite2D = $visual/hover_glow
@@ -41,6 +42,14 @@ var highlighted: bool = false
 @onready var sprite: AnimatedSprite2D = $visual/sprite
 @onready var title_label: Label = $visual/title
 @onready var text_label: Label = $visual/text
+
+#card gets upgrade data 
+func setup(data: UpgradeData) -> void:
+	upgrade_data = data
+	title = data.title
+	text  = data.text
+	rarity = data.rarity
+	picture = data.picture
 
 func _ready() -> void:
 	disabled = true # not clickable until the card is revealed
@@ -52,8 +61,19 @@ func _ready() -> void:
 	_refresh()
 
 # Override this in a child class to give the card an effect
-func apply(_target: Entity) -> void:
-	pass
+func apply(target: Entity) -> void:
+	if upgrade_data == null or target == null:
+		return
+	
+	#cases for different upgrade types -> basically the same as if & elif
+	match upgrade_data.stat_type:
+		UpgradeData.StatType.HEALTH:
+			target.add_max_health(upgrade_data.value)
+			target.add_health(upgrade_data.value)
+		UpgradeData.StatType.MOVEMENT_SPEED:
+			target.increase_speed(int(upgrade_data.value))
+		UpgradeData.StatType.BULLET_SPEED:
+			pass
 
 # Flips the card from the back to the front
 func reveal() -> void:
