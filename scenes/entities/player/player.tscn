@@ -62,7 +62,6 @@ zoom = Vector2(0.6, 0.6)
 [node name="upper" type="Node2D" parent="body" unique_id=858880547]
 
 [node name="head" type="AnimatedSprite2D" parent="body/upper" unique_id=1977102381]
-z_index = 1
 texture_filter = 1
 position = Vector2(8, -31)
 sprite_frames = ExtResource("frames_head")
@@ -85,7 +84,6 @@ animation = &"idle_right"
 position = Vector2(-6, -26)
 
 [node name="weapon_front" type="AnimatedSprite2D" parent="body/upper/shoulder" unique_id=1024386515]
-z_index = 2
 texture_filter = 1
 sprite_frames = ExtResource("frames_weapon_front")
 animation = &"reload_right"

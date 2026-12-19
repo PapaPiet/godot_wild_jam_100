@@ -333,6 +333,7 @@ agent_radius = 20.0
 y_sort_enabled = true
 
 [node name="floor" type="Node2D" parent="." unique_id=1677645624]
+z_index = -10
 
 [node name="snow" type="TileMapLayer" parent="floor" unique_id=2051112964]
 material = SubResource("ShaderMaterial_ld05k")
@@ -389,6 +390,196 @@ material = SubResource("Mat_rubble")
 tile_set = ExtResource("4_3kh8m")
 
 [node name="decals" type="Node2D" parent="floor" unique_id=657613612]
+z_index = 5
+
+[node name="stones" parent="floor/decals" unique_id=8427154 instance=ExtResource("39_pwriy")]
+position = Vector2(80, -728)
+
+[node name="stones2" parent="floor/decals" unique_id=1424021892 instance=ExtResource("39_pwriy")]
+position = Vector2(44, -760)
+
+[node name="stones3" parent="floor/decals" unique_id=1200774628 instance=ExtResource("39_pwriy")]
+position = Vector2(96, -768)
+
+[node name="stones4" parent="floor/decals" unique_id=1727471429 instance=ExtResource("39_pwriy")]
+position = Vector2(384, -728)
+
+[node name="stones5" parent="floor/decals" unique_id=1939090110 instance=ExtResource("39_pwriy")]
+position = Vector2(422, -762)
+
+[node name="stones6" parent="floor/decals" unique_id=1146364608 instance=ExtResource("39_pwriy")]
+position = Vector2(488, -752)
+
+[node name="stones7" parent="floor/decals" unique_id=921204988 instance=ExtResource("39_pwriy")]
+position = Vector2(488, -802)
+
+[node name="stones8" parent="floor/decals" unique_id=488806665 instance=ExtResource("39_pwriy")]
+position = Vector2(1504, -1104)
+
+[node name="stones9" parent="floor/decals" unique_id=1784648784 instance=ExtResource("39_pwriy")]
+position = Vector2(1440, -1104)
+
+[node name="stones10" parent="floor/decals" unique_id=18321727 instance=ExtResource("39_pwriy")]
+position = Vector2(1392, -1128)
+
+[node name="rat_head_pike" parent="floor/decals" unique_id=464547698 instance=ExtResource("42_2bsld")]
+position = Vector2(846, 968)
+
+[node name="rat_head_pike3" parent="floor/decals" unique_id=1423198975 instance=ExtResource("42_2bsld")]
+position = Vector2(958, 928)
+
+[node name="rat_head_pike4" parent="floor/decals" unique_id=321813433 instance=ExtResource("42_2bsld")]
+position = Vector2(886, 803)
+
+[node name="rat_head_pike5" parent="floor/decals" unique_id=164483188 instance=ExtResource("42_2bsld")]
+position = Vector2(1086, 867)
+
+[node name="rat_head" parent="floor/decals" unique_id=1192693655 instance=ExtResource("46_kyohu")]
+position = Vector2(-616, 72)
+
+[node name="rat_head2" parent="floor/decals" unique_id=972871113 instance=ExtResource("46_kyohu")]
+position = Vector2(-424, -224)
+
+[node name="rat_head3" parent="floor/decals" unique_id=399319594 instance=ExtResource("46_kyohu")]
+position = Vector2(-72, -808)
+
+[node name="rat_head4" parent="floor/decals" unique_id=260547229 instance=ExtResource("46_kyohu")]
+position = Vector2(-280, -864)
+
+[node name="blood_stain" parent="floor/decals" unique_id=1717310484 instance=ExtResource("49_3iw0j")]
+z_index = 0
+position = Vector2(-4216, -280)
+
+[node name="crater_large" parent="floor/decals" unique_id=2098915798 instance=ExtResource("50_8pgny")]
+z_index = 0
+position = Vector2(2328, 224)
+
+[node name="crater_large8" parent="floor/decals" unique_id=194792215 instance=ExtResource("50_8pgny")]
+z_index = 0
+position = Vector2(3296, -1192)
+
+[node name="crater_large9" parent="floor/decals" unique_id=1976591482 instance=ExtResource("50_8pgny")]
+z_index = 0
+position = Vector2(592, -960)
+
+[node name="crater_large10" parent="floor/decals" unique_id=1786440043 instance=ExtResource("50_8pgny")]
+z_index = 0
+position = Vector2(-2112, -728)
+
+[node name="crater_large11" parent="floor/decals" unique_id=1966143217 instance=ExtResource("50_8pgny")]
+z_index = 0
+position = Vector2(-3592, -1152)
+
+[node name="crater_large12" parent="floor/decals" unique_id=1506531261 instance=ExtResource("50_8pgny")]
+z_index = 0
+position = Vector2(-2512, -1584)
+
+[node name="crater_large13" parent="floor/decals" unique_id=726708406 instance=ExtResource("50_8pgny")]
+z_index = 0
+position = Vector2(-1432, -2016)
+
+[node name="crater_large14" parent="floor/decals" unique_id=423672046 instance=ExtResource("50_8pgny")]
+z_index = 0
+position = Vector2(205, -1744)
+
+[node name="crater_large15" parent="floor/decals" unique_id=802008578 instance=ExtResource("50_8pgny")]
+z_index = 0
+position = Vector2(-390, 1216)
+
+[node name="crater_large16" parent="floor/decals" unique_id=264543203 instance=ExtResource("50_8pgny")]
+z_index = 0
+position = Vector2(-1152, 2888)
+
+[node name="crater_small" parent="floor/decals" unique_id=1471079671 instance=ExtResource("51_0vac8")]
+z_index = 0
+position = Vector2(-250, 1152)
+
+[node name="crater_small11" parent="floor/decals" unique_id=1667949827 instance=ExtResource("51_0vac8")]
+z_index = 0
+position = Vector2(-1056, 2808)
+
+[node name="crater_small12" parent="floor/decals" unique_id=1406815433 instance=ExtResource("51_0vac8")]
+z_index = 0
+position = Vector2(752, 2230)
+
+[node name="crater_small13" parent="floor/decals" unique_id=1869773067 instance=ExtResource("51_0vac8")]
+z_index = 0
+position = Vector2(2560, 1652)
+
+[node name="crater_small14" parent="floor/decals" unique_id=919430251 instance=ExtResource("51_0vac8")]
+z_index = 0
+position = Vector2(4200, 392)
+
+[node name="crater_small15" parent="floor/decals" unique_id=1745467396 instance=ExtResource("51_0vac8")]
+z_index = 0
+position = Vector2(4088, -704)
+
+[node name="crater_small16" parent="floor/decals" unique_id=322111775 instance=ExtResource("51_0vac8")]
+z_index = 0
+position = Vector2(-3832, -2040)
+
+[node name="rat_head_pike2" parent="floor/decals" unique_id=1057069469 instance=ExtResource("42_2bsld")]
+position = Vector2(-2742, -1912)
+
+[node name="crater_small2" parent="floor/decals" unique_id=1670661055 instance=ExtResource("51_0vac8")]
+z_index = 0
+position = Vector2(1576, 874)
+
+[node name="crater_small3" parent="floor/decals" unique_id=528911424 instance=ExtResource("51_0vac8")]
+z_index = 0
+position = Vector2(2936, 1488)
+
+[node name="crater_small4" parent="floor/decals" unique_id=545801640 instance=ExtResource("51_0vac8")]
+z_index = 0
+position = Vector2(1207, 1636)
+
+[node name="crater_small5" parent="floor/decals" unique_id=983428655 instance=ExtResource("51_0vac8")]
+z_index = 0
+position = Vector2(1603, 2250)
+
+[node name="crater_small6" parent="floor/decals" unique_id=118978961 instance=ExtResource("51_0vac8")]
+z_index = 0
+position = Vector2(-3727, 2800)
+
+[node name="crater_small7" parent="floor/decals" unique_id=302648421 instance=ExtResource("51_0vac8")]
+z_index = 0
+position = Vector2(-2367, 3414)
+
+[node name="crater_small8" parent="floor/decals" unique_id=759479874 instance=ExtResource("51_0vac8")]
+z_index = 0
+position = Vector2(-3887, 3248)
+
+[node name="crater_small9" parent="floor/decals" unique_id=1648365372 instance=ExtResource("51_0vac8")]
+z_index = 0
+position = Vector2(-3160, 3560)
+
+[node name="crater_small10" parent="floor/decals" unique_id=122826258 instance=ExtResource("51_0vac8")]
+z_index = 0
+position = Vector2(-4160, 2352)
+
+[node name="crater_large2" parent="floor/decals" unique_id=595206361 instance=ExtResource("50_8pgny")]
+z_index = 0
+position = Vector2(-3560, 2594)
+
+[node name="crater_large3" parent="floor/decals" unique_id=1413651603 instance=ExtResource("50_8pgny")]
+z_index = 0
+position = Vector2(-4064, 2896)
+
+[node name="crater_large4" parent="floor/decals" unique_id=785569533 instance=ExtResource("50_8pgny")]
+z_index = 0
+position = Vector2(1504, 1151)
+
+[node name="crater_large5" parent="floor/decals" unique_id=1013173652 instance=ExtResource("50_8pgny")]
+z_index = 0
+position = Vector2(-2184, 3552)
+
+[node name="crater_large6" parent="floor/decals" unique_id=835457226 instance=ExtResource("50_8pgny")]
+z_index = 0
+position = Vector2(1520, -2136)
+
+[node name="crater_large7" parent="floor/decals" unique_id=1613790087 instance=ExtResource("50_8pgny")]
+z_index = 0
+position = Vector2(-2040, 458)
 
 [node name="levels" type="Node2D" parent="." unique_id=68271590 groups=["navigation_polygon_source_geometry_group"]]
 y_sort_enabled = true
@@ -421,7 +612,6 @@ tile_set = ExtResource("4_3kh8m")
 y_sort_origin = 1
 
 [node name="walls_brick" type="TileMapLayer" parent="levels" unique_id=1812056659]
-z_index = 1
 y_sort_enabled = true
 material = SubResource("Mat_walls_brick")
 tile_map_data = PackedByteArray("AABe//P/AgABAAAAAABf//T/AgABAAAAAABg//X/AgABAAAAAABh//b/AgABAAAAAABi//f/AgABAAAAAABj//j/AgABAAAAAABk//n/AgABAAAAAABl//r/AgABAAAAAABm//v/AgABAAAAAABn//z/AgABAAAAAABo//3/AgABAAAAAABp//7/AgABAAAAAABq////AgABAAAAAABr/wAAAgABAAAAAABs/wEAAgABAAAAAABt/wIAAgABAAAAAABu/wMAAgABAAAAAABv/wQAAgABAAAAAABw/wUAAgABAAAAAABx/wYAAgABAAAAAABy/wcAAgABAAAAAABz/wgAAgABAAAAAAB0/wkAAgABAAAAAAB1/woAAgABAAAAAAB2/wsAAgABAAAAAAB3/wwAAgABAAAAAAB4/w0AAgABAAAAAAB5/w4AAgABAAAAAAB6/w8AAgABAAAAAAB7/xAAAgABAAAAAAB8/xEAAgABAAAAAAB9/xIAAgABAAAAAAB+/xMAAgABAAAAAAB//xQAAgABAAAAAACA/xUAAgABAAAAAACB/xYAAgABAAAAAACC/xcAAgABAAAAAACD/xgAAgABAAAAAACD/xkAAgABAAAAAACE/xkAAgABAAAAAACE/xoAAgABAAAAAACF/xoAAgABAAAAAACF/xsAAgABAAAAAACG/xsAAgABAAAAAACG/xwAAgABAAAAAACH/xwAAgABAAAAAACH/x0AAgABAAAAAACI/x0AAgABAAAAAACI/x4AAgABAAAAAACJ/x4AAgABAAAAAACJ/x8AAgABAAAAAACK/x8AAgABAAAAAACK/yAAAgABAAAAAACL/yAAAgABAAAAAACL/yEAAgABAAAAAACM/yEAAgABAAAAAACM/yIAAgABAAAAAACN/yIAAgABAAAAAACN/yMAAgABAAAAAACO/yMAAgABAAAAAACO/yQAAgABAAAAAACP/yQAAgABAAAAAACP/yUAAgABAAAAAACQ/yUAAgABAAAAAACQ/yYAAgABAAAAAACR/yYAAgABAAAAAACR/ycAAgABAAAAAACS/ycAAgABAAAAAACS/ygAAgABAAAAAACT/ygAAgABAAAAAACT/ykAAgABAAAAAACU/ykAAgABAAAAAACU/yoAAgABAAAAAACV/yoAAgABAAAAAACV/ysAAgABAAAAAACW/ysAAgABAAAAAACW/ywAAgABAAAAAACX/ywAAgABAAAAAACX/y0AAgABAAAAAACY/y0AAgABAAAAAACY/y4AAgABAAAAAACZ/y4AAgABAAAAAACZ/y8AAgABAAAAAACa/y8AAgABAAAAAACa/zAAAgABAAAAAACb/zAAAgABAAAAAACb/zEAAgABAAAAAACc/zEAAgABAAAAAACc/zIAAgABAAAAAACd/zIAAgABAAAAAACd/zMAAgABAAAAAACe/zMAAgABAAAAAACe/zQAAgABAAAAAACf/zQAAgABAAAAAACf/zUAAgABAAAAAACg/zUAAgABAAAAAACg/zYAAgABAAAAAACh/zYAAgABAAAAAACh/zcAAgABAAAAAACi/zcAAgABAAAAAACi/zgAAgABAAAAAACj/zgAAgABAAAAAACj/zkAAgABAAAAAACk/zkAAgABAAAAAACk/zoAAgABAAAAAACl/zoAAgABAAAAAACl/zsAAgABAAAAAACm/zsAAgABAAAAAACm/zwAAgABAAAAAACn/zwAAgABAAAAAACn/z0AAgABAAAAAACo/z0AAgABAAAAAACo/z4AAgABAAAAAACp/z4AAgABAAAAAACp/z8AAgABAAAAAACq/z8AAgABAAAAAACq/0AAAgABAAAAAACr/0AAAgABAAAAAACr/0EAAgABAAAAAACs/0EAAgABAAAAAACs/0IAAgABAAAAAACt/0IAAgABAAAAAACt/0MAAgABAAAAAACu/0MAAgABAAAAAACu/0QAAgABAAAAAACv/0QAAgABAAAAAACv/0UAAgABAAAAAACw/0UAAgABAAAAAACw/0YAAgABAAAAAACx/0YAAgABAAAAAACx/0cAAgABAAAAAACy/0cAAgABAAAAAACy/0gAAgABAAAAAACz/0gAAgABAAAAAACz/0kAAgABAAAAAAC0/0kAAgABAAAAAAC0/0oAAgABAAAAAAC1/0oAAgABAAAAAAC1/0sAAgABAAAAAAC2/0sAAgABAAAAAAC2/0wAAgABAAAAAAC3/0wAAgABAAAAAAC3/00AAgABAAAAAAC4/00AAgABAAAAAAC4/04AAgABAAAAAAC5/04AAgABAAAAAAC5/08AAgABAAAAAAC6/08AAgABAAAAAAC6/1AAAgABAAAAAAC7/1AAAgABAAAAAAC7/1EAAgABAAAAAAC8/1EAAgABAAAAAAC8/1IAAgABAAAAAAC9/1IAAgABAAAAAAC9/1MAAgABAAAAAAC+/1MAAgABAAAAAAC+/1QAAgABAAAAAAC//1QAAgABAAAAAAC//1UAAgABAAAAAADA/1UAAgABAAAAAADA/1YAAgABAAAAAADB/1YAAgABAAAAAADB/1cAAgABAAAAAADC/1cAAgABAAAAAADC/1gAAgABAAAAAADD/1gAAgABAAAAAADD/1kAAgABAAAAAADE/1kAAgABAAAAAADE/1oAAgABAAAAAADF/1oAAgABAAAAAADF/1sAAgABAAAAAADG/1sAAgABAAAAAADG/1wAAgABAAAAAADH/1wAAgABAAAAAADH/10AAgABAAAAAADI/10AAgABAAAAAADI/14AAgABAAAAAADJ/14AAgABAAAAAADJ/18AAgABAAAAAADK/18AAgABAAAAAADK/2AAAgABAAAAAADL/2AAAgABAAAAAADL/2EAAgABAAAAAADM/2EAAgABAAAAAADM/2IAAgABAAAAAADN/2IAAgABAAAAAADN/2MAAgABAAAAAADO/2MAAgABAAAAAADO/2QAAgABAAAAAADP/2QAAgABAAAAAADP/2UAAgABAAAAAADQ/2UAAgABAAAAAADQ/2YAAgABAAAAAADR/2YAAgABAAAAAADR/2cAAgABAAAAAADS/2cAAgABAAAAAADS/2gAAgABAAAAAADT/2gAAgABAAAAAADT/2kAAgABAAAAAADU/2kAAgABAAAAAADU/2oAAgABAAAAAADV/2oAAgABAAAAAADV/2sAAgABAAAAAADW/2sAAgABAAAAAADW/2wAAgABAAAAAADX/2wAAgABAAAAAADX/20AAgABAAAAAADY/20AAgABAAAAAADY/24AAgABAAAAAADZ/24AAgABAAAAAADZ/28AAgABAAAAAADa/28AAgABAAAAAADa/3AAAgABAAAAAADb/3AAAgABAAAAAADb/3EAAgABAAAAAADc/3EAAgABAAAAAADc/3IAAgABAAAAAADd/3IAAgABAAAAAADd/3MAAgABAAAAAADe/3MAAgABAAAAAADe/3QAAgABAAAAAADf/3QAAgABAAAAAADf/3UAAgABAAAAAADg/3UAAgABAAAAAADg/3YAAgABAAAAAADh/3YAAgABAAAAAADh/3cAAgABAAAAAADi/3cAAgABAAAAAADi/3gAAgABAAAAAADj/3gAAgABAAAAAADj/3kAAgABAAAAAADk/3kAAgABAAAAAADk/3oAAgABAAAAAADl/3oAAgABAAAAAADl/3sAAgABAAAAAADm/3sAAgABAAAAAADm/3wAAgABAAAAAADn/3wAAgABAAAAAADn/30AAgABAAAAAADo/30AAgABAAAAAADo/34AAgABAAAAAADp/34AAgABAAAAAADp/38AAgABAAAAAADq/38AAgABAAAAAADq/4AAAgABAAAAAADr/4AAAgABAAAAAADr/4EAAgABAAAAAADs/4EAAgABAAAAAADs/4IAAgABAAAAAADt/4IAAgABAAAAAADt/4MAAgABAAAAAADu/4MAAgABAAAAAADu/4QAAgABAAAAAADv/4QAAgABAAAAAADv/4UAAgABAAAAAADw/4UAAgABAAAAAADw/4YAAgABAAAAAADx/4YAAgABAAAAAADx/4cAAgABAAAAAADy/4cAAgABAAAAAADy/4gAAgABAAAAAADz/4gAAgABAAAAAADz/4kAAgABAAAAAAD0/4kAAgABAAAAAAD0/4oAAgABAAAAAAD1/4oAAgABAAAAAAD1/4sAAgABAAAAAAD2/4sAAgABAAAAAAD2/4wAAgABAAAAAAD3/4wAAgABAAAAAAD3/40AAgABAAAAAAD4/40AAgABAAAAAAD4/44AAgABAAAAAAD5/44AAgABAAAAAAD5/48AAgABAAAAAAD6/48AAgABAAAAAAD6/5AAAgABAAAAAAD7/5AAAgABAAAAAAD7/5EAAgABAAAAAAD8/5EAAgABAAAAAAD8/5IAAgABAAAAAAD9/5IAAgABAAAAAAD9/5MAAgABAAAAAAD+/5MAAgABAAAAAAD+/5QAAgABAAAAAAD//5QAAgABAAAAAAD//5UAAgABAAAAAAAAAJUAAgABAAAAAAAAAJYAAgABAAAAAAABAJYAAgABAAAAAAABAJcAAgABAAAAAAACAJcAAgABAAAAAAACAJgAAgABAAAAAAADAJgAAgABAAAAAAADAJkAAgABAAAAAAAEAJkAAgABAAAAAAAEAJoAAgABAAAAAAAFAJoAAgABAAAAAAAFAJsAAgABAAAAAAAGAJsAAgABAAAAAAAGAJwAAgABAAAAAAAHAJwAAgABAAAAAAAHAJ0AAgABAAAAAAAIAJ0AAgABAAAAAAAIAJ4AAgABAAAAAAAJAJ4AAgABAAAAAAAJAJ8AAgABAAAAAAAKAJ8AAgABAAAAAAAKAKAAAgABAAAAAAALAKAAAgABAAAAAAALAKEAAgABAAAAAAAMAKEAAgABAAAAAAAMAKIAAgABAAAAAAANAKIAAgABAAAAAAANAKMAAgABAAAAAAAOAKMAAgABAAAAAAAOAKQAAgABAAAAAAAPAKQAAgABAAAAAAAPAKUAAgABAAAAAAAQAKUAAgABAAAAAAAQAKYAAgABAAAAAAARAKYAAgABAAAAAAARAKcAAgABAAAAAAASAKcAAgABAAAAAAASAKgAAgABAAAAAAATAKgAAgABAAAAAAATAKkAAgABAAAAAAAUAKkAAgABAAAAAAAUAKoAAgABAAAAAAAVAKoAAgABAAAAAAAVAKsAAgABAAAAAAAWAKsAAgABAAAAAAAWAKwAAgABAAAAAAAXAKwAAgABAAAAAAAXAK0AAgABAAAAAAAYAK0AAgABAAAAAAAYAK4AAgABAAAAAAAZAK4AAgABAAAAAAAZAK8AAgABAAAAAAAaAK8AAgABAAAAAAAaALAAAgABAAAAAAAbALAAAgABAAAAAAAbALEAAgABAAAAAAAcALEAAgABAAAAAAAcALIAAgABAAAAAAAdALIAAgABAAAAAAAdALMAAgABAAAAAAAeALMAAgABAAAAAAAeALQAAgABAAAAAAAfALQAAgABAAAAAAAfALUAAgABAAAAAAAgALUAAgABAAAAAAAgALYAAgABAAAAAAAhALYAAgABAAAAAAAhALcAAgABAAAAAAAiALcAAgABAAAAAAAiALgAAgABAAAAAAAjALgAAgABAAAAAAAjALkAAgABAAAAAAAkALkAAgABAAAAAAAkALoAAgABAAAAAAAlALoAAgABAAAAAAAlALsAAgABAAAAAAAmALsAAgABAAAAAAAmALwAAgABAAAAAAAnALwAAgABAAAAAAAnAL0AAgABAAAAAAAoAL0AAgABAAAAAAAoAL4AAgABAAAAAAApAL4AAgABAAAAAAApAL8AAgABAAAAAAAqAL8AAgABAAAAAAAqAMAAAgABAAAAAAArAMAAAgABAAAAAAArAMEAAgABAAAAAAAsAMEAAgABAAAAAAAsAMIAAgABAAAAAAAtAMIAAgABAAAAAAAtAMMAAgABAAAAAAAuAMMAAgABAAAAAACB/xcAAgABAAAAAAB+/xQAAgABAAAAAAB//xUAAgABAAAAAACA/xYAAgABAAAAAACC/xgAAgABAAAAAAB9/xMAAgABAAAAAAB8/xIAAgABAAAAAAB7/xEAAgABAAAAAAB6/xAAAgABAAAAAAB4/w4AAgABAAAAAAB5/w8AAgABAAAAAAB2/wwAAgABAAAAAAB3/w0AAgABAAAAAABe//T/AgABAAAAAABf//X/AgABAAAAAABg//b/AgABAAAAAABh//f/AgABAAAAAABi//j/AgABAAAAAABj//n/AgABAAAAAABk//r/AgABAAAAAABl//v/AgABAAAAAABm//z/AgABAAAAAABn//3/AgABAAAAAABo//7/AgABAAAAAABp////AgABAAAAAABq/wAAAgABAAAAAABr/wEAAgABAAAAAABs/wIAAgABAAAAAABt/wMAAgABAAAAAABu/wQAAgABAAAAAABv/wUAAgABAAAAAABw/wYAAgABAAAAAABx/wcAAgABAAAAAABy/wgAAgABAAAAAABz/wkAAgABAAAAAAB0/woAAgABAAAAAAB1/wsAAgABAAAAAAAvAMMAAgABAAAAAAAwAMIAAgABAAAAAAAxAMEAAgABAAAAAAAyAMAAAgABAAAAAAAzAL8AAgABAAAAAAA0AL4AAgABAAAAAAA1AL0AAgABAAAAAAA2ALwAAgABAAAAAAA3ALsAAgABAAAAAAA4ALoAAgABAAAAAAA5ALkAAgABAAAAAAA6ALgAAgABAAAAAAA7ALcAAgABAAAAAAA8ALYAAgABAAAAAAA9ALUAAgABAAAAAAA+ALQAAgABAAAAAAA/ALMAAgABAAAAAABAALIAAgABAAAAAABBALEAAgABAAAAAABCALAAAgABAAAAAABDAK8AAgABAAAAAABEAK4AAgABAAAAAABFAK0AAgABAAAAAABGAKwAAgABAAAAAABHAKsAAgABAAAAAABIAKoAAgABAAAAAABJAKkAAgABAAAAAABKAKgAAgABAAAAAABLAKcAAgABAAAAAABMAKYAAgABAAAAAABNAKUAAgABAAAAAABOAKQAAgABAAAAAABPAKMAAgABAAAAAABQAKIAAgABAAAAAABRAKEAAgABAAAAAABSAKAAAgABAAAAAABTAJ8AAgABAAAAAABUAJ4AAgABAAAAAABVAJ0AAgABAAAAAABWAJwAAgABAAAAAABXAJsAAgABAAAAAABYAJoAAgABAAAAAABZAJkAAgABAAAAAABaAJgAAgABAAAAAABbAJcAAgABAAAAAABcAJYAAgABAAAAAABdAJUAAgABAAAAAABeAJQAAgABAAAAAABfAJMAAgABAAAAAABgAJIAAgABAAAAAABhAJEAAgABAAAAAABiAJAAAgABAAAAAABjAI8AAgABAAAAAABkAI4AAgABAAAAAABlAI0AAgABAAAAAABmAIwAAgABAAAAAABnAIsAAgABAAAAAABoAIoAAgABAAAAAABpAIkAAgABAAAAAABqAIgAAgABAAAAAABrAIcAAgABAAAAAABsAIYAAgABAAAAAABtAIUAAgABAAAAAABuAIQAAgABAAAAAABvAIMAAgABAAAAAABwAIIAAgABAAAAAABxAIEAAgABAAAAAAByAIAAAgABAAAAAABzAH8AAgABAAAAAAB0AH4AAgABAAAAAAB1AH0AAgABAAAAAAB2AHwAAgABAAAAAAB3AHsAAgABAAAAAAB4AHoAAgABAAAAAAB5AHkAAgABAAAAAAB6AHgAAgABAAAAAAB7AHcAAgABAAAAAAB8AHYAAgABAAAAAAB9AHUAAgABAAAAAAB+AHQAAgABAAAAAAB/AHMAAgABAAAAAACAAHIAAgABAAAAAACBAHEAAgABAAAAAACCAHAAAgABAAAAAACDAG8AAgABAAAAAACEAG4AAgABAAAAAACFAG0AAgABAAAAAACGAGwAAgABAAAAAACHAGsAAgABAAAAAACIAGoAAgABAAAAAACJAGkAAgABAAAAAACKAGgAAgABAAAAAACLAGcAAgABAAAAAACMAGYAAgABAAAAAACNAGUAAgABAAAAAACOAGQAAgABAAAAAACPAGMAAgABAAAAAACQAGIAAgABAAAAAACRAGEAAgABAAAAAACSAGAAAgABAAAAAACTAF8AAgABAAAAAACUAF4AAgABAAAAAACVAF0AAgABAAAAAACWAFwAAgABAAAAAACXAFsAAgABAAAAAACYAFoAAgABAAAAAACZAFkAAgABAAAAAACaAFgAAgABAAAAAACbAFcAAgABAAAAAACcAFYAAgABAAAAAACdAFUAAgABAAAAAACeAFQAAgABAAAAAACfAFMAAgABAAAAAACgAFIAAgABAAAAAAChAFEAAgABAAAAAACiAFAAAgABAAAAAACjAE8AAgABAAAAAACkAE4AAgABAAAAAAClAE0AAgABAAAAAACmAEwAAgABAAAAAACnAEsAAgABAAAAAACoAEoAAgABAAAAAACpAEkAAgABAAAAAACqAEgAAgABAAAAAACrAEcAAgABAAAAAACsAEYAAgABAAAAAACtAEUAAgABAAAAAACuAEQAAgABAAAAAACvAEMAAgABAAAAAACwAEIAAgABAAAAAACxAEEAAgABAAAAAACyAEAAAgABAAAAAACzAD8AAgABAAAAAAC0AD4AAgABAAAAAAC1AD0AAgABAAAAAAC2ADwAAgABAAAAAAC3ADsAAgABAAAAAAC4ADoAAgABAAAAAAC5ADkAAgABAAAAAAC6ADgAAgABAAAAAAC7ADcAAgABAAAAAAC8ADYAAgABAAAAAAC9ADUAAgABAAAAAAC+ADQAAgABAAAAAAC/ADMAAgABAAAAAADAADIAAgABAAAAAADv/2H/AgABAAAAAADw/2H/AgABAAAAAADx/2H/AgABAAAAAADy/2L/AgABAAAAAADy/2P/AgABAAAAAADz/2P/AgABAAAAAADz/2T/AgABAAAAAAD0/2T/AgABAAAAAAD0/2X/AgABAAAAAAD1/2X/AgABAAAAAAD1/2b/AgABAAAAAAD2/2b/AgABAAAAAAD2/2f/AgABAAAAAAD3/2f/AgABAAAAAAD3/2j/AgABAAAAAAD4/2j/AgABAAAAAAD4/2n/AgABAAAAAAD5/2n/AgABAAAAAAD5/2r/AgABAAAAAAD6/2r/AgABAAAAAAD6/2v/AgABAAAAAAD7/2v/AgABAAAAAAD7/2z/AgABAAAAAAD8/2z/AgABAAAAAAD8/23/AgABAAAAAAD9/23/AgABAAAAAAD9/27/AgABAAAAAAD+/27/AgABAAAAAAD+/2//AgABAAAAAAD//2//AgABAAAAAAD//3D/AgABAAAAAAAAAHD/AgABAAAAAAAAAHH/AgABAAAAAAABAHH/AgABAAAAAAABAHL/AgABAAAAAAACAHL/AgABAAAAAAACAHP/AgABAAAAAAADAHP/AgABAAAAAAADAHT/AgABAAAAAAAEAHT/AgABAAAAAAAEAHX/AgABAAAAAAAFAHX/AgABAAAAAAAFAHb/AgABAAAAAAAGAHb/AgABAAAAAAAGAHf/AgABAAAAAAAHAHf/AgABAAAAAAAHAHj/AgABAAAAAAAIAHj/AgABAAAAAAAIAHn/AgABAAAAAAAJAHn/AgABAAAAAAAJAHr/AgABAAAAAAAKAHr/AgABAAAAAAAKAHv/AgABAAAAAAALAHv/AgABAAAAAAALAHz/AgABAAAAAAAMAHz/AgABAAAAAAAMAH3/AgABAAAAAAANAH3/AgABAAAAAAANAH7/AgABAAAAAAAOAH7/AgABAAAAAAAOAH//AgABAAAAAAAPAH//AgABAAAAAAAPAID/AgABAAAAAAAQAID/AgABAAAAAAAQAIH/AgABAAAAAAARAIH/AgABAAAAAAARAIL/AgABAAAAAAASAIL/AgABAAAAAAASAIP/AgABAAAAAAATAIP/AgABAAAAAAATAIT/AgABAAAAAAAUAIT/AgABAAAAAAAUAIX/AgABAAAAAAAVAIX/AgABAAAAAAAVAIb/AgABAAAAAAAWAIb/AgABAAAAAAAWAIf/AgABAAAAAAAXAIf/AgABAAAAAAAXAIj/AgABAAAAAAAYAIj/AgABAAAAAAAYAIn/AgABAAAAAAAZAIn/AgABAAAAAAAZAIr/AgABAAAAAAAaAIr/AgABAAAAAAAaAIv/AgABAAAAAAAbAIv/AgABAAAAAAAbAIz/AgABAAAAAAAcAIz/AgABAAAAAAAcAI3/AgABAAAAAAAdAI3/AgABAAAAAAAdAI7/AgABAAAAAAAeAI7/AgABAAAAAAAeAI//AgABAAAAAAAfAI//AgABAAAAAAAfAJD/AgABAAAAAAAgAJD/AgABAAAAAAAgAJH/AgABAAAAAAAhAJH/AgABAAAAAAAhAJL/AgABAAAAAAAiAJL/AgABAAAAAAAiAJP/AgABAAAAAAAjAJP/AgABAAAAAAAjAJT/AgABAAAAAAAkAJT/AgABAAAAAAAkAJX/AgABAAAAAAAlAJX/AgABAAAAAAAlAJb/AgABAAAAAAAmAJb/AgABAAAAAAAmAJf/AgABAAAAAAAnAJf/AgABAAAAAAAnAJj/AgABAAAAAAAoAJj/AgABAAAAAAAoAJn/AgABAAAAAAApAJn/AgABAAAAAAApAJr/AgABAAAAAAAqAJr/AgABAAAAAAAqAJv/AgABAAAAAAArAJv/AgABAAAAAAArAJz/AgABAAAAAAAsAJz/AgABAAAAAAAsAJ3/AgABAAAAAAAtAJ3/AgABAAAAAAAtAJ7/AgABAAAAAAAuAJ7/AgABAAAAAAAuAJ//AgABAAAAAAAvAJ//AgABAAAAAAAvAKD/AgABAAAAAAAwAKD/AgABAAAAAAAwAKH/AgABAAAAAAAxAKH/AgABAAAAAAAxAKL/AgABAAAAAAAyAKL/AgABAAAAAAAyAKP/AgABAAAAAAAzAKP/AgABAAAAAAAzAKT/AgABAAAAAAA0AKT/AgABAAAAAAA0AKX/AgABAAAAAAA1AKX/AgABAAAAAAA1AKb/AgABAAAAAAA2AKb/AgABAAAAAAA2AKf/AgABAAAAAAA3AKf/AgABAAAAAAA3AKj/AgABAAAAAAA4AKj/AgABAAAAAAA4AKn/AgABAAAAAAA5AKn/AgABAAAAAAA5AKr/AgABAAAAAAA6AKr/AgABAAAAAAA6AKv/AgABAAAAAAA7AKv/AgABAAAAAAA7AKz/AgABAAAAAAA8AKz/AgABAAAAAAA8AK3/AgABAAAAAAA9AK3/AgABAAAAAAA9AK7/AgABAAAAAAA+AK7/AgABAAAAAAA+AK//AgABAAAAAAA/AK//AgABAAAAAAA/ALD/AgABAAAAAABAALD/AgABAAAAAABAALH/AgABAAAAAABBALH/AgABAAAAAABBALL/AgABAAAAAABCALL/AgABAAAAAABCALP/AgABAAAAAABDALP/AgABAAAAAABDALT/AgABAAAAAABEALT/AgABAAAAAABEALX/AgABAAAAAABFALX/AgABAAAAAABFALb/AgABAAAAAABGALb/AgABAAAAAABGALf/AgABAAAAAABHALf/AgABAAAAAABHALj/AgABAAAAAABIALj/AgABAAAAAABIALn/AgABAAAAAABJALn/AgABAAAAAABJALr/AgABAAAAAABKALr/AgABAAAAAABKALv/AgABAAAAAABLALv/AgABAAAAAABLALz/AgABAAAAAABMALz/AgABAAAAAABMAL3/AgABAAAAAABNAL3/AgABAAAAAABNAL7/AgABAAAAAABOAL7/AgABAAAAAABOAL//AgABAAAAAABPAL//AgABAAAAAABPAMD/AgABAAAAAABQAMD/AgABAAAAAABQAMH/AgABAAAAAABRAMH/AgABAAAAAABRAML/AgABAAAAAABSAML/AgABAAAAAABSAMP/AgABAAAAAABTAMP/AgABAAAAAABTAMT/AgABAAAAAABUAMT/AgABAAAAAABUAMX/AgABAAAAAABVAMX/AgABAAAAAABVAMb/AgABAAAAAABWAMb/AgABAAAAAABWAMf/AgABAAAAAABXAMf/AgABAAAAAABXAMj/AgABAAAAAABYAMj/AgABAAAAAABYAMn/AgABAAAAAABZAMn/AgABAAAAAABZAMr/AgABAAAAAABaAMr/AgABAAAAAABaAMv/AgABAAAAAABbAMv/AgABAAAAAABbAMz/AgABAAAAAABcAMz/AgABAAAAAABcAM3/AgABAAAAAABdAM3/AgABAAAAAABdAM7/AgABAAAAAABeAM7/AgABAAAAAABeAM//AgABAAAAAABfAM//AgABAAAAAABfAND/AgABAAAAAABgAND/AgABAAAAAABgANH/AgABAAAAAABhANH/AgABAAAAAABhANL/AgABAAAAAABiANL/AgABAAAAAABiANP/AgABAAAAAABjANP/AgABAAAAAABjANT/AgABAAAAAABkANT/AgABAAAAAABkANX/AgABAAAAAABlANX/AgABAAAAAABlANb/AgABAAAAAABmANb/AgABAAAAAABmANf/AgABAAAAAABnANf/AgABAAAAAABnANj/AgABAAAAAABoANj/AgABAAAAAABoANn/AgABAAAAAABpANn/AgABAAAAAABpANr/AgABAAAAAABqANr/AgABAAAAAABqANv/AgABAAAAAABrANv/AgABAAAAAABrANz/AgABAAAAAABsANz/AgABAAAAAABsAN3/AgABAAAAAABtAN3/AgABAAAAAABtAN7/AgABAAAAAABuAN7/AgABAAAAAABuAN//AgABAAAAAABvAN//AgABAAAAAABvAOD/AgABAAAAAABwAOD/AgABAAAAAABwAOH/AgABAAAAAABxAOH/AgABAAAAAABxAOL/AgABAAAAAAByAOL/AgABAAAAAAByAOP/AgABAAAAAABzAOP/AgABAAAAAABzAOT/AgABAAAAAAB0AOT/AgABAAAAAAB0AOX/AgABAAAAAAB1AOX/AgABAAAAAAB1AOb/AgABAAAAAAB2AOb/AgABAAAAAAB2AOf/AgABAAAAAAB3AOf/AgABAAAAAAB3AOj/AgABAAAAAAB4AOj/AgABAAAAAAB4AOn/AgABAAAAAAB5AOn/AgABAAAAAAB5AOr/AgABAAAAAAB6AOr/AgABAAAAAAB6AOv/AgABAAAAAAB7AOv/AgABAAAAAAB7AOz/AgABAAAAAAB8AOz/AgABAAAAAAB8AO3/AgABAAAAAAB9AO3/AgABAAAAAAB9AO7/AgABAAAAAAB+AO7/AgABAAAAAAB+AO//AgABAAAAAAB/AO//AgABAAAAAAB/APD/AgABAAAAAACAAPD/AgABAAAAAACAAPH/AgABAAAAAACBAPH/AgABAAAAAACBAPL/AgABAAAAAACCAPL/AgABAAAAAACCAPP/AgABAAAAAACDAPP/AgABAAAAAACDAPT/AgABAAAAAACEAPT/AgABAAAAAACEAPX/AgABAAAAAACFAPX/AgABAAAAAACFAPb/AgABAAAAAACGAPb/AgABAAAAAACGAPf/AgABAAAAAACHAPf/AgABAAAAAACHAPj/AgABAAAAAACIAPj/AgABAAAAAACIAPn/AgABAAAAAACJAPn/AgABAAAAAACJAPr/AgABAAAAAACKAPr/AgABAAAAAACKAPv/AgABAAAAAACLAPv/AgABAAAAAACLAPz/AgABAAAAAACMAPz/AgABAAAAAACMAP3/AgABAAAAAACNAP3/AgABAAAAAACNAP7/AgABAAAAAACOAP7/AgABAAAAAACOAP//AgABAAAAAACPAP//AgABAAAAAACPAAAAAgABAAAAAACQAAAAAgABAAAAAACQAAEAAgABAAAAAACRAAEAAgABAAAAAACRAAIAAgABAAAAAACSAAIAAgABAAAAAACSAAMAAgABAAAAAACTAAMAAgABAAAAAACTAAQAAgABAAAAAACUAAQAAgABAAAAAACUAAUAAgABAAAAAACVAAUAAgABAAAAAACVAAYAAgABAAAAAACWAAYAAgABAAAAAACWAAcAAgABAAAAAACXAAcAAgABAAAAAACXAAgAAgABAAAAAACYAAgAAgABAAAAAACYAAkAAgABAAAAAACZAAkAAgABAAAAAACZAAoAAgABAAAAAACaAAoAAgABAAAAAACaAAsAAgABAAAAAACbAAsAAgABAAAAAACbAAwAAgABAAAAAACcAAwAAgABAAAAAACcAA0AAgABAAAAAACdAA0AAgABAAAAAACdAA4AAgABAAAAAACeAA4AAgABAAAAAACeAA8AAgABAAAAAACfAA8AAgABAAAAAACfABAAAgABAAAAAACgABAAAgABAAAAAACgABEAAgABAAAAAAChABEAAgABAAAAAAChABIAAgABAAAAAACiABIAAgABAAAAAACiABMAAgABAAAAAACjABMAAgABAAAAAACjABQAAgABAAAAAACkABQAAgABAAAAAACkABUAAgABAAAAAAClABUAAgABAAAAAAClABYAAgABAAAAAACmABYAAgABAAAAAACmABcAAgABAAAAAACnABcAAgABAAAAAACnABgAAgABAAAAAACoABgAAgABAAAAAACoABkAAgABAAAAAACpABkAAgABAAAAAACpABoAAgABAAAAAACqABoAAgABAAAAAACqABsAAgABAAAAAACrABsAAgABAAAAAACrABwAAgABAAAAAACsABwAAgABAAAAAACsAB0AAgABAAAAAACtAB0AAgABAAAAAACtAB4AAgABAAAAAACuAB4AAgABAAAAAACuAB8AAgABAAAAAACvAB8AAgABAAAAAACvACAAAgABAAAAAACwACAAAgABAAAAAACwACEAAgABAAAAAACxACEAAgABAAAAAACxACIAAgABAAAAAACyACIAAgABAAAAAACyACMAAgABAAAAAACzACMAAgABAAAAAACzACQAAgABAAAAAAC0ACQAAgABAAAAAAC0ACUAAgABAAAAAAC1ACUAAgABAAAAAAC1ACYAAgABAAAAAAC2ACYAAgABAAAAAAC2ACcAAgABAAAAAAC3ACcAAgABAAAAAAC3ACgAAgABAAAAAAC4ACgAAgABAAAAAAC4ACkAAgABAAAAAAC5ACkAAgABAAAAAAC5ACoAAgABAAAAAAC6ACoAAgABAAAAAAC6ACsAAgABAAAAAAC7ACsAAgABAAAAAAC7ACwAAgABAAAAAAC8ACwAAgABAAAAAAC8AC0AAgABAAAAAAC9AC0AAgABAAAAAAC9AC4AAgABAAAAAAC+AC4AAgABAAAAAAC+AC8AAgABAAAAAAC/AC8AAgABAAAAAAC/ADAAAgABAAAAAADAADAAAgABAAAAAADAADEAAgABAAAAAABe//L/AgABAAAAAABf//H/AgABAAAAAABg//D/AgABAAAAAABh/+//AgABAAAAAABi/+7/AgABAAAAAABj/+3/AgABAAAAAABk/+z/AgABAAAAAABl/+v/AgABAAAAAABm/+r/AgABAAAAAABn/+n/AgABAAAAAABo/+j/AgABAAAAAABp/+f/AgABAAAAAABq/+b/AgABAAAAAABr/+X/AgABAAAAAABs/+T/AgABAAAAAABt/+P/AgABAAAAAABu/+L/AgABAAAAAABv/+H/AgABAAAAAABw/+D/AgABAAAAAABx/9//AgABAAAAAABy/97/AgABAAAAAABz/93/AgABAAAAAAB0/9z/AgABAAAAAAB1/9v/AgABAAAAAAB2/9r/AgABAAAAAAB3/9n/AgABAAAAAAB4/9j/AgABAAAAAAB5/9f/AgABAAAAAAB6/9b/AgABAAAAAAB7/9X/AgABAAAAAAB8/9T/AgABAAAAAAB9/9P/AgABAAAAAAB+/9L/AgABAAAAAAB//9H/AgABAAAAAACA/9D/AgABAAAAAACB/8//AgABAAAAAACC/87/AgABAAAAAACD/83/AgABAAAAAACE/8z/AgABAAAAAACF/8v/AgABAAAAAACG/8r/AgABAAAAAACH/8n/AgABAAAAAACI/8j/AgABAAAAAACJ/8f/AgABAAAAAACK/8b/AgABAAAAAACL/8X/AgABAAAAAACM/8T/AgABAAAAAACN/8P/AgABAAAAAACO/8L/AgABAAAAAACP/8H/AgABAAAAAACQ/8D/AgABAAAAAACR/7//AgABAAAAAACS/77/AgABAAAAAACT/73/AgABAAAAAACU/7z/AgABAAAAAACV/7v/AgABAAAAAACW/7r/AgABAAAAAACX/7n/AgABAAAAAACY/7j/AgABAAAAAACZ/7f/AgABAAAAAACa/7b/AgABAAAAAACb/7X/AgABAAAAAACc/7T/AgABAAAAAACd/7P/AgABAAAAAACe/7L/AgABAAAAAACf/7H/AgABAAAAAACg/7D/AgABAAAAAACh/6//AgABAAAAAACi/67/AgABAAAAAACj/63/AgABAAAAAACk/6z/AgABAAAAAACl/6v/AgABAAAAAACm/6r/AgABAAAAAACn/6n/AgABAAAAAACo/6j/AgABAAAAAACp/6f/AgABAAAAAACq/6b/AgABAAAAAACr/6X/AgABAAAAAACs/6T/AgABAAAAAACt/6P/AgABAAAAAACu/6L/AgABAAAAAACv/6H/AgABAAAAAACw/6D/AgABAAAAAACx/5//AgABAAAAAACy/57/AgABAAAAAACz/53/AgABAAAAAAC0/5z/AgABAAAAAAC1/5v/AgABAAAAAAC2/5r/AgABAAAAAAC3/5n/AgABAAAAAAC4/5j/AgABAAAAAAC5/5f/AgABAAAAAAC6/5b/AgABAAAAAAC7/5X/AgABAAAAAAC8/5T/AgABAAAAAAC9/5P/AgABAAAAAAC+/5L/AgABAAAAAAC//5H/AgABAAAAAADA/5D/AgABAAAAAADB/4//AgABAAAAAADC/47/AgABAAAAAADD/43/AgABAAAAAADE/4z/AgABAAAAAADF/4v/AgABAAAAAADG/4r/AgABAAAAAADH/4n/AgABAAAAAADI/4j/AgABAAAAAADJ/4f/AgABAAAAAADK/4b/AgABAAAAAADL/4X/AgABAAAAAADM/4T/AgABAAAAAADN/4P/AgABAAAAAADO/4L/AgABAAAAAADP/4H/AgABAAAAAADQ/4D/AgABAAAAAADR/3//AgABAAAAAADS/37/AgABAAAAAADT/33/AgABAAAAAADU/3z/AgABAAAAAADV/3v/AgABAAAAAADW/3r/AgABAAAAAADX/3n/AgABAAAAAADY/3j/AgABAAAAAADZ/3f/AgABAAAAAADa/3b/AgABAAAAAADb/3X/AgABAAAAAADc/3T/AgABAAAAAADd/3P/AgABAAAAAADe/3L/AgABAAAAAADf/3H/AgABAAAAAADg/3D/AgABAAAAAADh/2//AgABAAAAAADi/27/AgABAAAAAADj/23/AgABAAAAAADk/2z/AgABAAAAAADl/2v/AgABAAAAAADm/2r/AgABAAAAAADn/2n/AgABAAAAAADo/2j/AgABAAAAAADp/2f/AgABAAAAAADq/2b/AgABAAAAAADr/2X/AgABAAAAAADs/2T/AgABAAAAAADt/2P/AgABAAAAAADu/2L/AgABAAAAAAA=")
@@ -459,27 +649,28 @@ tile_set = ExtResource("4_3kh8m")
 y_sort_origin = 1
 
 [node name="props" type="Node2D" parent="levels" unique_id=2030120250]
+y_sort_enabled = true
 
 [node name="dead_tree2" parent="levels/props" unique_id=1149646507 instance=ExtResource("24_hn601")]
 position = Vector2(680, 1000)
 
-[node name="dead_tree" parent="levels/props/dead_tree2" unique_id=584475240 instance=ExtResource("24_hn601")]
-position = Vector2(-1656, -168)
+[node name="dead_tree6" parent="levels/props" unique_id=2101680272 instance=ExtResource("24_hn601")]
+position = Vector2(1360, 2000)
 
-[node name="dead_tree2" parent="levels/props/dead_tree2" unique_id=604188116 instance=ExtResource("24_hn601")]
-position = Vector2(680, 1000)
+[node name="dead_tree5" parent="levels/props" unique_id=604188116 instance=ExtResource("24_hn601")]
+position = Vector2(1360, 2000)
 
-[node name="dead_tree2" parent="levels/props/dead_tree2/dead_tree2" unique_id=1417726042 instance=ExtResource("24_hn601")]
-position = Vector2(-1640, 408)
+[node name="dead_tree7" parent="levels/props" unique_id=1417726042 instance=ExtResource("24_hn601")]
+position = Vector2(-280, 2408)
 
-[node name="dead_tree2" parent="levels/props/dead_tree2/dead_tree2/dead_tree2" unique_id=1969828354 instance=ExtResource("24_hn601")]
-position = Vector2(336, -616)
+[node name="dead_tree8" parent="levels/props" unique_id=1969828354 instance=ExtResource("24_hn601")]
+position = Vector2(56, 1792)
 
-[node name="dead_tree2" parent="levels/props/dead_tree2/dead_tree2/dead_tree2/dead_tree2" unique_id=850901090 instance=ExtResource("24_hn601")]
-position = Vector2(1472, 912)
+[node name="dead_tree9" parent="levels/props" unique_id=850901090 instance=ExtResource("24_hn601")]
+position = Vector2(1528, 2704)
 
-[node name="dead_tree3" parent="levels/props/dead_tree2" unique_id=2101680272 instance=ExtResource("24_hn601")]
-position = Vector2(680, 1000)
+[node name="dead_tree4" parent="levels/props" unique_id=584475240 instance=ExtResource("24_hn601")]
+position = Vector2(-976, 832)
 
 [node name="barn" parent="levels/props" unique_id=1970425126 instance=ExtResource("24_iemn6")]
 position = Vector2(3896, -1776)
@@ -487,26 +678,26 @@ position = Vector2(3896, -1776)
 [node name="house_ruin" parent="levels/props" unique_id=162910069 instance=ExtResource("25_iemn6")]
 position = Vector2(248, -1072)
 
-[node name="house_ruin" parent="levels/props/house_ruin" unique_id=907578083 instance=ExtResource("25_iemn6")]
-position = Vector2(-944, 672)
+[node name="house_ruin4" parent="levels/props" unique_id=907578083 instance=ExtResource("25_iemn6")]
+position = Vector2(-696, -400)
 
-[node name="house_ruin" parent="levels/props/house_ruin/house_ruin" unique_id=1994518018 instance=ExtResource("25_iemn6")]
-position = Vector2(248, -1072)
+[node name="house_ruin5" parent="levels/props" unique_id=1994518018 instance=ExtResource("25_iemn6")]
+position = Vector2(-448, -1472)
 
-[node name="house_ruin" parent="levels/props/house_ruin/house_ruin/house_ruin" unique_id=1700717303 instance=ExtResource("25_iemn6")]
-position = Vector2(976, 1208)
+[node name="house_ruin6" parent="levels/props" unique_id=1700717303 instance=ExtResource("25_iemn6")]
+position = Vector2(528, -264)
 
-[node name="house_ruin" parent="levels/props/house_ruin/house_ruin/house_ruin/house_ruin" unique_id=163191708 instance=ExtResource("25_iemn6")]
-position = Vector2(-2080, 800)
+[node name="house_ruin7" parent="levels/props" unique_id=163191708 instance=ExtResource("25_iemn6")]
+position = Vector2(-1552, 536)
 
-[node name="house_ruin" parent="levels/props/house_ruin/house_ruin/house_ruin/house_ruin/house_ruin" unique_id=1708822318 instance=ExtResource("25_iemn6")]
-position = Vector2(176, -1144)
+[node name="house_ruin8" parent="levels/props" unique_id=1708822318 instance=ExtResource("25_iemn6")]
+position = Vector2(-1376, -608)
 
-[node name="house_ruin" parent="levels/props/house_ruin/house_ruin/house_ruin/house_ruin/house_ruin/house_ruin" unique_id=1516859835 instance=ExtResource("25_iemn6")]
-position = Vector2(1225, 792)
+[node name="house_ruin9" parent="levels/props" unique_id=1516859835 instance=ExtResource("25_iemn6")]
+position = Vector2(-151, 184)
 
-[node name="house_ruin" parent="levels/props/house_ruin/house_ruin/house_ruin/house_ruin/house_ruin/house_ruin/house_ruin" unique_id=1347506831 instance=ExtResource("25_iemn6")]
-position = Vector2(-793, -64)
+[node name="house_ruin10" parent="levels/props" unique_id=1347506831 instance=ExtResource("25_iemn6")]
+position = Vector2(-944, 120)
 
 [node name="barrels" parent="levels/props" unique_id=1648310834 instance=ExtResource("26_w0ub3")]
 position = Vector2(3864, -1632)
@@ -514,29 +705,29 @@ position = Vector2(3864, -1632)
 [node name="watchtower" parent="levels/props" unique_id=210776437 instance=ExtResource("28_hemm1")]
 position = Vector2(-3000, 2388)
 
-[node name="watchtower" parent="levels/props/watchtower" unique_id=1262956260 instance=ExtResource("28_hemm1")]
-position = Vector2(3952, 44)
+[node name="watchtower2" parent="levels/props" unique_id=1262956260 instance=ExtResource("28_hemm1")]
+position = Vector2(952, 2432)
 
-[node name="watchtower" parent="levels/props/watchtower/watchtower" unique_id=1934370173 instance=ExtResource("28_hemm1")]
-position = Vector2(1800, -2128)
+[node name="watchtower3" parent="levels/props" unique_id=1934370173 instance=ExtResource("28_hemm1")]
+position = Vector2(2752, 304)
 
-[node name="watchtower" parent="levels/props/watchtower/watchtower/watchtower" unique_id=636259171 instance=ExtResource("28_hemm1")]
-position = Vector2(-2672, -2432)
+[node name="watchtower4" parent="levels/props" unique_id=636259171 instance=ExtResource("28_hemm1")]
+position = Vector2(80, -2128)
 
-[node name="watchtower" parent="levels/props/watchtower/watchtower/watchtower/watchtower" unique_id=1585920839 instance=ExtResource("28_hemm1")]
-position = Vector2(-3512, 1616)
+[node name="watchtower5" parent="levels/props" unique_id=1585920839 instance=ExtResource("28_hemm1")]
+position = Vector2(-3432, -512)
 
 [node name="rock_large" parent="levels/props" unique_id=1029015784 instance=ExtResource("29_0ofkd")]
 position = Vector2(3930, -784)
 
-[node name="rock_medium" parent="levels/props/rock_large" unique_id=127224034 instance=ExtResource("30_2sdsm")]
-position = Vector2(22, 36)
+[node name="rock_medium" parent="levels/props" unique_id=127224034 instance=ExtResource("30_2sdsm")]
+position = Vector2(3952, -748)
 
 [node name="scarecrow" parent="levels/props" unique_id=912569411 instance=ExtResource("31_j4yyj")]
 position = Vector2(3648, -872)
 
-[node name="scarecrow" parent="levels/props/scarecrow" unique_id=1096990720 instance=ExtResource("31_j4yyj")]
-position = Vector2(-568, -1296)
+[node name="scarecrow2" parent="levels/props" unique_id=1096990720 instance=ExtResource("31_j4yyj")]
+position = Vector2(3080, -2168)
 
 [node name="guillotine" parent="levels/props" unique_id=2056390153 instance=ExtResource("32_p25md")]
 position = Vector2(1840, 1408)
@@ -553,35 +744,35 @@ position = Vector2(1962, -2197)
 [node name="fence" parent="levels/props" unique_id=1452056900 instance=ExtResource("36_c87nb")]
 position = Vector2(2280, -2064)
 
-[node name="fence" parent="levels/props/fence" unique_id=392060035 instance=ExtResource("36_c87nb")]
-position = Vector2(-144, 80)
+[node name="fence2" parent="levels/props" unique_id=392060035 instance=ExtResource("36_c87nb")]
+position = Vector2(2136, -1984)
 
-[node name="fence" parent="levels/props/fence/fence" unique_id=620003695 instance=ExtResource("36_c87nb")]
-position = Vector2(-144, 80)
+[node name="fence3" parent="levels/props" unique_id=620003695 instance=ExtResource("36_c87nb")]
+position = Vector2(1992, -1904)
 
-[node name="fence" parent="levels/props/fence/fence/fence" unique_id=540064902 instance=ExtResource("36_c87nb")]
-position = Vector2(-144, 80)
+[node name="fence4" parent="levels/props" unique_id=540064902 instance=ExtResource("36_c87nb")]
+position = Vector2(1848, -1824)
 
-[node name="fence" parent="levels/props/fence/fence/fence/fence" unique_id=456438406 instance=ExtResource("36_c87nb")]
-position = Vector2(-144, 80)
+[node name="fence5" parent="levels/props" unique_id=456438406 instance=ExtResource("36_c87nb")]
+position = Vector2(1704, -1744)
 
-[node name="fence" parent="levels/props/fence/fence/fence/fence/fence" unique_id=1209403605 instance=ExtResource("36_c87nb")]
-position = Vector2(1840, -19)
+[node name="fence6" parent="levels/props" unique_id=1209403605 instance=ExtResource("36_c87nb")]
+position = Vector2(3544, -1763)
 
-[node name="fence" parent="levels/props/fence/fence/fence/fence/fence/fence" unique_id=1069962894 instance=ExtResource("36_c87nb")]
-position = Vector2(-144, 80)
+[node name="fence7" parent="levels/props" unique_id=1069962894 instance=ExtResource("36_c87nb")]
+position = Vector2(3400, -1683)
 
-[node name="fence" parent="levels/props/fence/fence/fence/fence/fence/fence/fence" unique_id=1154250418 instance=ExtResource("36_c87nb")]
-position = Vector2(-144, 76)
+[node name="fence8" parent="levels/props" unique_id=1154250418 instance=ExtResource("36_c87nb")]
+position = Vector2(3256, -1607)
 
-[node name="fence" parent="levels/props/fence/fence/fence/fence/fence/fence/fence/fence" unique_id=337575130 instance=ExtResource("36_c87nb")]
-position = Vector2(480, 4)
+[node name="fence9" parent="levels/props" unique_id=337575130 instance=ExtResource("36_c87nb")]
+position = Vector2(3736, -1603)
 
-[node name="fence" parent="levels/props/fence/fence/fence/fence/fence/fence/fence/fence/fence" unique_id=1774962029 instance=ExtResource("36_c87nb")]
-position = Vector2(-144, 80)
+[node name="fence10" parent="levels/props" unique_id=1774962029 instance=ExtResource("36_c87nb")]
+position = Vector2(3592, -1523)
 
-[node name="fence" parent="levels/props/fence/fence/fence/fence/fence/fence/fence/fence/fence/fence" unique_id=1059812172 instance=ExtResource("36_c87nb")]
-position = Vector2(-144, 79)
+[node name="fence11" parent="levels/props" unique_id=1059812172 instance=ExtResource("36_c87nb")]
+position = Vector2(3448, -1444)
 
 [node name="church_tower" parent="levels/props" unique_id=1706366415 instance=ExtResource("37_wml4h")]
 position = Vector2(-1824, -24)
@@ -589,257 +780,131 @@ position = Vector2(-1824, -24)
 [node name="searchlight" parent="levels/props" unique_id=855531693 instance=ExtResource("38_02tbo")]
 position = Vector2(752, 2388)
 
-[node name="searchlight" parent="levels/props/searchlight" unique_id=881127329 instance=ExtResource("38_02tbo")]
-position = Vector2(440, 76)
+[node name="searchlight2" parent="levels/props" unique_id=881127329 instance=ExtResource("38_02tbo")]
+position = Vector2(1192, 2464)
 
-[node name="searchlight" parent="levels/props/searchlight/searchlight" unique_id=547666590 instance=ExtResource("38_02tbo")]
-position = Vector2(-3976, -32)
+[node name="searchlight3" parent="levels/props" unique_id=547666590 instance=ExtResource("38_02tbo")]
+position = Vector2(-2784, 2432)
 
-[node name="searchlight" parent="levels/props/searchlight/searchlight/searchlight" unique_id=955445410 instance=ExtResource("38_02tbo")]
-position = Vector2(-384, -304)
+[node name="searchlight4" parent="levels/props" unique_id=955445410 instance=ExtResource("38_02tbo")]
+position = Vector2(-3168, 2128)
 
-[node name="searchlight" parent="levels/props/searchlight/searchlight/searchlight/searchlight" unique_id=418437952 instance=ExtResource("38_02tbo")]
-position = Vector2(-216, -2480)
+[node name="searchlight5" parent="levels/props" unique_id=418437952 instance=ExtResource("38_02tbo")]
+position = Vector2(-3384, -352)
 
-[node name="searchlight" parent="levels/props/searchlight/searchlight/searchlight/searchlight/searchlight" unique_id=803340989 instance=ExtResource("38_02tbo")]
-position = Vector2(-208, -408)
+[node name="searchlight6" parent="levels/props" unique_id=803340989 instance=ExtResource("38_02tbo")]
+position = Vector2(-3592, -760)
 
-[node name="searchlight" parent="levels/props/searchlight/searchlight/searchlight/searchlight/searchlight/searchlight" unique_id=2101533194 instance=ExtResource("38_02tbo")]
-position = Vector2(3960, -1306)
+[node name="searchlight7" parent="levels/props" unique_id=2101533194 instance=ExtResource("38_02tbo")]
+position = Vector2(368, -2066)
 
-[node name="searchlight" parent="levels/props/searchlight/searchlight/searchlight/searchlight/searchlight/searchlight/searchlight" unique_id=1492682120 instance=ExtResource("38_02tbo")]
-position = Vector2(-476, 0)
+[node name="searchlight8" parent="levels/props" unique_id=1492682120 instance=ExtResource("38_02tbo")]
+position = Vector2(-108, -2066)
 
-[node name="searchlight" parent="levels/props/searchlight/searchlight/searchlight/searchlight/searchlight/searchlight/searchlight/searchlight" unique_id=38300474 instance=ExtResource("38_02tbo")]
-position = Vector2(2668, 2138)
+[node name="searchlight9" parent="levels/props" unique_id=38300474 instance=ExtResource("38_02tbo")]
+position = Vector2(2560, 72)
 
-[node name="searchlight" parent="levels/props/searchlight/searchlight/searchlight/searchlight/searchlight/searchlight/searchlight/searchlight/searchlight" unique_id=432999701 instance=ExtResource("38_02tbo")]
-position = Vector2(456, 248)
-
-[node name="stones" parent="levels/props" unique_id=8427154 instance=ExtResource("39_pwriy")]
-position = Vector2(80, -728)
-
-[node name="stones" parent="levels/props/stones" unique_id=1424021892 instance=ExtResource("39_pwriy")]
-position = Vector2(-36, -32)
-
-[node name="stones" parent="levels/props/stones/stones" unique_id=1200774628 instance=ExtResource("39_pwriy")]
-position = Vector2(52, -8)
-
-[node name="stones" parent="levels/props/stones/stones/stones" unique_id=1727471429 instance=ExtResource("39_pwriy")]
-position = Vector2(288, 40)
-
-[node name="stones" parent="levels/props/stones/stones/stones/stones" unique_id=1939090110 instance=ExtResource("39_pwriy")]
-position = Vector2(38, -34)
-
-[node name="stones" parent="levels/props/stones/stones/stones/stones/stones" unique_id=1146364608 instance=ExtResource("39_pwriy")]
-position = Vector2(66, 10)
-
-[node name="stones" parent="levels/props/stones/stones/stones/stones/stones/stones" unique_id=921204988 instance=ExtResource("39_pwriy")]
-position = Vector2(0, -50)
-
-[node name="stones" parent="levels/props/stones/stones/stones/stones/stones/stones/stones" unique_id=488806665 instance=ExtResource("39_pwriy")]
-position = Vector2(1016, -302)
-
-[node name="stones" parent="levels/props/stones/stones/stones/stones/stones/stones/stones/stones" unique_id=1784648784 instance=ExtResource("39_pwriy")]
-position = Vector2(-64, 0)
-
-[node name="stones" parent="levels/props/stones/stones/stones/stones/stones/stones/stones/stones/stones" unique_id=18321727 instance=ExtResource("39_pwriy")]
-position = Vector2(-48, -24)
+[node name="searchlight10" parent="levels/props" unique_id=432999701 instance=ExtResource("38_02tbo")]
+position = Vector2(3016, 320)
 
 [node name="well" parent="levels/props" unique_id=2001082174 instance=ExtResource("40_kmvke")]
 position = Vector2(-168, -824)
 
-[node name="well" parent="levels/props/well" unique_id=2056425808 instance=ExtResource("40_kmvke")]
-position = Vector2(4480, -736)
+[node name="well2" parent="levels/props" unique_id=2056425808 instance=ExtResource("40_kmvke")]
+position = Vector2(4312, -1560)
 
 [node name="woodpile" parent="levels/props" unique_id=300258955 instance=ExtResource("41_6pnfm")]
 position = Vector2(4016, -1584)
 
-[node name="woodpile" parent="levels/props/woodpile" unique_id=1707354431 instance=ExtResource("41_6pnfm")]
-position = Vector2(64, 40)
+[node name="woodpile2" parent="levels/props" unique_id=1707354431 instance=ExtResource("41_6pnfm")]
+position = Vector2(4080, -1544)
 
-[node name="woodpile" parent="levels/props/woodpile/woodpile" unique_id=737793258 instance=ExtResource("41_6pnfm")]
-position = Vector2(-32, -80)
-
-[node name="rat_head_pike" parent="levels/props" unique_id=464547698 instance=ExtResource("42_2bsld")]
-position = Vector2(846, 968)
-
-[node name="rat_head_pike" parent="levels/props/rat_head_pike" unique_id=1423198975 instance=ExtResource("42_2bsld")]
-position = Vector2(112, -40)
-
-[node name="rat_head_pike" parent="levels/props/rat_head_pike/rat_head_pike" unique_id=321813433 instance=ExtResource("42_2bsld")]
-position = Vector2(-72, -125)
-
-[node name="rat_head_pike" parent="levels/props/rat_head_pike/rat_head_pike/rat_head_pike" unique_id=164483188 instance=ExtResource("42_2bsld")]
-position = Vector2(200, 64)
+[node name="woodpile3" parent="levels/props" unique_id=737793258 instance=ExtResource("41_6pnfm")]
+position = Vector2(4048, -1624)
 
 [node name="lantern" parent="levels/props" unique_id=285324675 instance=ExtResource("43_ai8m1")]
 position = Vector2(24, -325)
 
-[node name="lantern" parent="levels/props/lantern" unique_id=580019584 instance=ExtResource("43_ai8m1")]
-position = Vector2(-638, -554)
+[node name="lantern2" parent="levels/props" unique_id=580019584 instance=ExtResource("43_ai8m1")]
+position = Vector2(-614, -879)
 
-[node name="lantern" parent="levels/props/lantern/lantern" unique_id=493052212 instance=ExtResource("43_ai8m1")]
-position = Vector2(607, -577)
+[node name="lantern3" parent="levels/props" unique_id=493052212 instance=ExtResource("43_ai8m1")]
+position = Vector2(-7, -1456)
 
-[node name="lantern" parent="levels/props/lantern/lantern/lantern" unique_id=1775250439 instance=ExtResource("43_ai8m1")]
-position = Vector2(-1449, 1248)
+[node name="lantern4" parent="levels/props" unique_id=1775250439 instance=ExtResource("43_ai8m1")]
+position = Vector2(-1456, -208)
 
-[node name="lantern" parent="levels/props/lantern/lantern/lantern/lantern" unique_id=406374379 instance=ExtResource("43_ai8m1")]
-position = Vector2(3182, 703)
+[node name="lantern5" parent="levels/props" unique_id=406374379 instance=ExtResource("43_ai8m1")]
+position = Vector2(1726, 495)
 
-[node name="lantern" parent="levels/props/lantern/lantern/lantern/lantern/lantern" unique_id=801848844 instance=ExtResource("43_ai8m1")]
-position = Vector2(-438, -479)
+[node name="lantern6" parent="levels/props" unique_id=801848844 instance=ExtResource("43_ai8m1")]
+position = Vector2(1288, 16)
 
-[node name="lantern" parent="levels/props/lantern/lantern/lantern/lantern/lantern/lantern" unique_id=1848589587 instance=ExtResource("43_ai8m1")]
-position = Vector2(376, 1704)
+[node name="lantern7" parent="levels/props" unique_id=1848589587 instance=ExtResource("43_ai8m1")]
+position = Vector2(1664, 1720)
 
-[node name="lantern" parent="levels/props/lantern/lantern/lantern/lantern/lantern/lantern/lantern" unique_id=1531555262 instance=ExtResource("43_ai8m1")]
-position = Vector2(576, 464)
+[node name="lantern8" parent="levels/props" unique_id=1531555262 instance=ExtResource("43_ai8m1")]
+position = Vector2(2240, 2184)
 
-[node name="lantern" parent="levels/props/lantern/lantern/lantern/lantern/lantern/lantern/lantern/lantern" unique_id=1660319912 instance=ExtResource("43_ai8m1")]
-position = Vector2(-5663, -1288)
+[node name="lantern9" parent="levels/props" unique_id=1660319912 instance=ExtResource("43_ai8m1")]
+position = Vector2(-3423, 896)
 
-[node name="lantern" parent="levels/props/lantern/lantern/lantern/lantern/lantern/lantern/lantern/lantern/lantern" unique_id=570793567 instance=ExtResource("43_ai8m1")]
-position = Vector2(-345, -657)
+[node name="lantern10" parent="levels/props" unique_id=570793567 instance=ExtResource("43_ai8m1")]
+position = Vector2(-3768, 239)
 
-[node name="lantern" parent="levels/props/lantern/lantern/lantern/lantern/lantern/lantern/lantern/lantern/lantern/lantern" unique_id=429647204 instance=ExtResource("43_ai8m1")]
-position = Vector2(72, 1081)
+[node name="lantern11" parent="levels/props" unique_id=429647204 instance=ExtResource("43_ai8m1")]
+position = Vector2(-3696, 1320)
 
-[node name="lantern" parent="levels/props/lantern/lantern/lantern/lantern/lantern/lantern/lantern/lantern/lantern/lantern/lantern" unique_id=1301330823 instance=ExtResource("43_ai8m1")]
-position = Vector2(-560, 376)
+[node name="lantern12" parent="levels/props" unique_id=1301330823 instance=ExtResource("43_ai8m1")]
+position = Vector2(-4256, 1696)
 
 [node name="oak" parent="levels/props" unique_id=1854613844 instance=ExtResource("44_srjao")]
 position = Vector2(-2320, 2952)
 
-[node name="oak" parent="levels/props/oak" unique_id=188356863 instance=ExtResource("44_srjao")]
-position = Vector2(3033, 456)
+[node name="oak2" parent="levels/props" unique_id=188356863 instance=ExtResource("44_srjao")]
+position = Vector2(713, 3408)
 
-[node name="oak" parent="levels/props/oak/oak" unique_id=802586807 instance=ExtResource("44_srjao")]
-position = Vector2(2575, -2360)
+[node name="oak3" parent="levels/props" unique_id=802586807 instance=ExtResource("44_srjao")]
+position = Vector2(3288, 1048)
 
-[node name="oak" parent="levels/props/oak/oak/oak" unique_id=1246167197 instance=ExtResource("44_srjao")]
-position = Vector2(464, -3472)
+[node name="oak4" parent="levels/props" unique_id=1246167197 instance=ExtResource("44_srjao")]
+position = Vector2(3752, -2424)
 
 [node name="rat_pile" parent="levels/props" unique_id=1619602643 instance=ExtResource("45_1b0qh")]
 position = Vector2(16, -832)
 
-[node name="rat_pile" parent="levels/props/rat_pile" unique_id=1040617538 instance=ExtResource("45_1b0qh")]
-position = Vector2(-1080, -168)
+[node name="rat_pile7" parent="levels/props" unique_id=1040617538 instance=ExtResource("45_1b0qh")]
+position = Vector2(-1064, -1000)
 
-[node name="rat_pile" parent="levels/props/rat_pile/rat_pile" unique_id=1081669026 instance=ExtResource("45_1b0qh")]
-position = Vector2(-3056, 664)
+[node name="rat_pile8" parent="levels/props" unique_id=1081669026 instance=ExtResource("45_1b0qh")]
+position = Vector2(-4120, -336)
 
-[node name="rat_pile" parent="levels/props/rat_pile/rat_pile/rat_pile" unique_id=612736266 instance=ExtResource("45_1b0qh")]
-position = Vector2(1384, 2072)
+[node name="rat_pile9" parent="levels/props" unique_id=612736266 instance=ExtResource("45_1b0qh")]
+position = Vector2(-2736, 1736)
 
-[node name="rat_pile" parent="levels/props/rat_pile/rat_pile/rat_pile/rat_pile" unique_id=813263618 instance=ExtResource("45_1b0qh")]
-position = Vector2(144, 120)
-
-[node name="rat_head" parent="levels/props" unique_id=1192693655 instance=ExtResource("46_kyohu")]
-position = Vector2(-616, 72)
-
-[node name="rat_head" parent="levels/props/rat_head" unique_id=972871113 instance=ExtResource("46_kyohu")]
-position = Vector2(192, -296)
-
-[node name="rat_head" parent="levels/props/rat_head/rat_head" unique_id=399319594 instance=ExtResource("46_kyohu")]
-position = Vector2(352, -584)
-
-[node name="rat_head" parent="levels/props/rat_head/rat_head/rat_head" unique_id=260547229 instance=ExtResource("46_kyohu")]
-position = Vector2(-208, -56)
+[node name="rat_pile10" parent="levels/props" unique_id=813263618 instance=ExtResource("45_1b0qh")]
+position = Vector2(-2592, 1856)
 
 [node name="barbed_wire" parent="levels/props" unique_id=1866022164 instance=ExtResource("47_yqgpt")]
 position = Vector2(2816, 616)
 
-[node name="barbed_wire" parent="levels/props/barbed_wire" unique_id=1634874160 instance=ExtResource("47_yqgpt")]
-position = Vector2(-200, 64)
+[node name="barbed_wire2" parent="levels/props" unique_id=1634874160 instance=ExtResource("47_yqgpt")]
+position = Vector2(2616, 680)
 
-[node name="barbed_wire" parent="levels/props/barbed_wire/barbed_wire" unique_id=877731687 instance=ExtResource("47_yqgpt")]
-position = Vector2(-200, 64)
+[node name="barbed_wire3" parent="levels/props" unique_id=877731687 instance=ExtResource("47_yqgpt")]
+position = Vector2(2416, 744)
 
-[node name="barbed_wire" parent="levels/props/barbed_wire/barbed_wire/barbed_wire" unique_id=586359246 instance=ExtResource("47_yqgpt")]
-position = Vector2(-200, 64)
+[node name="barbed_wire4" parent="levels/props" unique_id=586359246 instance=ExtResource("47_yqgpt")]
+position = Vector2(2216, 808)
 
-[node name="barbed_wire" parent="levels/props/barbed_wire/barbed_wire/barbed_wire/barbed_wire" unique_id=1174433973 instance=ExtResource("47_yqgpt")]
-position = Vector2(-6256, -1075)
+[node name="barbed_wire5" parent="levels/props" unique_id=1174433973 instance=ExtResource("47_yqgpt")]
+position = Vector2(-4040, -267)
 
-[node name="barbed_wire" parent="levels/props/barbed_wire/barbed_wire/barbed_wire/barbed_wire/barbed_wire" unique_id=1704472324 instance=ExtResource("47_yqgpt")]
-position = Vector2(-218, -165)
+[node name="barbed_wire6" parent="levels/props" unique_id=1704472324 instance=ExtResource("47_yqgpt")]
+position = Vector2(-4258, -432)
 
 [node name="billboard" parent="levels/props" unique_id=1293194279 instance=ExtResource("48_d8mvb")]
 position = Vector2(-390, -1069)
-
-[node name="blood_stain" parent="levels/props" unique_id=1717310484 instance=ExtResource("49_3iw0j")]
-z_index = 1
-position = Vector2(-4216, -280)
-
-[node name="crater_large" parent="levels/props" unique_id=2098915798 instance=ExtResource("50_8pgny")]
-z_index = 1
-position = Vector2(2328, 224)
-
-[node name="crater_large" parent="levels/props/crater_large" unique_id=194792215 instance=ExtResource("50_8pgny")]
-z_index = 1
-position = Vector2(968, -1416)
-
-[node name="crater_large" parent="levels/props/crater_large/crater_large" unique_id=1976591482 instance=ExtResource("50_8pgny")]
-z_index = 1
-position = Vector2(-2704, 232)
-
-[node name="crater_large" parent="levels/props/crater_large/crater_large/crater_large" unique_id=1786440043 instance=ExtResource("50_8pgny")]
-z_index = 1
-position = Vector2(-2704, 232)
-
-[node name="crater_large" parent="levels/props/crater_large/crater_large/crater_large/crater_large" unique_id=1966143217 instance=ExtResource("50_8pgny")]
-z_index = 1
-position = Vector2(-1480, -424)
-
-[node name="crater_large" parent="levels/props/crater_large/crater_large/crater_large/crater_large/crater_large" unique_id=1506531261 instance=ExtResource("50_8pgny")]
-z_index = 1
-position = Vector2(1080, -432)
-
-[node name="crater_large" parent="levels/props/crater_large/crater_large/crater_large/crater_large/crater_large/crater_large" unique_id=726708406 instance=ExtResource("50_8pgny")]
-z_index = 1
-position = Vector2(1080, -432)
-
-[node name="crater_large" parent="levels/props/crater_large/crater_large/crater_large/crater_large/crater_large/crater_large/crater_large" unique_id=423672046 instance=ExtResource("50_8pgny")]
-z_index = 1
-position = Vector2(1637, 272)
-
-[node name="crater_large" parent="levels/props/crater_large/crater_large/crater_large/crater_large/crater_large/crater_large/crater_large/crater_large" unique_id=802008578 instance=ExtResource("50_8pgny")]
-z_index = 1
-position = Vector2(-595, 2960)
-
-[node name="crater_large" parent="levels/props/crater_large/crater_large/crater_large/crater_large/crater_large/crater_large/crater_large/crater_large/crater_large" unique_id=264543203 instance=ExtResource("50_8pgny")]
-z_index = 1
-position = Vector2(-762, 1672)
-
-[node name="crater_small" parent="levels/props" unique_id=1471079671 instance=ExtResource("51_0vac8")]
-z_index = 1
-position = Vector2(-250, 1152)
-
-[node name="crater_small" parent="levels/props/crater_small" unique_id=1667949827 instance=ExtResource("51_0vac8")]
-z_index = 1
-position = Vector2(-806, 1656)
-
-[node name="crater_small" parent="levels/props/crater_small/crater_small" unique_id=1406815433 instance=ExtResource("51_0vac8")]
-z_index = 1
-position = Vector2(1808, -578)
-
-[node name="crater_small" parent="levels/props/crater_small/crater_small/crater_small" unique_id=1869773067 instance=ExtResource("51_0vac8")]
-z_index = 1
-position = Vector2(1808, -578)
-
-[node name="crater_small" parent="levels/props/crater_small/crater_small/crater_small/crater_small" unique_id=919430251 instance=ExtResource("51_0vac8")]
-z_index = 1
-position = Vector2(1640, -1260)
-
-[node name="crater_small" parent="levels/props/crater_small/crater_small/crater_small/crater_small/crater_small" unique_id=1745467396 instance=ExtResource("51_0vac8")]
-z_index = 1
-position = Vector2(-112, -1096)
-
-[node name="crater_small" parent="levels/props/crater_small/crater_small/crater_small/crater_small/crater_small/crater_small" unique_id=322111775 instance=ExtResource("51_0vac8")]
-z_index = 1
-position = Vector2(-7920, -1336)
 
 [node name="debris_large" parent="levels/props" unique_id=471425384 instance=ExtResource("52_cld7p")]
 position = Vector2(-4296, -2408)
@@ -847,221 +912,221 @@ position = Vector2(-4296, -2408)
 [node name="field_grave" parent="levels/props" unique_id=2085456456 instance=ExtResource("53_qg603")]
 position = Vector2(-3345, -2584)
 
-[node name="field_grave" parent="levels/props/field_grave" unique_id=479832058 instance=ExtResource("53_qg603")]
-position = Vector2(-63, 41)
+[node name="field_grave2" parent="levels/props" unique_id=479832058 instance=ExtResource("53_qg603")]
+position = Vector2(-3408, -2543)
 
-[node name="field_grave" parent="levels/props/field_grave/field_grave" unique_id=1751782479 instance=ExtResource("53_qg603")]
-position = Vector2(-63, 41)
+[node name="field_grave3" parent="levels/props" unique_id=1751782479 instance=ExtResource("53_qg603")]
+position = Vector2(-3471, -2502)
 
-[node name="field_grave" parent="levels/props/field_grave/field_grave/field_grave" unique_id=2066067773 instance=ExtResource("53_qg603")]
-position = Vector2(-63, 41)
+[node name="field_grave4" parent="levels/props" unique_id=2066067773 instance=ExtResource("53_qg603")]
+position = Vector2(-3534, -2461)
 
-[node name="field_grave" parent="levels/props/field_grave/field_grave/field_grave/field_grave" unique_id=900929831 instance=ExtResource("53_qg603")]
-position = Vector2(118, 101)
+[node name="field_grave5" parent="levels/props" unique_id=900929831 instance=ExtResource("53_qg603")]
+position = Vector2(-3416, -2360)
 
-[node name="field_grave" parent="levels/props/field_grave/field_grave/field_grave/field_grave/field_grave" unique_id=1090999246 instance=ExtResource("53_qg603")]
-position = Vector2(60, -40)
+[node name="field_grave6" parent="levels/props" unique_id=1090999246 instance=ExtResource("53_qg603")]
+position = Vector2(-3356, -2400)
 
-[node name="field_grave" parent="levels/props/field_grave/field_grave/field_grave/field_grave/field_grave/field_grave" unique_id=128089361 instance=ExtResource("53_qg603")]
-position = Vector2(60, -40)
+[node name="field_grave7" parent="levels/props" unique_id=128089361 instance=ExtResource("53_qg603")]
+position = Vector2(-3296, -2440)
 
-[node name="field_grave" parent="levels/props/field_grave/field_grave/field_grave/field_grave/field_grave/field_grave/field_grave" unique_id=2036098087 instance=ExtResource("53_qg603")]
-position = Vector2(60, -40)
+[node name="field_grave8" parent="levels/props" unique_id=2036098087 instance=ExtResource("53_qg603")]
+position = Vector2(-3236, -2480)
 
 [node name="fire_basket" parent="levels/props" unique_id=616366579 instance=ExtResource("54_5g713")]
 position = Vector2(2600, 200)
 
-[node name="fire_basket" parent="levels/props/fire_basket" unique_id=803013087 instance=ExtResource("54_5g713")]
-position = Vector2(344, -24)
+[node name="fire_basket2" parent="levels/props" unique_id=803013087 instance=ExtResource("54_5g713")]
+position = Vector2(2944, 176)
 
-[node name="fire_basket" parent="levels/props/fire_basket/fire_basket" unique_id=2055273995 instance=ExtResource("54_5g713")]
-position = Vector2(-2122, 2120)
+[node name="fire_basket3" parent="levels/props" unique_id=2055273995 instance=ExtResource("54_5g713")]
+position = Vector2(822, 2296)
 
-[node name="fire_basket" parent="levels/props/fire_basket/fire_basket/fire_basket" unique_id=1674593354 instance=ExtResource("54_5g713")]
-position = Vector2(234, 224)
+[node name="fire_basket4" parent="levels/props" unique_id=1674593354 instance=ExtResource("54_5g713")]
+position = Vector2(1056, 2520)
 
-[node name="fire_basket" parent="levels/props/fire_basket/fire_basket/fire_basket/fire_basket" unique_id=1039453869 instance=ExtResource("54_5g713")]
-position = Vector2(-4244, -232)
+[node name="fire_basket5" parent="levels/props" unique_id=1039453869 instance=ExtResource("54_5g713")]
+position = Vector2(-3188, 2288)
 
-[node name="fire_basket" parent="levels/props/fire_basket/fire_basket/fire_basket/fire_basket/fire_basket" unique_id=809838976 instance=ExtResource("54_5g713")]
-position = Vector2(356, -16)
+[node name="fire_basket6" parent="levels/props" unique_id=809838976 instance=ExtResource("54_5g713")]
+position = Vector2(-2832, 2272)
 
 [node name="cannon" parent="levels/props" unique_id=279125105 instance=ExtResource("55_fcuf1")]
 position = Vector2(-4232, 3216)
 
-[node name="cannon" parent="levels/props/cannon" unique_id=760544335 instance=ExtResource("55_fcuf1")]
-position = Vector2(296, -584)
+[node name="cannon3" parent="levels/props" unique_id=2074874551 instance=ExtResource("55_fcuf1")]
+position = Vector2(1064, 1515)
 
-[node name="cannon" parent="levels/props/cannon/cannon" unique_id=551829414 instance=ExtResource("55_fcuf1")]
-position = Vector2(1265, 920)
+[node name="cannon4" parent="levels/props" unique_id=958521454 instance=ExtResource("55_fcuf1")]
+position = Vector2(1360, 931)
 
-[node name="cannon2" parent="levels/props/cannon" unique_id=2074874551 instance=ExtResource("55_fcuf1")]
-position = Vector2(5296, -1701)
+[node name="cannon5" parent="levels/props" unique_id=1012367434 instance=ExtResource("55_fcuf1")]
+position = Vector2(2625, 1851)
 
-[node name="cannon" parent="levels/props/cannon/cannon2" unique_id=958521454 instance=ExtResource("55_fcuf1")]
-position = Vector2(296, -584)
+[node name="cannon2" parent="levels/props" unique_id=760544335 instance=ExtResource("55_fcuf1")]
+position = Vector2(-3936, 2632)
 
-[node name="cannon" parent="levels/props/cannon/cannon2/cannon" unique_id=1012367434 instance=ExtResource("55_fcuf1")]
-position = Vector2(1265, 920)
+[node name="cannon6" parent="levels/props" unique_id=551829414 instance=ExtResource("55_fcuf1")]
+position = Vector2(-2671, 3552)
 
 [node name="cart" parent="levels/props" unique_id=1952727566 instance=ExtResource("56_r25gu")]
 position = Vector2(3848, -1517)
 
-[node name="cart" parent="levels/props/cart" unique_id=160229687 instance=ExtResource("56_r25gu")]
-position = Vector2(-4656, 309)
+[node name="cart2" parent="levels/props" unique_id=160229687 instance=ExtResource("56_r25gu")]
+position = Vector2(-808, -1208)
 
-[node name="cart" parent="levels/props/cart/cart" unique_id=912561024 instance=ExtResource("56_r25gu")]
-position = Vector2(-2024, 1864)
+[node name="cart3" parent="levels/props" unique_id=912561024 instance=ExtResource("56_r25gu")]
+position = Vector2(-2832, 656)
 
-[node name="cart" parent="levels/props/cart/cart/cart" unique_id=1051295288 instance=ExtResource("56_r25gu")]
-position = Vector2(-64, -3208)
+[node name="cart4" parent="levels/props" unique_id=1051295288 instance=ExtResource("56_r25gu")]
+position = Vector2(-2896, -2552)
 
 [node name="crates" parent="levels/props" unique_id=279591026 instance=ExtResource("57_65ftt")]
 position = Vector2(-4248, 2584)
 
-[node name="crates" parent="levels/props/crates" unique_id=1666496925 instance=ExtResource("57_65ftt")]
-position = Vector2(51, 35)
+[node name="crates2" parent="levels/props" unique_id=1666496925 instance=ExtResource("57_65ftt")]
+position = Vector2(-4197, 2619)
 
-[node name="crates" parent="levels/props/crates/crates" unique_id=1241368304 instance=ExtResource("57_65ftt")]
-position = Vector2(51, 35)
+[node name="crates3" parent="levels/props" unique_id=1241368304 instance=ExtResource("57_65ftt")]
+position = Vector2(-4146, 2654)
 
-[node name="crates" parent="levels/props/crates/crates/crates" unique_id=2043310996 instance=ExtResource("57_65ftt")]
-position = Vector2(-78, -94)
+[node name="crates4" parent="levels/props" unique_id=2043310996 instance=ExtResource("57_65ftt")]
+position = Vector2(-4224, 2560)
 
-[node name="crates" parent="levels/props/crates/crates/crates/crates" unique_id=1922875674 instance=ExtResource("57_65ftt")]
-position = Vector2(51, 35)
+[node name="crates5" parent="levels/props" unique_id=1922875674 instance=ExtResource("57_65ftt")]
+position = Vector2(-4173, 2595)
 
-[node name="crates" parent="levels/props/crates/crates/crates/crates/crates" unique_id=164230397 instance=ExtResource("57_65ftt")]
-position = Vector2(-19, -51)
+[node name="crates6" parent="levels/props" unique_id=164230397 instance=ExtResource("57_65ftt")]
+position = Vector2(-4192, 2544)
 
-[node name="crates" parent="levels/props/crates/crates/crates/crates/crates/crates" unique_id=740181016 instance=ExtResource("57_65ftt")]
-position = Vector2(-336, 560)
+[node name="crates7" parent="levels/props" unique_id=740181016 instance=ExtResource("57_65ftt")]
+position = Vector2(-4528, 3104)
 
-[node name="crates" parent="levels/props/crates/crates/crates/crates/crates/crates/crates" unique_id=1617986474 instance=ExtResource("57_65ftt")]
-position = Vector2(51, 35)
+[node name="crates8" parent="levels/props" unique_id=1617986474 instance=ExtResource("57_65ftt")]
+position = Vector2(-4477, 3139)
 
-[node name="crates" parent="levels/props/crates/crates/crates/crates/crates/crates/crates/crates" unique_id=1152043345 instance=ExtResource("57_65ftt")]
-position = Vector2(-19, -51)
+[node name="crates9" parent="levels/props" unique_id=1152043345 instance=ExtResource("57_65ftt")]
+position = Vector2(-4496, 3088)
 
-[node name="crates" parent="levels/props/crates/crates/crates/crates/crates/crates/crates/crates/crates" unique_id=1769479803 instance=ExtResource("57_65ftt")]
-position = Vector2(1957, 632)
+[node name="crates10" parent="levels/props" unique_id=1769479803 instance=ExtResource("57_65ftt")]
+position = Vector2(-2539, 3720)
 
-[node name="crates" parent="levels/props/crates/crates/crates/crates/crates/crates/crates/crates/crates/crates" unique_id=74456610 instance=ExtResource("57_65ftt")]
-position = Vector2(51, 35)
+[node name="crates12" parent="levels/props" unique_id=1170410377 instance=ExtResource("57_65ftt")]
+position = Vector2(1136, 2136)
 
-[node name="crates" parent="levels/props/crates/crates/crates/crates/crates/crates/crates/crates/crates/crates/crates" unique_id=1548914238 instance=ExtResource("57_65ftt")]
-position = Vector2(-72, 13)
+[node name="crates14" parent="levels/props" unique_id=1184957984 instance=ExtResource("57_65ftt")]
+position = Vector2(1112, 998)
 
-[node name="crates" parent="levels/props/crates/crates/crates/crates/crates/crates/crates/crates/crates/crates/crates/crates" unique_id=1325826136 instance=ExtResource("57_65ftt")]
-position = Vector2(56, -64)
+[node name="crates16" parent="levels/props" unique_id=1859446565 instance=ExtResource("57_65ftt")]
+position = Vector2(2320, -2256)
 
-[node name="crates2" parent="levels/props/crates/crates/crates/crates/crates/crates/crates/crates/crates/crates" unique_id=1170410377 instance=ExtResource("57_65ftt")]
-position = Vector2(3675, -1584)
+[node name="crates17" parent="levels/props" unique_id=105839997 instance=ExtResource("57_65ftt")]
+position = Vector2(2371, -2221)
 
-[node name="crates" parent="levels/props/crates/crates/crates/crates/crates/crates/crates/crates/crates/crates/crates2" unique_id=158239167 instance=ExtResource("57_65ftt")]
-position = Vector2(51, 35)
+[node name="crates18" parent="levels/props" unique_id=22843683 instance=ExtResource("57_65ftt")]
+position = Vector2(2299, -2208)
 
-[node name="crates" parent="levels/props/crates/crates/crates/crates/crates/crates/crates/crates/crates/crates/crates2/crates" unique_id=913305278 instance=ExtResource("57_65ftt")]
-position = Vector2(-72, 13)
+[node name="crates19" parent="levels/props" unique_id=316857771 instance=ExtResource("57_65ftt")]
+position = Vector2(2355, -2272)
 
-[node name="crates" parent="levels/props/crates/crates/crates/crates/crates/crates/crates/crates/crates/crates/crates2/crates/crates" unique_id=1063240526 instance=ExtResource("57_65ftt")]
-position = Vector2(56, -64)
+[node name="crates15" parent="levels/props" unique_id=1034795269 instance=ExtResource("57_65ftt")]
+position = Vector2(1163, 1033)
 
-[node name="crates2" parent="levels/props/crates/crates/crates/crates/crates/crates/crates/crates/crates/crates/crates2" unique_id=1184957984 instance=ExtResource("57_65ftt")]
-position = Vector2(-24, -1138)
+[node name="crates20" parent="levels/props" unique_id=697960784 instance=ExtResource("57_65ftt")]
+position = Vector2(1091, 1046)
 
-[node name="crates" parent="levels/props/crates/crates/crates/crates/crates/crates/crates/crates/crates/crates/crates2/crates2" unique_id=1034795269 instance=ExtResource("57_65ftt")]
-position = Vector2(51, 35)
+[node name="crates21" parent="levels/props" unique_id=1864791568 instance=ExtResource("57_65ftt")]
+position = Vector2(1147, 982)
 
-[node name="crates" parent="levels/props/crates/crates/crates/crates/crates/crates/crates/crates/crates/crates/crates2/crates2/crates" unique_id=697960784 instance=ExtResource("57_65ftt")]
-position = Vector2(-72, 13)
+[node name="crates13" parent="levels/props" unique_id=158239167 instance=ExtResource("57_65ftt")]
+position = Vector2(1187, 2171)
 
-[node name="crates" parent="levels/props/crates/crates/crates/crates/crates/crates/crates/crates/crates/crates/crates2/crates2/crates/crates" unique_id=1864791568 instance=ExtResource("57_65ftt")]
-position = Vector2(56, -64)
+[node name="crates22" parent="levels/props" unique_id=913305278 instance=ExtResource("57_65ftt")]
+position = Vector2(1115, 2184)
 
-[node name="crates2" parent="levels/props/crates/crates/crates/crates/crates/crates/crates/crates/crates/crates/crates2/crates2" unique_id=1859446565 instance=ExtResource("57_65ftt")]
-position = Vector2(1208, -3254)
+[node name="crates23" parent="levels/props" unique_id=1063240526 instance=ExtResource("57_65ftt")]
+position = Vector2(1171, 2120)
 
-[node name="crates" parent="levels/props/crates/crates/crates/crates/crates/crates/crates/crates/crates/crates/crates2/crates2/crates2" unique_id=105839997 instance=ExtResource("57_65ftt")]
-position = Vector2(51, 35)
+[node name="crates11" parent="levels/props" unique_id=74456610 instance=ExtResource("57_65ftt")]
+position = Vector2(-2488, 3755)
 
-[node name="crates" parent="levels/props/crates/crates/crates/crates/crates/crates/crates/crates/crates/crates/crates2/crates2/crates2/crates" unique_id=22843683 instance=ExtResource("57_65ftt")]
-position = Vector2(-72, 13)
+[node name="crates24" parent="levels/props" unique_id=1548914238 instance=ExtResource("57_65ftt")]
+position = Vector2(-2560, 3768)
 
-[node name="crates" parent="levels/props/crates/crates/crates/crates/crates/crates/crates/crates/crates/crates/crates2/crates2/crates2/crates/crates" unique_id=316857771 instance=ExtResource("57_65ftt")]
-position = Vector2(56, -64)
+[node name="crates25" parent="levels/props" unique_id=1325826136 instance=ExtResource("57_65ftt")]
+position = Vector2(-2504, 3704)
 
 [node name="flag" parent="levels/props" unique_id=931181987 instance=ExtResource("24_l6tkk")]
 position = Vector2(-1520, -1168)
 
-[node name="flag" parent="levels/props/flag" unique_id=1699999620 instance=ExtResource("24_l6tkk")]
-position = Vector2(-2984, 4048)
+[node name="flag2" parent="levels/props" unique_id=1699999620 instance=ExtResource("24_l6tkk")]
+position = Vector2(-4504, 2880)
 
-[node name="flag" parent="levels/props/flag/flag" unique_id=2082074868 instance=ExtResource("24_l6tkk")]
-position = Vector2(5280, -1440)
+[node name="flag3" parent="levels/props" unique_id=2082074868 instance=ExtResource("24_l6tkk")]
+position = Vector2(776, 1440)
 
-[node name="flag" parent="levels/props/flag/flag/flag" unique_id=1422056552 instance=ExtResource("24_l6tkk")]
-position = Vector2(1536, -2984)
+[node name="flag4" parent="levels/props" unique_id=1422056552 instance=ExtResource("24_l6tkk")]
+position = Vector2(2312, -1544)
 
 [node name="tree_stump" parent="levels/props" unique_id=2010505358 instance=ExtResource("59_p7c0a")]
 position = Vector2(-1232, -428)
 
-[node name="tree_stump" parent="levels/props/tree_stump" unique_id=1800516573 instance=ExtResource("59_p7c0a")]
-position = Vector2(-1232, -428)
+[node name="tree_stump2" parent="levels/props" unique_id=1800516573 instance=ExtResource("59_p7c0a")]
+position = Vector2(-2464, -856)
 
-[node name="tree_stump" parent="levels/props/tree_stump/tree_stump" unique_id=1873455624 instance=ExtResource("59_p7c0a")]
-position = Vector2(625, -816)
+[node name="tree_stump3" parent="levels/props" unique_id=1873455624 instance=ExtResource("59_p7c0a")]
+position = Vector2(-1839, -1672)
 
-[node name="tree_stump" parent="levels/props/tree_stump/tree_stump/tree_stump" unique_id=1329626064 instance=ExtResource("59_p7c0a")]
-position = Vector2(2015, -184)
+[node name="tree_stump4" parent="levels/props" unique_id=1329626064 instance=ExtResource("59_p7c0a")]
+position = Vector2(176, -1856)
 
-[node name="tree_stump" parent="levels/props/tree_stump/tree_stump/tree_stump/tree_stump" unique_id=2067054250 instance=ExtResource("59_p7c0a")]
-position = Vector2(-1232, -428)
+[node name="tree_stump5" parent="levels/props" unique_id=2067054250 instance=ExtResource("59_p7c0a")]
+position = Vector2(-1056, -2284)
 
-[node name="tree_stump" parent="levels/props/tree_stump/tree_stump/tree_stump/tree_stump/tree_stump" unique_id=309709727 instance=ExtResource("59_p7c0a")]
-position = Vector2(3760, 876)
+[node name="tree_stump6" parent="levels/props" unique_id=309709727 instance=ExtResource("59_p7c0a")]
+position = Vector2(2704, -1408)
 
-[node name="tree_stump" parent="levels/props/tree_stump/tree_stump/tree_stump/tree_stump/tree_stump/tree_stump" unique_id=297475950 instance=ExtResource("59_p7c0a")]
-position = Vector2(1144, 864)
+[node name="tree_stump7" parent="levels/props" unique_id=297475950 instance=ExtResource("59_p7c0a")]
+position = Vector2(3848, -544)
 
 [node name="sandbag_position" parent="levels/props" unique_id=1301934642 instance=ExtResource("60_k63no")]
 position = Vector2(2712, 1512)
 
-[node name="sandbag_position" parent="levels/props/sandbag_position" unique_id=176885100 instance=ExtResource("60_k63no")]
-position = Vector2(312, -320)
+[node name="sandbag_position2" parent="levels/props" unique_id=176885100 instance=ExtResource("60_k63no")]
+position = Vector2(3024, 1192)
 
-[node name="sandbag_position" parent="levels/props/sandbag_position/sandbag_position" unique_id=1841341466 instance=ExtResource("60_k63no")]
-position = Vector2(-968, 632)
+[node name="sandbag_position3" parent="levels/props" unique_id=1841341466 instance=ExtResource("60_k63no")]
+position = Vector2(2056, 1824)
 
-[node name="sandbag_position" parent="levels/props/sandbag_position/sandbag_position/sandbag_position" unique_id=942232139 instance=ExtResource("60_k63no")]
-position = Vector2(1200, 1299)
+[node name="sandbag_position4" parent="levels/props" unique_id=942232139 instance=ExtResource("60_k63no")]
+position = Vector2(3256, 3123)
 
-[node name="sandbag_position" parent="levels/props/sandbag_position/sandbag_position/sandbag_position/sandbag_position" unique_id=1876958398 instance=ExtResource("60_k63no")]
-position = Vector2(560, 245)
+[node name="sandbag_position5" parent="levels/props" unique_id=1876958398 instance=ExtResource("60_k63no")]
+position = Vector2(3816, 3368)
 
-[node name="sandbag_position" parent="levels/props/sandbag_position/sandbag_position/sandbag_position/sandbag_position/sandbag_position" unique_id=691181375 instance=ExtResource("60_k63no")]
-position = Vector2(-5232, -1000)
+[node name="sandbag_position6" parent="levels/props" unique_id=691181375 instance=ExtResource("60_k63no")]
+position = Vector2(-1416, 2368)
 
-[node name="sandbag_position" parent="levels/props/sandbag_position/sandbag_position/sandbag_position/sandbag_position/sandbag_position/sandbag_position" unique_id=78878798 instance=ExtResource("60_k63no")]
-position = Vector2(-423, 211)
+[node name="sandbag_position7" parent="levels/props" unique_id=78878798 instance=ExtResource("60_k63no")]
+position = Vector2(-1839, 2579)
 
-[node name="sandbag_position" parent="levels/props/sandbag_position/sandbag_position/sandbag_position/sandbag_position/sandbag_position/sandbag_position/sandbag_position" unique_id=1558647709 instance=ExtResource("60_k63no")]
-position = Vector2(783, -683)
+[node name="sandbag_position8" parent="levels/props" unique_id=1558647709 instance=ExtResource("60_k63no")]
+position = Vector2(-1056, 1896)
 
 [node name="haystack" parent="levels/props" unique_id=1204250162 instance=ExtResource("61_i8wi8")]
 position = Vector2(3134, -950)
 
-[node name="haystack" parent="levels/props/haystack" unique_id=415033839 instance=ExtResource("61_i8wi8")]
-position = Vector2(-102, 46)
+[node name="haystack2" parent="levels/props" unique_id=415033839 instance=ExtResource("61_i8wi8")]
+position = Vector2(3032, -904)
 
-[node name="haystack" parent="levels/props/haystack/haystack" unique_id=898736636 instance=ExtResource("61_i8wi8")]
-position = Vector2(120, 32)
+[node name="haystack3" parent="levels/props" unique_id=898736636 instance=ExtResource("61_i8wi8")]
+position = Vector2(3152, -872)
 
-[node name="haystack" parent="levels/props/haystack/haystack/haystack" unique_id=284704949 instance=ExtResource("61_i8wi8")]
-position = Vector2(-640, -1704)
+[node name="haystack4" parent="levels/props" unique_id=284704949 instance=ExtResource("61_i8wi8")]
+position = Vector2(2512, -2576)
 
-[node name="haystack" parent="levels/props/haystack/haystack/haystack/haystack" unique_id=1781850626 instance=ExtResource("61_i8wi8")]
-position = Vector2(151, 10)
+[node name="haystack5" parent="levels/props" unique_id=1781850626 instance=ExtResource("61_i8wi8")]
+position = Vector2(2663, -2566)
 
 [node name="log" parent="levels/props" unique_id=1722921507 instance=ExtResource("62_xcy8s")]
 position = Vector2(-3982, -1584)
@@ -1069,116 +1134,54 @@ position = Vector2(-3982, -1584)
 [node name="helmet" parent="levels/props" unique_id=777078423 instance=ExtResource("63_qkoc4")]
 position = Vector2(-416, -232)
 
-[node name="helmet" parent="levels/props/helmet" unique_id=2084033010 instance=ExtResource("63_qkoc4")]
-position = Vector2(1508, 1224)
+[node name="helmet2" parent="levels/props" unique_id=2084033010 instance=ExtResource("63_qkoc4")]
+position = Vector2(1092, 992)
 
-[node name="helmet" parent="levels/props/helmet/helmet" unique_id=80694180 instance=ExtResource("63_qkoc4")]
-position = Vector2(55, -61)
+[node name="helmet3" parent="levels/props" unique_id=80694180 instance=ExtResource("63_qkoc4")]
+position = Vector2(1147, 931)
 
-[node name="helmet" parent="levels/props/helmet/helmet/helmet" unique_id=330315755 instance=ExtResource("63_qkoc4")]
-position = Vector2(381, 717)
+[node name="helmet4" parent="levels/props" unique_id=330315755 instance=ExtResource("63_qkoc4")]
+position = Vector2(1528, 1648)
 
-[node name="helmet" parent="levels/props/helmet/helmet/helmet/helmet" unique_id=96619483 instance=ExtResource("63_qkoc4")]
-position = Vector2(72, -12)
+[node name="helmet5" parent="levels/props" unique_id=96619483 instance=ExtResource("63_qkoc4")]
+position = Vector2(1600, 1636)
 
-[node name="helmet" parent="levels/props/helmet/helmet/helmet/helmet/helmet" unique_id=130439864 instance=ExtResource("63_qkoc4")]
-position = Vector2(299, 298)
+[node name="helmet6" parent="levels/props" unique_id=130439864 instance=ExtResource("63_qkoc4")]
+position = Vector2(1899, 1934)
 
-[node name="helmet" parent="levels/props/helmet/helmet/helmet/helmet/helmet/helmet" unique_id=353605316 instance=ExtResource("63_qkoc4")]
-position = Vector2(128, -12)
+[node name="helmet7" parent="levels/props" unique_id=353605316 instance=ExtResource("63_qkoc4")]
+position = Vector2(2027, 1922)
 
 [node name="rat_pile2" parent="levels/props" unique_id=1489680529 instance=ExtResource("45_1b0qh")]
 position = Vector2(-3096, -2592)
 
-[node name="rat_pile2" parent="levels/props/rat_pile2" unique_id=768013722 instance=ExtResource("45_1b0qh")]
-position = Vector2(4005, 4408)
+[node name="rat_pile3" parent="levels/props" unique_id=768013722 instance=ExtResource("45_1b0qh")]
+position = Vector2(909, 1816)
 
-[node name="rat_pile2" parent="levels/props/rat_pile2/rat_pile2" unique_id=1813037949 instance=ExtResource("45_1b0qh")]
-position = Vector2(-4597, 1272)
+[node name="rat_pile4" parent="levels/props" unique_id=1813037949 instance=ExtResource("45_1b0qh")]
+position = Vector2(-3688, 3088)
 
-[node name="rat_pile2" parent="levels/props/rat_pile2/rat_pile2/rat_pile2" unique_id=2033830125 instance=ExtResource("45_1b0qh")]
-position = Vector2(1701, -4988)
+[node name="rat_pile5" parent="levels/props" unique_id=2033830125 instance=ExtResource("45_1b0qh")]
+position = Vector2(-1987, -1900)
 
-[node name="rat_pile2" parent="levels/props/rat_pile2/rat_pile2/rat_pile2/rat_pile2" unique_id=530034077 instance=ExtResource("45_1b0qh")]
-position = Vector2(-45, 84)
-
-[node name="rat_head_pike2" parent="levels/props" unique_id=1057069469 instance=ExtResource("42_2bsld")]
-position = Vector2(-2742, -1912)
+[node name="rat_pile6" parent="levels/props" unique_id=530034077 instance=ExtResource("45_1b0qh")]
+position = Vector2(-2032, -1816)
 
 [node name="debris_large2" parent="levels/props" unique_id=237350477 instance=ExtResource("52_cld7p")]
 position = Vector2(-219, 3264)
 
-[node name="crater_small2" parent="levels/props" unique_id=1670661055 instance=ExtResource("51_0vac8")]
-z_index = 1
-position = Vector2(1576, 874)
-
-[node name="crater_small2" parent="levels/props/crater_small2" unique_id=528911424 instance=ExtResource("51_0vac8")]
-z_index = 1
-position = Vector2(1360, 614)
-
-[node name="crater_small2" parent="levels/props/crater_small2/crater_small2" unique_id=545801640 instance=ExtResource("51_0vac8")]
-z_index = 1
-position = Vector2(-1729, 148)
-
-[node name="crater_small2" parent="levels/props/crater_small2/crater_small2/crater_small2" unique_id=983428655 instance=ExtResource("51_0vac8")]
-z_index = 1
-position = Vector2(396, 614)
-
-[node name="crater_small2" parent="levels/props/crater_small2/crater_small2/crater_small2/crater_small2" unique_id=118978961 instance=ExtResource("51_0vac8")]
-z_index = 1
-position = Vector2(-5330, 550)
-
-[node name="crater_small2" parent="levels/props/crater_small2/crater_small2/crater_small2/crater_small2/crater_small2" unique_id=302648421 instance=ExtResource("51_0vac8")]
-z_index = 1
-position = Vector2(1360, 614)
-
-[node name="crater_small2" parent="levels/props/crater_small2/crater_small2/crater_small2/crater_small2/crater_small2/crater_small2" unique_id=759479874 instance=ExtResource("51_0vac8")]
-z_index = 1
-position = Vector2(-1520, -166)
-
-[node name="crater_small2" parent="levels/props/crater_small2/crater_small2/crater_small2/crater_small2/crater_small2/crater_small2/crater_small2" unique_id=1648365372 instance=ExtResource("51_0vac8")]
-z_index = 1
-position = Vector2(727, 312)
-
-[node name="crater_small2" parent="levels/props/crater_small2/crater_small2/crater_small2/crater_small2/crater_small2/crater_small2/crater_small2/crater_small2" unique_id=122826258 instance=ExtResource("51_0vac8")]
-z_index = 1
-position = Vector2(-1000, -1208)
-
-[node name="crater_large2" parent="levels/props" unique_id=595206361 instance=ExtResource("50_8pgny")]
-z_index = 1
-position = Vector2(-3560, 2594)
-
-[node name="crater_large2" parent="levels/props/crater_large2" unique_id=1413651603 instance=ExtResource("50_8pgny")]
-z_index = 1
-position = Vector2(-504, 302)
-
-[node name="crater_large2" parent="levels/props/crater_large2/crater_large2" unique_id=785569533 instance=ExtResource("50_8pgny")]
-z_index = 1
-position = Vector2(5568, -1745)
-
-[node name="crater_large2" parent="levels/props/crater_large2/crater_large2/crater_large2" unique_id=1013173652 instance=ExtResource("50_8pgny")]
-z_index = 1
-position = Vector2(-3688, 2401)
-
-[node name="crater_large2" parent="levels/props/crater_large2/crater_large2/crater_large2/crater_large2" unique_id=835457226 instance=ExtResource("50_8pgny")]
-z_index = 1
-position = Vector2(3704, -5688)
-
-[node name="crater_large2" parent="levels/props/crater_large2/crater_large2/crater_large2/crater_large2/crater_large2" unique_id=1613790087 instance=ExtResource("50_8pgny")]
-z_index = 1
-position = Vector2(-3560, 2594)
-
 [node name="house_ruin2" parent="levels/props" unique_id=533770231 instance=ExtResource("25_iemn6")]
 position = Vector2(-3896, 1736)
 
-[node name="house_ruin2" parent="levels/props/house_ruin2" unique_id=1549266797 instance=ExtResource("25_iemn6")]
-position = Vector2(2912, 1752)
+[node name="house_ruin3" parent="levels/props" unique_id=1549266797 instance=ExtResource("25_iemn6")]
+position = Vector2(-984, 3488)
 
 [node name="dead_tree" parent="levels/props" unique_id=1269682828 instance=ExtResource("24_hn601")]
 position = Vector2(-3144, -904)
 
-[node name="dead_tree" parent="levels/props/dead_tree" unique_id=1472369662 instance=ExtResource("24_hn601")]
-position = Vector2(-320, -901)
+[node name="dead_tree3" parent="levels/props" unique_id=1472369662 instance=ExtResource("24_hn601")]
+position = Vector2(-3464, -1805)
 
 [node name="NavigationRegion2D" type="NavigationRegion2D" parent="." unique_id=338769483]
+visible = false
 navigation_polygon = SubResource("NavigationPolygon_hn601")

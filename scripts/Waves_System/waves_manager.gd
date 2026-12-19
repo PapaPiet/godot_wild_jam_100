@@ -89,6 +89,6 @@ func skip_wave() -> void:
 		enemy.queue_free()
 	next_wave() # next wave 
 
-func _input(event: InputEvent) -> void:
-	if event.is_action_pressed("ui_accept"): # space to skip wave for testing
-		skip_wave()
+#func _input(event: InputEvent) -> void:
+#	if event.is_action_pressed("ui_accept"): # space to skip wave for testing
+#		skip_wave()
