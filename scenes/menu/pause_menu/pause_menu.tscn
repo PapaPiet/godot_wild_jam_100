@@ -1,12 +1,79 @@
 [gd_scene format=3 uid="uid://dmew3v04tkyup"]
 
 [ext_resource type="Script" uid="uid://b5e1glh01dor1" path="res://scripts/menu/pause_menu/pause_menu.gd" id="1_bm0e0"]
+[ext_resource type="Theme" uid="uid://kudlky2eu3ku" path="res://scenes/menu/menu_theme.tres" id="2_ack0w"]
+[ext_resource type="Theme" uid="uid://dftmrn3nr1vk7" path="res://scenes/hud/hud_theme.tres" id="3_5m4u7"]
 
-[node name="pause_menu" type="Control" unique_id=655843861]
+[node name="PauseMenu" type="CanvasLayer" unique_id=821626425]
+process_mode = 3
+script = ExtResource("1_bm0e0")
+
+[node name="Control" type="Control" parent="." unique_id=773240123]
+process_mode = 3
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_bm0e0")
+
+[node name="DeathScreenDim" type="ColorRect" parent="Control" unique_id=473926145]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.2)
+
+[node name="PanelContainer" type="PanelContainer" parent="Control" unique_id=1098135843 groups=["player"]]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 470.0
+offset_top = 240.0
+offset_right = -470.0
+offset_bottom = -240.0
+theme = ExtResource("2_ack0w")
+
+[node name="MarginContainer" type="MarginContainer" parent="Control/PanelContainer" unique_id=1717524769]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = ExtResource("2_ack0w")
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control/PanelContainer/MarginContainer" unique_id=148339605]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Control/PanelContainer/MarginContainer/VBoxContainer" unique_id=1495994504]
+custom_minimum_size = Vector2(0, 30)
+custom_maximum_size = Vector2(-1, 30)
+layout_mode = 2
+text = "Paused"
+horizontal_alignment = 1
+resize_font_to_fit = true
+
+[node name="Resume" type="Button" parent="Control/PanelContainer/MarginContainer/VBoxContainer" unique_id=810073244]
+process_mode = 3
+custom_minimum_size = Vector2(0, 36)
+custom_maximum_size = Vector2(-1, 36)
+layout_mode = 2
+tooltip_text = "Resume"
+theme = ExtResource("3_5m4u7")
+action_mode = 0
+text = "Resume
+"
+
+[node name="Menu" type="Button" parent="Control/PanelContainer/MarginContainer/VBoxContainer" unique_id=175140296]
+process_mode = 3
+custom_minimum_size = Vector2(0, 36)
+custom_maximum_size = Vector2(-1, 36)
+layout_mode = 2
+tooltip_text = "Menu"
+action_mode = 0
+text = "Menu"

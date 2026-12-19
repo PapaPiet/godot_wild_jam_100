@@ -5,6 +5,7 @@
 [ext_resource type="Script" uid="uid://dqj4jsoqxk7rt" path="res://scripts/Waves_System/waves_manager.gd" id="3_sugp2"]
 [ext_resource type="PackedScene" uid="uid://bru3hfbgnfxio" path="res://scenes/levels/first_level.tscn" id="4_jyhfs"]
 [ext_resource type="PackedScene" uid="uid://cmedonicjakao" path="res://scenes/entities/player_hud/player_hud.tscn" id="5_tbgi4"]
+[ext_resource type="PackedScene" uid="uid://cxo8n6lj43x2q" path="res://scenes/menu/menu.tscn" id="6_tefeu"]
 
 [sub_resource type="GDScript" id="GDScript_0wfyh"]
 script/source = "extends Node
@@ -78,3 +79,6 @@ z_index = -2
 
 [node name="PlayerHudCanvas" parent="." unique_id=925786899 groups=["player"] instance=ExtResource("5_tbgi4")]
 layer = 2
+
+[node name="Menu" parent="." unique_id=1598405346 instance=ExtResource("6_tefeu")]
+layer = 3

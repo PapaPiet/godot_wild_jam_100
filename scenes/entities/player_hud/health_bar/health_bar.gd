@@ -2,7 +2,7 @@ class_name HealthBar
 extends TextureProgressBar
 
 func _ready() -> void:
-	pass
+	self.process_mode = Node.PROCESS_MODE_ALWAYS
 
 func _process(delta: float) -> void:
 	#auto fetch health from player

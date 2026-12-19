@@ -62,6 +62,7 @@ custom_maximum_size = Vector2(-1, 36)
 layout_mode = 2
 tooltip_text = "Menu"
 theme = ExtResource("2_0focb")
+action_mode = 0
 text = "Menu"
 
 [node name="TryAgain" type="Button" parent="DeathScreenControl/PanelContainer/MarginContainer/VBoxContainer" unique_id=1286241276]
@@ -69,4 +70,6 @@ custom_minimum_size = Vector2(0, 36)
 custom_maximum_size = Vector2(-1, 36)
 layout_mode = 2
 tooltip_text = "Try again"
+disabled = true
+action_mode = 0
 text = "Try again"
