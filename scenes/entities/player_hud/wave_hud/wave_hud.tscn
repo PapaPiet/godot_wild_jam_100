@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://cars131iwlraa"]
+
+[ext_resource type="Theme" uid="uid://dftmrn3nr1vk7" path="res://scenes/hud/hud_theme.tres" id="1_14pke"]
+[ext_resource type="Script" uid="uid://cgnch7mjmnmjd" path="res://scenes/entities/player_hud/wave_hud/wave_hud.gd" id="2_88eye"]
+
+[node name="WaveHud" type="CanvasLayer" unique_id=890328829]
+
+[node name="WaveBarControl" type="Control" parent="." unique_id=63998299]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = ExtResource("1_14pke")
+script = ExtResource("2_88eye")
+
+[node name="UntilNextWave" type="Label" parent="WaveBarControl" unique_id=718460190]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.0050000004
+anchor_top = 0.008
+anchor_right = 0.15100001
+anchor_bottom = 0.046000004
+offset_left = 0.23999977
+offset_top = -0.18400002
+offset_right = -30.952011
+offset_bottom = 0.19199753
+text = "until next Wave"
+resize_font_to_fit = true
+minimum_font_size = 28
+maximum_font_size = 28
+
+[node name="EnemiesLeft" type="Label" parent="WaveBarControl" unique_id=844482932]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.0050000004
+anchor_top = 0.046000004
+anchor_right = 0.15100001
+anchor_bottom = 0.085
+offset_left = 0.23999977
+offset_top = 0.19199753
+offset_right = -52.95201
+offset_bottom = -0.08000183
+text = "Enemies left"
+resize_font_to_fit = true
+minimum_font_size = 28
+maximum_font_size = 28
+
+[node name="Wave" type="Label" parent="WaveBarControl" unique_id=1112216803]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.0050000004
+anchor_top = 0.085
+anchor_right = 0.12200001
+anchor_bottom = 0.123
+offset_left = 0.23999977
+offset_top = -0.08000183
+offset_right = -75.54401
+offset_bottom = 0.29599762
+text = "Wave:"
+resize_font_to_fit = true
+minimum_font_size = 28
+maximum_font_size = 28

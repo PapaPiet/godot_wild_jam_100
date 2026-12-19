@@ -167,5 +167,3 @@ rig = [NodePath("../body/upper"), NodePath("../body/legs")]
 sprite = NodePath("../body/roll_sprite")
 sheets = Array[Texture2D]([ExtResource("roll_rat_roll"), ExtResource("roll_rat_roll_hurt"), ExtResource("roll_rat_roll_badly_hurt")])
 dust = ExtResource("roll_roll_dust")
-
-[node name="PlayerHudCanvas" parent="." unique_id=925786899 instance=ExtResource("12_j0oqr")]
