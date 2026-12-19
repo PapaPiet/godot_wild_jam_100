@@ -77,3 +77,4 @@ z_index = -2
 [node name="card_test" parent="CanvasLayer" unique_id=1181093438 instance=ExtResource("5_tbgi4")]
 
 [node name="PlayerHudCanvas" parent="." unique_id=925786899 groups=["player"] instance=ExtResource("5_tbgi4")]
+layer = 2
