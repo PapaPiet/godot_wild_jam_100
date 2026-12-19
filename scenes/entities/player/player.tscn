@@ -7,29 +7,29 @@
 [ext_resource type="Script" uid="uid://don5cqpmjj4bd" path="res://scenes/entities/player/player_animation.gd" id="11_7wli1"]
 [ext_resource type="PackedScene" uid="uid://c1xfuvrann75v" path="res://scenes/entities/projectile/projectile.tscn" id="11_j0oqr"]
 [ext_resource type="PackedScene" uid="uid://cmedonicjakao" path="res://scenes/entities/player_hud/player_hud.tscn" id="12_j0oqr"]
-[ext_resource type="SpriteFrames" path="res://assets/textures/player/frames/head.tres" id="frames_head"]
-[ext_resource type="SpriteFrames" path="res://assets/textures/player/frames/head_hurt.tres" id="frames_head_hurt"]
-[ext_resource type="SpriteFrames" path="res://assets/textures/player/frames/head_badly_hurt.tres" id="frames_head_badly_hurt"]
-[ext_resource type="SpriteFrames" path="res://assets/textures/player/frames/legs.tres" id="frames_legs"]
-[ext_resource type="SpriteFrames" path="res://assets/textures/player/frames/legs_hurt.tres" id="frames_legs_hurt"]
-[ext_resource type="SpriteFrames" path="res://assets/textures/player/frames/legs_badly_hurt.tres" id="frames_legs_badly_hurt"]
-[ext_resource type="SpriteFrames" path="res://assets/textures/player/frames/torso.tres" id="frames_torso"]
-[ext_resource type="SpriteFrames" path="res://assets/textures/player/frames/torso_hurt.tres" id="frames_torso_hurt"]
-[ext_resource type="SpriteFrames" path="res://assets/textures/player/frames/torso_badly_hurt.tres" id="frames_torso_badly_hurt"]
-[ext_resource type="SpriteFrames" path="res://assets/textures/player/frames/tail.tres" id="frames_tail"]
-[ext_resource type="SpriteFrames" path="res://assets/textures/player/frames/tail_hurt.tres" id="frames_tail_hurt"]
-[ext_resource type="SpriteFrames" path="res://assets/textures/player/frames/tail_badly_hurt.tres" id="frames_tail_badly_hurt"]
-[ext_resource type="SpriteFrames" path="res://assets/textures/player/frames/weapon_front.tres" id="frames_weapon_front"]
-[ext_resource type="SpriteFrames" path="res://assets/textures/player/frames/weapon_front_hurt.tres" id="frames_weapon_front_hurt"]
-[ext_resource type="SpriteFrames" path="res://assets/textures/player/frames/weapon_front_badly_hurt.tres" id="frames_weapon_front_badly_hurt"]
-[ext_resource type="SpriteFrames" path="res://assets/textures/player/frames/weapon_back.tres" id="frames_weapon_back"]
-[ext_resource type="SpriteFrames" path="res://assets/textures/player/frames/weapon_back_hurt.tres" id="frames_weapon_back_hurt"]
-[ext_resource type="SpriteFrames" path="res://assets/textures/player/frames/weapon_back_badly_hurt.tres" id="frames_weapon_back_badly_hurt"]
-[ext_resource type="Texture2D" path="res://assets/textures/player/roll/rat_roll.png" id="roll_rat_roll"]
-[ext_resource type="Texture2D" path="res://assets/textures/player/roll/rat_roll_hurt.png" id="roll_rat_roll_hurt"]
-[ext_resource type="Texture2D" path="res://assets/textures/player/roll/rat_roll_badly_hurt.png" id="roll_rat_roll_badly_hurt"]
-[ext_resource type="Texture2D" path="res://assets/textures/player/roll/roll_dust.png" id="roll_roll_dust"]
-[ext_resource type="Script" path="res://scenes/entities/player/rat_roll.gd" id="roll_script"]
+[ext_resource type="SpriteFrames" uid="uid://badnqw8xqofgo" path="res://assets/textures/player/frames/head.tres" id="frames_head"]
+[ext_resource type="SpriteFrames" uid="uid://ch0uj5sg0u61w" path="res://assets/textures/player/frames/head_badly_hurt.tres" id="frames_head_badly_hurt"]
+[ext_resource type="SpriteFrames" uid="uid://65qalwii6f2g" path="res://assets/textures/player/frames/head_hurt.tres" id="frames_head_hurt"]
+[ext_resource type="SpriteFrames" uid="uid://btsif6vh8u6ix" path="res://assets/textures/player/frames/legs.tres" id="frames_legs"]
+[ext_resource type="SpriteFrames" uid="uid://becfwgh3ladrg" path="res://assets/textures/player/frames/legs_badly_hurt.tres" id="frames_legs_badly_hurt"]
+[ext_resource type="SpriteFrames" uid="uid://bihpd7k2tyax" path="res://assets/textures/player/frames/legs_hurt.tres" id="frames_legs_hurt"]
+[ext_resource type="SpriteFrames" uid="uid://d1q8rjjcf7qbv" path="res://assets/textures/player/frames/tail.tres" id="frames_tail"]
+[ext_resource type="SpriteFrames" uid="uid://y5fj8lup5nvi" path="res://assets/textures/player/frames/tail_badly_hurt.tres" id="frames_tail_badly_hurt"]
+[ext_resource type="SpriteFrames" uid="uid://ds3a27fy0ok13" path="res://assets/textures/player/frames/tail_hurt.tres" id="frames_tail_hurt"]
+[ext_resource type="SpriteFrames" uid="uid://csulusoypdc1m" path="res://assets/textures/player/frames/torso.tres" id="frames_torso"]
+[ext_resource type="SpriteFrames" uid="uid://mswlddocmkj0" path="res://assets/textures/player/frames/torso_badly_hurt.tres" id="frames_torso_badly_hurt"]
+[ext_resource type="SpriteFrames" uid="uid://bvcq0w2cqbfvr" path="res://assets/textures/player/frames/torso_hurt.tres" id="frames_torso_hurt"]
+[ext_resource type="SpriteFrames" uid="uid://csgrw5ji24dpm" path="res://assets/textures/player/frames/weapon_back.tres" id="frames_weapon_back"]
+[ext_resource type="SpriteFrames" uid="uid://b4uoehsuus5cv" path="res://assets/textures/player/frames/weapon_back_badly_hurt.tres" id="frames_weapon_back_badly_hurt"]
+[ext_resource type="SpriteFrames" uid="uid://b88wokqhjqbfm" path="res://assets/textures/player/frames/weapon_back_hurt.tres" id="frames_weapon_back_hurt"]
+[ext_resource type="SpriteFrames" uid="uid://cwib76sf14atw" path="res://assets/textures/player/frames/weapon_front.tres" id="frames_weapon_front"]
+[ext_resource type="SpriteFrames" uid="uid://crei8vyux182u" path="res://assets/textures/player/frames/weapon_front_badly_hurt.tres" id="frames_weapon_front_badly_hurt"]
+[ext_resource type="SpriteFrames" uid="uid://vdf3jw457p8t" path="res://assets/textures/player/frames/weapon_front_hurt.tres" id="frames_weapon_front_hurt"]
+[ext_resource type="Texture2D" uid="uid://csucyw30byre6" path="res://assets/textures/player/roll/rat_roll.png" id="roll_rat_roll"]
+[ext_resource type="Texture2D" uid="uid://ctcu7xob6hwjv" path="res://assets/textures/player/roll/rat_roll_badly_hurt.png" id="roll_rat_roll_badly_hurt"]
+[ext_resource type="Texture2D" uid="uid://dhtu0cjs45qsj" path="res://assets/textures/player/roll/rat_roll_hurt.png" id="roll_rat_roll_hurt"]
+[ext_resource type="Texture2D" uid="uid://cqty6250ca877" path="res://assets/textures/player/roll/roll_dust.png" id="roll_roll_dust"]
+[ext_resource type="Script" uid="uid://cmfgskydeicbc" path="res://scenes/entities/player/rat_roll.gd" id="roll_script"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ovg4i"]
 size = Vector2(65, 121)
@@ -62,7 +62,6 @@ zoom = Vector2(0.6, 0.6)
 [node name="upper" type="Node2D" parent="body" unique_id=858880547]
 
 [node name="head" type="AnimatedSprite2D" parent="body/upper" unique_id=1977102381]
-z_index = 1
 texture_filter = 1
 position = Vector2(8, -31)
 sprite_frames = ExtResource("frames_head")
@@ -85,7 +84,6 @@ animation = &"idle_right"
 position = Vector2(-6, -26)
 
 [node name="weapon_front" type="AnimatedSprite2D" parent="body/upper/shoulder" unique_id=1024386515]
-z_index = 2
 texture_filter = 1
 sprite_frames = ExtResource("frames_weapon_front")
 animation = &"reload_right"
@@ -104,7 +102,7 @@ position = Vector2(6, 29)
 sprite_frames = ExtResource("frames_legs")
 animation = &"idle_right"
 
-[node name="roll_sprite" type="Sprite2D" parent="body"]
+[node name="roll_sprite" type="Sprite2D" parent="body" unique_id=1900479059]
 visible = false
 position = Vector2(0, 64)
 texture = ExtResource("roll_rat_roll")
@@ -142,27 +140,27 @@ script = ExtResource("11_7wli1")
 upper = NodePath("../body/upper")
 blink_timer = NodePath("../blink_timer")
 weapons = {
-"weapon_front": NodePath("../body/upper/shoulder/weapon_front"),
-"weapon_back": NodePath("../body/upper/shoulder/weapon_back")
+"weapon_back": NodePath("../body/upper/shoulder/weapon_back"),
+"weapon_front": NodePath("../body/upper/shoulder/weapon_front")
 }
 hurt_frames = Dictionary[String, SpriteFrames]({
 "head": ExtResource("frames_head_hurt"),
 "legs": ExtResource("frames_legs_hurt"),
-"torso": ExtResource("frames_torso_hurt"),
 "tail": ExtResource("frames_tail_hurt"),
-"weapon_front": ExtResource("frames_weapon_front_hurt"),
-"weapon_back": ExtResource("frames_weapon_back_hurt")
+"torso": ExtResource("frames_torso_hurt"),
+"weapon_back": ExtResource("frames_weapon_back_hurt"),
+"weapon_front": ExtResource("frames_weapon_front_hurt")
 })
 badly_hurt_frames = Dictionary[String, SpriteFrames]({
 "head": ExtResource("frames_head_badly_hurt"),
 "legs": ExtResource("frames_legs_badly_hurt"),
-"torso": ExtResource("frames_torso_badly_hurt"),
 "tail": ExtResource("frames_tail_badly_hurt"),
-"weapon_front": ExtResource("frames_weapon_front_badly_hurt"),
-"weapon_back": ExtResource("frames_weapon_back_badly_hurt")
+"torso": ExtResource("frames_torso_badly_hurt"),
+"weapon_back": ExtResource("frames_weapon_back_badly_hurt"),
+"weapon_front": ExtResource("frames_weapon_front_badly_hurt")
 })
 
-[node name="roll" type="Node" parent="." node_paths=PackedStringArray("body", "rig", "sprite")]
+[node name="roll" type="Node" parent="." unique_id=1476515189 node_paths=PackedStringArray("body", "rig", "sprite")]
 script = ExtResource("roll_script")
 body = NodePath("..")
 rig = [NodePath("../body/upper"), NodePath("../body/legs")]
