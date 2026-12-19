@@ -1,43 +1,73 @@
 [gd_scene format=3 uid="uid://b5d1lc2livis2"]
 
 [ext_resource type="Script" uid="uid://df0ttyd7lu587" path="res://scripts/menu/main_menu/main_menu.gd" id="1_r72xf"]
+[ext_resource type="Theme" uid="uid://kudlky2eu3ku" path="res://scenes/menu/menu_theme.tres" id="2_fvlue"]
+[ext_resource type="Theme" uid="uid://dftmrn3nr1vk7" path="res://scenes/hud/hud_theme.tres" id="3_dk276"]
 
-[node name="main_menu" type="Control" unique_id=1340640783]
-texture_filter = 1
+[node name="MainMenu" type="CanvasLayer" unique_id=305517487]
+script = ExtResource("1_r72xf")
+
+[node name="Control" type="Control" parent="." unique_id=908185091]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_r72xf")
 
-[node name="play_button" type="Button" parent="." unique_id=968166881]
-layout_mode = 0
-offset_left = 469.0
-offset_top = 185.0
-offset_right = 775.0
-offset_bottom = 256.0
-tooltip_text = "Play"
-metadata/_edit_use_anchors_ = true
-
-[node name="exit_button" type="Button" parent="." unique_id=970209511]
+[node name="PanelContainer" type="PanelContainer" parent="Control" unique_id=972725311 groups=["player"]]
 layout_mode = 1
-anchors_preset = -1
-offset_left = 529.0
-offset_top = 546.0
-offset_right = 714.0
-offset_bottom = 617.0
-text = "Exit to Desktop
-"
-
-[node name="settings_button" type="Button" parent="." unique_id=14126749]
-layout_mode = 1
-anchors_preset = -1
-offset_left = 469.0
-offset_top = 283.0
-offset_right = 775.0
-offset_bottom = 354.0
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme = ExtResource("2_fvlue")
+
+[node name="MarginContainer" type="MarginContainer" parent="Control/PanelContainer" unique_id=1861107755]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = ExtResource("2_fvlue")
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control/PanelContainer/MarginContainer" unique_id=1382472392]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Control/PanelContainer/MarginContainer/VBoxContainer" unique_id=969612359]
+custom_minimum_size = Vector2(200, 60)
+custom_maximum_size = Vector2(200, 60)
+layout_mode = 2
+text = "Menu"
+horizontal_alignment = 1
+resize_font_to_fit = true
+
+[node name="Play" type="Button" parent="Control/PanelContainer/MarginContainer/VBoxContainer" unique_id=1120676935]
+custom_minimum_size = Vector2(0, 60)
+custom_maximum_size = Vector2(-1, 60)
+layout_mode = 2
+tooltip_text = "Play"
+theme = ExtResource("3_dk276")
+action_mode = 0
+text = "Play
+"
+
+[node name="Settings" type="Button" parent="Control/PanelContainer/MarginContainer/VBoxContainer" unique_id=1925631035]
+custom_minimum_size = Vector2(0, 60)
+custom_maximum_size = Vector2(-1, 60)
+layout_mode = 2
+tooltip_text = "Settings"
+disabled = true
+action_mode = 0
 text = "Settings"
+
+[node name="BackToDesktop" type="Button" parent="Control/PanelContainer/MarginContainer/VBoxContainer" unique_id=1548857160]
+custom_minimum_size = Vector2(0, 60)
+custom_maximum_size = Vector2(-1, 60)
+layout_mode = 2
+tooltip_text = "Desktop"
+action_mode = 0
+text = "back to Desktop"

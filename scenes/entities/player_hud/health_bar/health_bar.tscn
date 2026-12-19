@@ -1,21 +1,16 @@
 [gd_scene format=3 uid="uid://cutoim8e8agfi"]
 
-[ext_resource type="Texture2D" uid="uid://fxtrlwab1gqu" path="res://assets/images/health_bar_frame_test.png" id="1_7o6l8"]
-[ext_resource type="Script" uid="uid://72w6n37u6507" path="res://scenes/entities/health_bar/health_bar.gd" id="2_liwin"]
+[ext_resource type="Texture2D" uid="uid://2pdrl0fnfiaa" path="res://assets/textures/healthbar/player_frame.png" id="1_km5r2"]
+[ext_resource type="Script" uid="uid://72w6n37u6507" path="res://scenes/entities/player_hud/health_bar/health_bar.gd" id="2_f43wu"]
+[ext_resource type="Texture2D" uid="uid://df10vsm2rfq45" path="res://assets/textures/healthbar/player_emblem.png" id="3_cslmp"]
 
-[sub_resource type="Gradient" id="Gradient_df61a"]
+[sub_resource type="Gradient" id="Gradient_puhqa"]
 colors = PackedColorArray(0, 0, 0, 1, 0, 0, 0, 1)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_fs5lt"]
-gradient = SubResource("Gradient_df61a")
+gradient = SubResource("Gradient_puhqa")
 fill_from = Vector2(1, 0)
 fill_to = Vector2(0, 0)
-
-[sub_resource type="Gradient" id="Gradient_dtr21"]
-colors = PackedColorArray(0.484375, 0, 0.029588848, 1, 0.484375, 0, 0.029588848, 1)
-
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_s6tem"]
-gradient = SubResource("Gradient_dtr21")
 
 [node name="HealthBarCanvas" type="CanvasLayer" unique_id=1524119314]
 process_mode = 3
@@ -37,14 +32,17 @@ anchors_preset = -1
 anchor_right = 1.0
 anchor_bottom = 1.0
 offset_left = 454.0
-offset_top = 533.0
+offset_top = 557.0
 offset_right = -448.0
-offset_bottom = -60.0
+offset_bottom = -36.0
 
 [node name="HealthBarCover" type="NinePatchRect" parent="HealthBarControl/HealthBarContainer" unique_id=1759748604]
 layout_mode = 2
-texture = ExtResource("1_7o6l8")
-region_rect = Rect2(0, 0, 1000, 220)
+texture = ExtResource("1_km5r2")
+region_rect = Rect2(0, 0, 71, 33)
+patch_margin_left = 23
+patch_margin_right = 23
+axis_stretch_horizontal = 2
 
 [node name="HealthBar" type="TextureProgressBar" parent="HealthBarControl/HealthBarContainer/HealthBarCover" unique_id=1197545444]
 show_behind_parent = true
@@ -52,16 +50,23 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 41.0
-offset_top = 19.0
-offset_right = -41.0
-offset_bottom = -16.0
+offset_left = 22.0
+offset_top = 17.0
+offset_right = -23.0
+offset_bottom = -18.0
 grow_horizontal = 2
 grow_vertical = 2
-value = 20.0
+max_value = 1000.0
 allow_greater = true
 allow_lesser = true
 nine_patch_stretch = true
 texture_under = SubResource("GradientTexture2D_fs5lt")
-texture_progress = SubResource("GradientTexture2D_s6tem")
-script = ExtResource("2_liwin")
+script = ExtResource("2_f43wu")
+
+[node name="PlayerEmblem" type="TextureRect" parent="HealthBarControl" unique_id=1700850506]
+layout_mode = 0
+offset_left = 550.0
+offset_top = 586.0
+offset_right = 609.0
+offset_bottom = 645.0
+texture = ExtResource("3_cslmp")

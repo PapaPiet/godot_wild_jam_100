@@ -13,14 +13,12 @@ extends Entity
 @onready var shoot: Node = $shoot
 @onready var roll: RatRoll = $roll
 @onready var animation: Entities_animation = $animation
-@onready var health_bar: TextureProgressBar = $PlayerHudCanvas/HealthBarCanvas/HealthBarControl/HealthBarContainer/HealthBarCover/HealthBar
 
 var sprinting := false
 var injury := 0 # 0 normal, 1 hurt, 2 badly hurt
 
 func _ready() -> void:
 	animation.setup(parts)
-	health_bar.set_max_health(100)
 	aim.facing_changed.connect(animation.on_facing_changed) # waits on changes and changes the sprite
 	roll.started.connect(_on_roll_started)
 	roll.finished.connect(_on_roll_finished)
