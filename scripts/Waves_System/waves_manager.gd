@@ -4,10 +4,13 @@ extends Node
 # Level node so we can grab the floor tiles
 @export var level: Node2D
 # Min and max spawn distance around the player lol
-@export var min_spawn_radius := 800.0
-@export var max_spawn_radius := 1200.0
-# Takes the light_unit
-@export var enemies: Array[PackedScene] = [preload("res://scenes/entities/enemy/light_unit/light_unit.tscn")]
+@export var min_spawn_radius := 1000.0
+@export var max_spawn_radius := 1500.0
+# Loads all 4 enemy's
+@export var light_unit: PackedScene = preload("res://scenes/entities/enemy/light_unit/light_unit.tscn")
+@export var medium_unit: PackedScene = preload("res://scenes/entities/enemy/medium_unit/medium_unit.tscn")
+@export var heavy_unit: PackedScene = preload("res://scenes/entities/enemy/heavy_unit/heavy_unit.tscn")
+@export var hound_unit: PackedScene = preload("res://scenes/entities/enemy/hound_unit/hound_unit.tscn")
 # Timer node under waves_manager so we can pause between the waves
 @onready var timer: Timer = $Timer
 # Control for upgrade pop up
@@ -25,7 +28,7 @@ func _ready() -> void:
 	next_wave() # Start wave 1
 
 func spawn_enemy() -> void:
-	var enemy: Node2D = enemies.pick_random().instantiate() # Picks random enemy from the enemies list
+	var enemy: Node2D = pick_enemy_for_wave().instantiate() # Picks random enemy from the enemies list
 	get_parent().add_child(enemy) # Adds the enemy to the mains scene lol
 	enemy.global_position = get_spawn_position() # Sets enemy to a random spot around player wow
 	enemy.tree_exited.connect(on_enemy_died) # triggers when rat head ded
@@ -66,7 +69,7 @@ func next_wave() -> void:
 	# Upgrade every fifth wave (modulo 5 = 0)
 	if wave % 5 == 0 and upgrade_menu != null:
 		upgrade_menu.show_upgrades()
-	enemies_left = 4 # how many enemies spawn this wave
+	enemies_left = 2 + wave # how many enemies spawn this wave
 	print("Wave", wave) # just prints at what fucking wave we on
 
 	for i in enemies_left: # just spawns all the enemies that are in enemies_left
@@ -88,7 +91,20 @@ func skip_wave() -> void:
 			enemy.tree_exited.disconnect(on_enemy_died) # doesnt trigger on_enemy_died when skipping
 		enemy.queue_free()
 	next_wave() # next wave 
+	
+func pick_enemy_for_wave() -> PackedScene:
+	var pool: Array[PackedScene] = [light_unit,light_unit,light_unit] # 3 times means they spawn the most in the pool
+	if wave >= 2:
+		pool.append([hound_unit, hound_unit]) # adds 2 hounds to the pool
+		print("Added hounds")
+	if wave >= 2:
+		pool.append([medium_unit,medium_unit]) # adds 2 medium to the pool
+		print("Added Medium")
+	if wave >= 5:
+		pool.append(heavy_unit) # adds 1 heavy to the pool
+		print("Added Heavy")
+	return pool.pick_random() # picks random units from the pool
 
-#func _input(event: InputEvent) -> void:
-#	if event.is_action_pressed("ui_accept"): # space to skip wave for testing
-#		skip_wave()
+func _input(event: InputEvent) -> void:
+	if event.is_action_pressed("ui_accept"): # space to skip wave for testing
+		skip_wave()
