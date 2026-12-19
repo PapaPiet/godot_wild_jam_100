@@ -3,11 +3,11 @@ extends TextureProgressBar
 
 func _ready() -> void:
 	pass
-	
+
 func _process(delta: float) -> void:
 	#auto fetch health from player
 	self.value = get_tree().get_first_node_in_group("player").health
-	
+
 	#change color of health bar depending on current value
 	if self.value<250:
 		self.change_fill_color("red")

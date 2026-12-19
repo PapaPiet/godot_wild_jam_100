@@ -2,9 +2,12 @@
 
 [ext_resource type="Script" uid="uid://dhh68o47a1qxo" path="res://scenes/entities/player_hud/player_hud.gd" id="1_df61a"]
 [ext_resource type="PackedScene" uid="uid://cutoim8e8agfi" path="res://scenes/entities/player_hud/health_bar/health_bar.tscn" id="1_ub70y"]
+[ext_resource type="PackedScene" uid="uid://cars131iwlraa" path="res://scenes/entities/player_hud/wave_hud/wave_hud.tscn" id="3_dtr21"]
 
 [node name="PlayerHudCanvas" type="CanvasLayer" unique_id=925786899]
 process_mode = 3
 script = ExtResource("1_df61a")
 
 [node name="HealthBarCanvas" parent="." unique_id=1362988974 instance=ExtResource("1_ub70y")]
+
+[node name="WaveHud" parent="." unique_id=890328829 instance=ExtResource("3_dtr21")]
