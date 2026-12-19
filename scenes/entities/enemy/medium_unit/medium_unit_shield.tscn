@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cepsddrvs3m33"]
+
+[ext_resource type="PackedScene" uid="uid://cay7ovh4m6ulb" path="res://scenes/entities/enemy/medium_unit/medium_unit.tscn" id="1_guard"]
+
+[node name="MediumUnitShield" unique_id=1161289368 instance=ExtResource("1_guard")]
+entity_name = "Shield Guard"
+description = "Guard with a shield in front"
+
+[node name="animation" parent="." index="3" unique_id=1452664962]
+has_shield = true

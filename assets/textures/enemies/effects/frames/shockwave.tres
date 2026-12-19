@@ -1,0 +1,67 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://chv2xccvhuoaw"]
+
+[ext_resource type="Texture2D" uid="uid://daipbu3mssrv8" path="res://assets/textures/enemies/effects/shockwave.png" id="1_eooyg"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jky14"]
+atlas = ExtResource("1_eooyg")
+region = Rect2(0, 0, 231, 161)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6ikd4"]
+atlas = ExtResource("1_eooyg")
+region = Rect2(231, 0, 231, 161)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_38rel"]
+atlas = ExtResource("1_eooyg")
+region = Rect2(462, 0, 231, 161)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_76yy8"]
+atlas = ExtResource("1_eooyg")
+region = Rect2(693, 0, 231, 161)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3l5l6"]
+atlas = ExtResource("1_eooyg")
+region = Rect2(924, 0, 231, 161)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_88t8d"]
+atlas = ExtResource("1_eooyg")
+region = Rect2(1155, 0, 231, 161)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_roia1"]
+atlas = ExtResource("1_eooyg")
+region = Rect2(1386, 0, 231, 161)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n8p0c"]
+atlas = ExtResource("1_eooyg")
+region = Rect2(1617, 0, 231, 161)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jky14")
+}, {
+"duration": 1.25,
+"texture": SubResource("AtlasTexture_6ikd4")
+}, {
+"duration": 1.375,
+"texture": SubResource("AtlasTexture_38rel")
+}, {
+"duration": 1.5,
+"texture": SubResource("AtlasTexture_76yy8")
+}, {
+"duration": 1.625,
+"texture": SubResource("AtlasTexture_3l5l6")
+}, {
+"duration": 1.875,
+"texture": SubResource("AtlasTexture_88t8d")
+}, {
+"duration": 2.125,
+"texture": SubResource("AtlasTexture_roia1")
+}, {
+"duration": 2.375,
+"texture": SubResource("AtlasTexture_n8p0c")
+}],
+"loop": 0,
+"name": &"play",
+"speed": 25.0
+}]

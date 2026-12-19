@@ -1,0 +1,39 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://dw534cp52do8p"]
+
+[ext_resource type="Texture2D" uid="uid://blaq12qdgn2d7" path="res://assets/textures/enemies/drone/drone_body_hover_badly_hurt.png" id="1_ta66e"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kpdy0"]
+atlas = ExtResource("1_ta66e")
+region = Rect2(0, 0, 85, 67)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3tddc"]
+atlas = ExtResource("1_ta66e")
+region = Rect2(85, 0, 85, 67)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_utnmi"]
+atlas = ExtResource("1_ta66e")
+region = Rect2(170, 0, 85, 67)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gjhem"]
+atlas = ExtResource("1_ta66e")
+region = Rect2(255, 0, 85, 67)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kpdy0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3tddc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_utnmi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gjhem")
+}],
+"loop": 1,
+"name": &"hover",
+"speed": 20.0
+}]

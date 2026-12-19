@@ -102,7 +102,7 @@ position = Vector2(6, 29)
 sprite_frames = ExtResource("frames_legs")
 animation = &"idle_right"
 
-[node name="roll_sprite" type="Sprite2D" parent="body" unique_id=1900479059]
+[node name="roll_sprite" type="Sprite2D" parent="body" unique_id=1468393949]
 visible = false
 position = Vector2(0, 64)
 texture = ExtResource("roll_rat_roll")
@@ -160,7 +160,7 @@ badly_hurt_frames = Dictionary[String, SpriteFrames]({
 "weapon_front": ExtResource("frames_weapon_front_badly_hurt")
 })
 
-[node name="roll" type="Node" parent="." unique_id=1476515189 node_paths=PackedStringArray("body", "rig", "sprite")]
+[node name="roll" type="Node" parent="." unique_id=562578259 node_paths=PackedStringArray("body", "rig", "sprite")]
 script = ExtResource("roll_script")
 body = NodePath("..")
 rig = [NodePath("../body/upper"), NodePath("../body/legs")]
