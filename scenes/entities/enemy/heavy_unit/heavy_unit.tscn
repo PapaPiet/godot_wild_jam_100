@@ -1,3 +1,82 @@
 [gd_scene format=3 uid="uid://86eq6buictm4"]
 
-[node name="HeavyUnit" type="CharacterBody2D" unique_id=1232381784]
+[ext_resource type="Script" uid="uid://be48ixwndmx4r" path="res://scenes/entities/enemy/heavy_unit/heavy_unit.gd" id="1_script"]
+[ext_resource type="PackedScene" uid="uid://dpc6g1x1kp2fo" path="res://scenes/entities/projectile/projectile_enemy.tscn" id="2_projectile"]
+[ext_resource type="Script" uid="uid://b6aqd8jw246hp" path="res://scenes/entities/enemy/heavy_unit/furnace_animation.gd" id="3_anim"]
+[ext_resource type="Texture2D" uid="uid://dttth3j2or4lo" path="res://assets/textures/enemies/furnace/furnace_shadow.png" id="4_shadow"]
+[ext_resource type="SpriteFrames" uid="uid://b8jlv5teqkhr4" path="res://assets/textures/enemies/furnace/frames/furnace.tres" id="5_body"]
+[ext_resource type="SpriteFrames" uid="uid://bvl2g15m3wgst" path="res://assets/textures/enemies/furnace/frames/furnace_hurt.tres" id="6_body_hurt"]
+[ext_resource type="SpriteFrames" uid="uid://da8xthd0f47ca" path="res://assets/textures/enemies/furnace/frames/furnace_badly_hurt.tres" id="7_body_badly_hurt"]
+[ext_resource type="SpriteFrames" uid="uid://kyy71p4s33sh" path="res://assets/textures/enemies/furnace/frames/furnace_flamer.tres" id="8_flamer"]
+[ext_resource type="SpriteFrames" uid="uid://d2b3kp0vxu4ie" path="res://assets/textures/enemies/furnace/frames/furnace_flamer_hurt.tres" id="9_flamer_hurt"]
+[ext_resource type="SpriteFrames" uid="uid://ba623latxy1a" path="res://assets/textures/enemies/furnace/frames/furnace_flamer_badly_hurt.tres" id="10_flamer_badly_hurt"]
+[ext_resource type="SpriteFrames" uid="uid://bto10760uscpb" path="res://assets/textures/enemies/effects/frames/flame.tres" id="11_flame"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_body"]
+size = Vector2(110, 160)
+
+[node name="HeavyUnit" type="CharacterBody2D" unique_id=1232381784 node_paths=PackedStringArray("nav_agent", "muzzle")]
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("1_script")
+attack_range = 230.0
+nav_agent = NodePath("NavigationAgent2D")
+entity_name = "Furnace"
+description = "The furnace is a heavy unit: slow and armoured, hammer blow with a shockwave, flamethrower. Only with the door open it takes full damage"
+speed = 63
+projectile_scene = ExtResource("2_projectile")
+muzzle = NodePath("view/flamer/nozzle")
+
+[node name="view" type="Node2D" parent="." unique_id=1887322035]
+position = Vector2(0, 64)
+
+[node name="shadow" type="Sprite2D" parent="view" unique_id=853871271]
+texture = ExtResource("4_shadow")
+centered = false
+offset = Vector2(-55, -13)
+
+[node name="body" type="AnimatedSprite2D" parent="view" unique_id=1757095443]
+sprite_frames = ExtResource("5_body")
+animation = &"idle"
+autoplay = "idle"
+centered = false
+offset = Vector2(-172, -218)
+
+[node name="flamer" type="AnimatedSprite2D" parent="view" unique_id=1006806288]
+position = Vector2(8, -74)
+sprite_frames = ExtResource("8_flamer")
+animation = &"idle"
+autoplay = "idle"
+centered = false
+offset = Vector2(-96, -45)
+
+[node name="nozzle" type="Marker2D" parent="view/flamer" unique_id=577845622]
+position = Vector2(74, 0)
+
+[node name="flame" type="AnimatedSprite2D" parent="view/flamer" unique_id=531507287]
+visible = false
+position = Vector2(74, 0)
+sprite_frames = ExtResource("11_flame")
+animation = &"start"
+centered = false
+offset = Vector2(0, -55)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1791202307]
+position = Vector2(-3, -21)
+shape = SubResource("RectangleShape2D_body")
+
+[node name="NavigationAgent2D" type="NavigationAgent2D" parent="." unique_id=1659711452]
+path_desired_distance = 15.0
+target_desired_distance = 15.0
+
+[node name="animation" type="Node" parent="." unique_id=1892591011 node_paths=PackedStringArray("flamer", "flame", "view", "body")]
+script = ExtResource("3_anim")
+flamer = NodePath("../view/flamer")
+flame = NodePath("../view/flamer/flame")
+flamer_levels = Array[SpriteFrames]([ExtResource("8_flamer"), ExtResource("9_flamer_hurt"), ExtResource("10_flamer_badly_hurt")])
+view = NodePath("../view")
+body = NodePath("../view/body")
+levels = Array[SpriteFrames]([ExtResource("5_body"), ExtResource("6_body_hurt"), ExtResource("7_body_badly_hurt")])
+step_speeds = Dictionary[StringName, float]({
+&"walk": 63.0
+})

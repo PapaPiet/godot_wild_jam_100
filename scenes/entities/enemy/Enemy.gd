@@ -16,3 +16,16 @@ func in_range() -> bool:
 		return true
 	else:
 		return false
+
+
+# For the animation (EnemyAnimation listens to these): a shot leaves the muzzle, the enemy dies.
+signal shot(direction: Vector2)
+signal died
+
+func spawn_bullet(dir: Vector2):
+	super(dir)
+	shot.emit(dir)
+
+func die() -> void:
+	died.emit()
+	super()

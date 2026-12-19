@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://cm8f8vfmcr4f5"]
+
+[ext_resource type="Script" uid="uid://djvd8wv3xoku3" path="res://scenes/entities/enemy/hound_unit/hound_unit.gd" id="1_script"]
+[ext_resource type="Script" uid="uid://bqrgsyvt4o4uo" path="res://scenes/entities/enemy/enemy_animation.gd" id="2_anim"]
+[ext_resource type="Texture2D" uid="uid://bplf2aa3an8cs" path="res://assets/textures/enemies/hound/hound_shadow.png" id="3_shadow"]
+[ext_resource type="SpriteFrames" uid="uid://cfx0u1vbv7ch0" path="res://assets/textures/enemies/hound/frames/hound.tres" id="4_body"]
+[ext_resource type="SpriteFrames" uid="uid://cke4mmm6yev3a" path="res://assets/textures/enemies/hound/frames/hound_hurt.tres" id="5_body_hurt"]
+[ext_resource type="SpriteFrames" uid="uid://cj47grlbkw72i" path="res://assets/textures/enemies/hound/frames/hound_badly_hurt.tres" id="6_body_badly_hurt"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_body"]
+size = Vector2(100, 70)
+
+[node name="HoundUnit" type="CharacterBody2D" unique_id=472276084 node_paths=PackedStringArray("nav_agent")]
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("1_script")
+attack_range = 170.0
+nav_agent = NodePath("NavigationAgent2D")
+entity_name = "Hound"
+description = "The hound is fast: runs up, crouches, leaps at the rat. If it misses it slides away and lies open"
+speed = 300
+
+[node name="view" type="Node2D" parent="." unique_id=1504592223]
+position = Vector2(0, 64)
+
+[node name="shadow" type="Sprite2D" parent="view" unique_id=959263517]
+texture = ExtResource("3_shadow")
+centered = false
+offset = Vector2(-45, -11)
+
+[node name="body" type="AnimatedSprite2D" parent="view" unique_id=568270414]
+sprite_frames = ExtResource("4_body")
+animation = &"idle"
+autoplay = "idle"
+centered = false
+offset = Vector2(-104, -120)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=872386482]
+position = Vector2(7, 14)
+shape = SubResource("RectangleShape2D_body")
+
+[node name="NavigationAgent2D" type="NavigationAgent2D" parent="." unique_id=429394659]
+path_desired_distance = 15.0
+target_desired_distance = 15.0
+
+[node name="animation" type="Node" parent="." unique_id=301545408 node_paths=PackedStringArray("view", "body")]
+script = ExtResource("2_anim")
+view = NodePath("../view")
+body = NodePath("../view/body")
+levels = Array[SpriteFrames]([ExtResource("4_body"), ExtResource("5_body_hurt"), ExtResource("6_body_badly_hurt")])
+run_anim = &"run"
+step_speeds = Dictionary[StringName, float]({
+&"run": 334.0,
+&"walk": 76.0
+})
