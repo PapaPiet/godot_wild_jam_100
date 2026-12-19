@@ -1,0 +1,88 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://d34sh4wq54sje"]
+
+[ext_resource type="Texture2D" uid="uid://b2sko4uwexhon" path="res://assets/textures/enemies/drone/drone_explosion.png" id="1_tuw7m"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lboc2"]
+atlas = ExtResource("1_tuw7m")
+region = Rect2(0, 0, 181, 181)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nxig0"]
+atlas = ExtResource("1_tuw7m")
+region = Rect2(181, 0, 181, 181)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_24acv"]
+atlas = ExtResource("1_tuw7m")
+region = Rect2(362, 0, 181, 181)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sx3rb"]
+atlas = ExtResource("1_tuw7m")
+region = Rect2(543, 0, 181, 181)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yqda7"]
+atlas = ExtResource("1_tuw7m")
+region = Rect2(724, 0, 181, 181)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h4bd1"]
+atlas = ExtResource("1_tuw7m")
+region = Rect2(905, 0, 181, 181)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bf80i"]
+atlas = ExtResource("1_tuw7m")
+region = Rect2(1086, 0, 181, 181)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qb2b4"]
+atlas = ExtResource("1_tuw7m")
+region = Rect2(1267, 0, 181, 181)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_52hkg"]
+atlas = ExtResource("1_tuw7m")
+region = Rect2(1448, 0, 181, 181)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8wqnq"]
+atlas = ExtResource("1_tuw7m")
+region = Rect2(1629, 0, 181, 181)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lmngg"]
+atlas = ExtResource("1_tuw7m")
+region = Rect2(1810, 0, 181, 181)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lboc2")
+}, {
+"duration": 1.25,
+"texture": SubResource("AtlasTexture_nxig0")
+}, {
+"duration": 1.5,
+"texture": SubResource("AtlasTexture_24acv")
+}, {
+"duration": 1.75,
+"texture": SubResource("AtlasTexture_sx3rb")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_yqda7")
+}, {
+"duration": 2.25,
+"texture": SubResource("AtlasTexture_h4bd1")
+}, {
+"duration": 2.5,
+"texture": SubResource("AtlasTexture_bf80i")
+}, {
+"duration": 2.75,
+"texture": SubResource("AtlasTexture_qb2b4")
+}, {
+"duration": 3.0,
+"texture": SubResource("AtlasTexture_52hkg")
+}, {
+"duration": 3.25,
+"texture": SubResource("AtlasTexture_8wqnq")
+}, {
+"duration": 3.5,
+"texture": SubResource("AtlasTexture_lmngg")
+}],
+"loop": 0,
+"name": &"explode",
+"speed": 25.0
+}]

@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://da2dopyc4jxsh"]
+
+[ext_resource type="Script" uid="uid://ceywgb5ifb0ph" path="res://scenes/entities/enemy/light_unit/drone_crash.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://cdrp877dgivjh" path="res://assets/textures/enemies/drone/drone_shadow.png" id="2_shadow"]
+[ext_resource type="Texture2D" uid="uid://dmdpji2yesvft" path="res://assets/textures/enemies/drone/drone_wreck.png" id="3_wreck"]
+[ext_resource type="Texture2D" uid="uid://dxd0rx3mtaxag" path="res://assets/textures/enemies/drone/drone_wreck_glow.png" id="4_wreck_glow"]
+[ext_resource type="Texture2D" uid="uid://cv4p7tq3rydtf" path="res://assets/textures/enemies/drone/drone_gun_idle_badly_hurt.png" id="5_gun"]
+[ext_resource type="Texture2D" uid="uid://dwfccxscqvh2h" path="res://assets/textures/enemies/drone/drone_body_fall.png" id="6_hull"]
+[ext_resource type="Texture2D" uid="uid://br75k74n38ibj" path="res://assets/textures/enemies/drone/drone_body_glow_badly_hurt.png" id="7_glow"]
+[ext_resource type="Texture2D" uid="uid://bspgfxh78bkcy" path="res://assets/textures/enemies/drone/drone_fire.png" id="8_fire"]
+[ext_resource type="Texture2D" uid="uid://b2sko4uwexhon" path="res://assets/textures/enemies/drone/drone_explosion.png" id="9_explosion"]
+[ext_resource type="Texture2D" uid="uid://cjgi86hrrgci8" path="res://assets/textures/enemies/drone/drone_smoke.png" id="10_smoke"]
+[ext_resource type="Texture2D" uid="uid://baw4634oqyeda" path="res://assets/textures/enemies/drone/drone_parts.png" id="11_parts"]
+
+[node name="DroneCrash" type="Node2D" unique_id=647036376]
+script = ExtResource("1_script")
+smoke_texture = ExtResource("10_smoke")
+parts_texture = ExtResource("11_parts")
+
+[node name="shadow" type="Sprite2D" parent="." unique_id=2091265473]
+texture = ExtResource("2_shadow")
+centered = false
+offset = Vector2(-25, -6)
+
+[node name="wreck" type="Sprite2D" parent="." unique_id=360118415]
+visible = false
+position = Vector2(0, -32)
+texture = ExtResource("3_wreck")
+
+[node name="glow" type="Sprite2D" parent="wreck" unique_id=464900530]
+texture = ExtResource("4_wreck_glow")
+
+[node name="gun" type="Sprite2D" parent="." unique_id=2145525047]
+texture = ExtResource("5_gun")
+hframes = 2
+
+[node name="body" type="Node2D" parent="." unique_id=229907754]
+position = Vector2(0, -90)
+
+[node name="hull" type="Sprite2D" parent="body" unique_id=581860792]
+texture = ExtResource("6_hull")
+hframes = 4
+
+[node name="glow" type="Sprite2D" parent="body" unique_id=1577257487]
+texture = ExtResource("7_glow")
+
+[node name="fire" type="Sprite2D" parent="." unique_id=114887367]
+texture = ExtResource("8_fire")
+offset = Vector2(0, -19)
+hframes = 4
+
+[node name="explosion" type="Sprite2D" parent="." unique_id=1697752784]
+visible = false
+texture = ExtResource("9_explosion")
+hframes = 11

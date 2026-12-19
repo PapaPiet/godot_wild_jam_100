@@ -1,3 +1,84 @@
 [gd_scene format=3 uid="uid://cay7ovh4m6ulb"]
 
-[node name="MediumUnit" type="CharacterBody2D" unique_id=1204145645]
+[ext_resource type="Script" uid="uid://c8smx4q8mxesr" path="res://scenes/entities/enemy/medium_unit/medium_unit.gd" id="1_script"]
+[ext_resource type="PackedScene" uid="uid://dpc6g1x1kp2fo" path="res://scenes/entities/projectile/projectile_enemy.tscn" id="2_projectile"]
+[ext_resource type="Script" uid="uid://bwmhielrqee07" path="res://scenes/entities/enemy/medium_unit/guard_animation.gd" id="3_anim"]
+[ext_resource type="Texture2D" uid="uid://d4mlew032pxt1" path="res://assets/textures/enemies/guard/guard_shadow.png" id="4_shadow"]
+[ext_resource type="SpriteFrames" uid="uid://c1n14m66n5g7t" path="res://assets/textures/enemies/guard/frames/guard.tres" id="5_body"]
+[ext_resource type="SpriteFrames" uid="uid://b02opvuifrquu" path="res://assets/textures/enemies/guard/frames/guard_hurt.tres" id="6_body_hurt"]
+[ext_resource type="SpriteFrames" uid="uid://cnvgda5atnujr" path="res://assets/textures/enemies/guard/frames/guard_badly_hurt.tres" id="7_body_badly_hurt"]
+[ext_resource type="SpriteFrames" uid="uid://1romrg6r2tyx" path="res://assets/textures/enemies/guard/frames/guard_gun.tres" id="8_gun"]
+[ext_resource type="SpriteFrames" uid="uid://bcu4gt3x7u7wo" path="res://assets/textures/enemies/guard/frames/guard_gun_hurt.tres" id="9_gun_hurt"]
+[ext_resource type="SpriteFrames" uid="uid://c6lwadcqgr8wh" path="res://assets/textures/enemies/guard/frames/guard_gun_badly_hurt.tres" id="10_gun_badly_hurt"]
+[ext_resource type="Texture2D" uid="uid://bgcfnekwy2ake" path="res://assets/textures/enemies/guard/guard_shield_hold.png" id="11_shield"]
+[ext_resource type="Texture2D" uid="uid://b2g10w4le60e4" path="res://assets/textures/enemies/guard/guard_shield_hold_hurt.png" id="12_shield_hurt"]
+[ext_resource type="Texture2D" uid="uid://dhi5g1p6iv60o" path="res://assets/textures/enemies/guard/guard_shield_hold_badly_hurt.png" id="13_shield_badly_hurt"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_body"]
+size = Vector2(46, 118)
+
+[node name="MediumUnit" type="CharacterBody2D" unique_id=1204145645 node_paths=PackedStringArray("nav_agent", "muzzle")]
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("1_script")
+nav_agent = NodePath("NavigationAgent2D")
+entity_name = "Guard"
+description = "The guard is a medium unit: marches up, its eye flares, then it shoots. Badly hurt it loses its gun arm and blows itself up"
+speed = 79
+projectile_scene = ExtResource("2_projectile")
+muzzle = NodePath("view/gun/muzzle")
+
+[node name="view" type="Node2D" parent="." unique_id=810798342]
+position = Vector2(0, 64)
+
+[node name="shadow" type="Sprite2D" parent="view" unique_id=1862641806]
+texture = ExtResource("4_shadow")
+centered = false
+offset = Vector2(-30, -7)
+
+[node name="body" type="AnimatedSprite2D" parent="view" unique_id=308839460]
+sprite_frames = ExtResource("5_body")
+animation = &"idle"
+autoplay = "idle"
+centered = false
+offset = Vector2(-90, -144)
+
+[node name="gun" type="AnimatedSprite2D" parent="view" unique_id=1110306587]
+position = Vector2(-2, -85)
+sprite_frames = ExtResource("8_gun")
+animation = &"idle"
+autoplay = "idle"
+centered = false
+offset = Vector2(-100, -30)
+
+[node name="muzzle" type="Marker2D" parent="view/gun" unique_id=1110774531]
+position = Vector2(73, 1)
+
+[node name="shield" type="Sprite2D" parent="view" unique_id=171065162]
+visible = false
+position = Vector2(26, 0)
+texture = ExtResource("11_shield")
+centered = false
+offset = Vector2(-25, -92)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=621108623]
+position = Vector2(-2, 3)
+shape = SubResource("RectangleShape2D_body")
+
+[node name="NavigationAgent2D" type="NavigationAgent2D" parent="." unique_id=656584613]
+path_desired_distance = 15.0
+target_desired_distance = 15.0
+
+[node name="animation" type="Node" parent="." unique_id=1452664962 node_paths=PackedStringArray("gun", "shield", "view", "body")]
+script = ExtResource("3_anim")
+gun = NodePath("../view/gun")
+shield = NodePath("../view/shield")
+gun_levels = Array[SpriteFrames]([ExtResource("8_gun"), ExtResource("9_gun_hurt"), ExtResource("10_gun_badly_hurt")])
+shield_levels = Array[Texture2D]([ExtResource("11_shield"), ExtResource("12_shield_hurt"), ExtResource("13_shield_badly_hurt")])
+view = NodePath("../view")
+body = NodePath("../view/body")
+levels = Array[SpriteFrames]([ExtResource("5_body"), ExtResource("6_body_hurt"), ExtResource("7_body_badly_hurt")])
+step_speeds = Dictionary[StringName, float]({
+&"run": 228.0,
+&"walk": 79.0
+})

@@ -45,10 +45,11 @@ func change_window_mode() -> void:
 "
 
 [node name="Main" type="Node2D" unique_id=488277562]
-z_index = -999
+y_sort_enabled = true
 script = SubResource("GDScript_0wfyh")
 
 [node name="Player" parent="." unique_id=191382005 node_paths=PackedStringArray("parts") instance=ExtResource("1_0wfyh")]
+position = Vector2(-15, 816)
 up_direction = Vector2(0, 1)
 max_health = 100.0
 parts = {
@@ -59,7 +60,6 @@ parts = {
 }
 
 [node name="LightUnit" parent="." unique_id=923311228 instance=ExtResource("2_sugp2")]
-z_index = 2
 position = Vector2(735, -81)
 
 [node name="WavesManager" type="Node" parent="." unique_id=120056199 node_paths=PackedStringArray("player", "level", "upgrade_menu")]
@@ -71,7 +71,6 @@ upgrade_menu = NodePath("../CanvasLayer/card_test")
 [node name="Timer" type="Timer" parent="WavesManager" unique_id=919615047]
 
 [node name="first_level" parent="." unique_id=810979550 instance=ExtResource("4_jyhfs")]
-z_index = -2
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2015197437]
 

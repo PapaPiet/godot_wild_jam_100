@@ -1,147 +1,22 @@
 [gd_scene format=3 uid="uid://kq8xsbv45qbx"]
 
 [ext_resource type="Script" uid="uid://b4c1bcvux1wik" path="res://scenes/entities/enemy/light_unit/light_unit.gd" id="1_xtvdx"]
-[ext_resource type="Texture2D" uid="uid://b8ifv2wtyraco" path="res://assets/textures/player/head.png" id="2_jo43n"]
 [ext_resource type="PackedScene" uid="uid://dpc6g1x1kp2fo" path="res://scenes/entities/projectile/projectile_enemy.tscn" id="2_vorig"]
-[ext_resource type="Texture2D" uid="uid://d2c5gqplgsy8g" path="res://assets/textures/placeholder4.png" id="3_vorig"]
+[ext_resource type="Script" uid="uid://br408rl284flj" path="res://scenes/entities/enemy/light_unit/drone_animation.gd" id="3_anim"]
+[ext_resource type="PackedScene" uid="uid://da2dopyc4jxsh" path="res://scenes/entities/enemy/light_unit/drone_crash.tscn" id="4_crash"]
+[ext_resource type="Texture2D" uid="uid://cdrp877dgivjh" path="res://assets/textures/enemies/drone/drone_shadow.png" id="5_shadow"]
+[ext_resource type="SpriteFrames" uid="uid://dvywejdk3i528" path="res://assets/textures/enemies/drone/frames/drone_body.tres" id="6_body"]
+[ext_resource type="SpriteFrames" uid="uid://b2pwi8wai1wkc" path="res://assets/textures/enemies/drone/frames/drone_body_hurt.tres" id="7_body_hurt"]
+[ext_resource type="SpriteFrames" uid="uid://dw534cp52do8p" path="res://assets/textures/enemies/drone/frames/drone_body_badly_hurt.tres" id="8_body_badly_hurt"]
+[ext_resource type="SpriteFrames" uid="uid://bwgpt0b0rc54e" path="res://assets/textures/enemies/drone/frames/drone_gun.tres" id="9_gun"]
+[ext_resource type="SpriteFrames" uid="uid://bj2v00lurklpl" path="res://assets/textures/enemies/drone/frames/drone_gun_hurt.tres" id="10_gun_hurt"]
+[ext_resource type="SpriteFrames" uid="uid://bat6h3ky1ae52" path="res://assets/textures/enemies/drone/frames/drone_gun_badly_hurt.tres" id="11_gun_badly_hurt"]
+[ext_resource type="Texture2D" uid="uid://cfdxdc5ue1hkv" path="res://assets/textures/enemies/drone/drone_body_glow.png" id="12_glow"]
+[ext_resource type="Texture2D" uid="uid://dwxfcdy48utf2" path="res://assets/textures/enemies/drone/drone_body_glow_hurt.png" id="13_glow_hurt"]
+[ext_resource type="Texture2D" uid="uid://br75k74n38ibj" path="res://assets/textures/enemies/drone/drone_body_glow_badly_hurt.png" id="14_glow_badly_hurt"]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_sd7po"]
-atlas = ExtResource("2_jo43n")
-region = Rect2(0, 0, 36, 34)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_i5i7j"]
-atlas = ExtResource("2_jo43n")
-region = Rect2(72, 34, 36, 34)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_ulpfr"]
-atlas = ExtResource("2_jo43n")
-region = Rect2(108, 34, 36, 34)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_ou70y"]
-atlas = ExtResource("2_jo43n")
-region = Rect2(144, 34, 36, 34)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_ae18s"]
-atlas = ExtResource("2_jo43n")
-region = Rect2(0, 68, 36, 34)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_4vqdw"]
-atlas = ExtResource("2_jo43n")
-region = Rect2(36, 68, 36, 34)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_s4dij"]
-atlas = ExtResource("2_jo43n")
-region = Rect2(72, 68, 36, 34)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_tpawr"]
-atlas = ExtResource("2_jo43n")
-region = Rect2(108, 68, 36, 34)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_vle1e"]
-atlas = ExtResource("2_jo43n")
-region = Rect2(0, 0, 36, 34)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_qg0mh"]
-atlas = ExtResource("2_jo43n")
-region = Rect2(36, 0, 36, 34)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_ewipc"]
-atlas = ExtResource("2_jo43n")
-region = Rect2(72, 0, 36, 34)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_s6x0x"]
-atlas = ExtResource("2_jo43n")
-region = Rect2(108, 0, 36, 34)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_6jb18"]
-atlas = ExtResource("2_jo43n")
-region = Rect2(144, 0, 36, 34)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_n2lsi"]
-atlas = ExtResource("2_jo43n")
-region = Rect2(0, 34, 36, 34)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_tv5d8"]
-atlas = ExtResource("2_jo43n")
-region = Rect2(36, 34, 36, 34)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_i1qhl"]
-atlas = ExtResource("3_vorig")
-region = Rect2(0, 0, 64, 64)
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_t1hgd"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_sd7po")
-}],
-"loop": 1,
-"name": &"idle",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_i5i7j")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_ulpfr")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_ou70y")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_ae18s")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_4vqdw")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_s4dij")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_tpawr")
-}],
-"loop": 1,
-"name": &"move_left",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_vle1e")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_qg0mh")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_ewipc")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_s6x0x")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_6jb18")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_n2lsi")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_tv5d8")
-}],
-"loop": 1,
-"name": &"move_right",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_i1qhl")
-}],
-"loop": 1,
-"name": &"placeholder",
-"speed": 5.0
-}]
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_txudq"]
-size = Vector2(62, 31)
+[sub_resource type="CircleShape2D" id="CircleShape2D_hull"]
+radius = 26.0
 
 [node name="LightUnit" type="CharacterBody2D" unique_id=923311228 node_paths=PackedStringArray("nav_agent", "muzzle")]
 collision_layer = 4
@@ -154,18 +29,46 @@ description = "The drone ist a light unit that tracks the player and deals low d
 speed = 200
 current_anim = "idle"
 projectile_scene = ExtResource("2_vorig")
-muzzle = NodePath("bullet_start_point")
+muzzle = NodePath("view/gun/bullet_start_point")
 
-[node name="head" type="AnimatedSprite2D" parent="." unique_id=1247173579]
-sprite_frames = SubResource("SpriteFrames_t1hgd")
+[node name="view" type="Node2D" parent="." unique_id=357781805]
+position = Vector2(0, 64)
+
+[node name="shadow" type="Sprite2D" parent="view" unique_id=2008249549]
+texture = ExtResource("5_shadow")
+centered = false
+offset = Vector2(-25, -6)
+
+[node name="hover" type="Node2D" parent="view" unique_id=2062438946]
+position = Vector2(0, -90)
+
+[node name="body" type="AnimatedSprite2D" parent="view/hover" unique_id=155072019]
+sprite_frames = ExtResource("6_body")
+animation = &"hover"
+autoplay = "hover"
+centered = false
+offset = Vector2(-42, -33)
+
+[node name="glow" type="Sprite2D" parent="view/hover" unique_id=1097406838]
+texture = ExtResource("12_glow")
+centered = false
+offset = Vector2(-42, -33)
+
+[node name="gun" type="AnimatedSprite2D" parent="view" unique_id=1423921168]
+position = Vector2(0, -61)
+rotation = 0.7853982
+sprite_frames = ExtResource("9_gun")
 animation = &"idle"
+autoplay = "idle"
+centered = false
+offset = Vector2(-41, -34)
+
+[node name="bullet_start_point" type="Marker2D" parent="view/gun" unique_id=1763789738]
+position = Vector2(26, 18)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1182556288]
-position = Vector2(0, 0.5)
-shape = SubResource("RectangleShape2D_txudq")
-
-[node name="bullet_start_point" type="Marker2D" parent="." unique_id=1763789738]
-position = Vector2(15, 7)
+position = Vector2(0, -26)
+shape = SubResource("CircleShape2D_hull")
 
 [node name="wait_to_shoot" type="Timer" parent="." unique_id=1961833697]
 wait_time = 2.0
@@ -175,5 +78,19 @@ autostart = true
 path_desired_distance = 15.0
 target_desired_distance = 15.0
 debug_enabled = true
+
+[node name="animation" type="Node" parent="." unique_id=168206389 node_paths=PackedStringArray("hover", "glow", "gun", "view", "body")]
+script = ExtResource("3_anim")
+hover = NodePath("../view/hover")
+glow = NodePath("../view/hover/glow")
+gun = NodePath("../view/gun")
+gun_levels = Array[SpriteFrames]([ExtResource("9_gun"), ExtResource("10_gun_hurt"), ExtResource("11_gun_badly_hurt")])
+glow_levels = Array[Texture2D]([ExtResource("12_glow"), ExtResource("13_glow_hurt"), ExtResource("14_glow_badly_hurt")])
+crash_scene = ExtResource("4_crash")
+view = NodePath("../view")
+body = NodePath("../view/hover/body")
+levels = Array[SpriteFrames]([ExtResource("6_body"), ExtResource("7_body_hurt"), ExtResource("8_body_badly_hurt")])
+idle_anim = &"hover"
+walk_anim = &"hover"
 
 [connection signal="timeout" from="wait_to_shoot" to="." method="_on_wait_to_shoot_timeout"]
