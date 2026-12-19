@@ -22,6 +22,7 @@ var enemies_left := 0
 
 
 func _ready() -> void:
+	add_to_group("waves_manager") # wavehud need to be able to find wavemanager so there u go
 	timer.one_shot = true # Timer only runs one time at the start
 	timer.timeout.connect(next_wave) # When the pause is over it will start the next wave
 	await get_tree().physics_frame # wait one fucking frame so the walls load first
