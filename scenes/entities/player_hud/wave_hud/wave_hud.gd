@@ -13,7 +13,15 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	pass
+	var wavemanager = get_tree().get_first_node_in_group("waves_manager")
+	
+	change_wave(str(wavemanager.wave))
+	change_enemies_left(str(wavemanager.enemies_left))
+	if wavemanager.timer.is_stopped():
+		until_next_wave.visible = false # While wave is active its gonee
+	else:
+		until_next_wave.visible = true
+		change_until_next_wave(str(ceili(wavemanager.timer.time_left))+"s") # gets the int number 
 
 
 #functions to change all three labels in wave display
