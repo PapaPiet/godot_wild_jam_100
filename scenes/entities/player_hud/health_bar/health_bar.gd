@@ -6,6 +6,10 @@ func _ready() -> void:
 
 func _process(delta: float) -> void:
 	#auto fetch health from player
+	var act: float = self.value
+	if "max_health" in get_tree().get_first_node_in_group("player"):
+		self.max_value = get_tree().get_first_node_in_group("player").max_health
+		self.value = act
 	if "health" in get_tree().get_first_node_in_group("player"):
 		self.value = get_tree().get_first_node_in_group("player").health
 		#change color of health bar depending on current value
@@ -13,10 +17,15 @@ func _process(delta: float) -> void:
 			self.change_fill_color("red")
 		elif self.value<500:
 			self.change_fill_color("amber")
+		elif self.value<1001:
+			self.change_fill_color("green")
 		else:
-			self.change_fill_color("green")	
+			self.change_fill_color("steel")
 	else:
 		self.value = 0
+
+
+	
 
 #change health bar fill color between "steel", "red", "green", "ghost", "amber"
 func change_fill_color(color: String) -> void:

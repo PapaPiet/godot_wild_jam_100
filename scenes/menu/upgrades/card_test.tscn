@@ -3,6 +3,16 @@
 [ext_resource type="Script" uid="uid://d3860y1qaumy3" path="res://scenes/menu/upgrades/card_test.gd" id="1_test"]
 [ext_resource type="Script" uid="uid://dy0pj5i0io2al" path="res://scenes/menu/upgrades/upgrade_data.gd" id="2_xdeqe"]
 [ext_resource type="Resource" uid="uid://d1qv0fy48blth" path="res://scenes/menu/upgrades/upgrade_health.tres" id="3_rsbvu"]
+[ext_resource type="Texture2D" uid="uid://ct68n88ntmi42" path="res://assets/textures/upgrades/pictures/picture_speedy_gonzales.png" id="4_ltfyr"]
+
+[sub_resource type="Resource" id="Resource_l5c7t"]
+script = ExtResource("2_xdeqe")
+title = "Speed Boost"
+text = "Increase Speed!"
+picture = ExtResource("4_ltfyr")
+stat_type = 2
+value = 140.0
+metadata/_custom_type_script = "uid://dy0pj5i0io2al"
 
 [node name="card_test" type="Control" unique_id=1181093438]
 layout_mode = 3
@@ -12,7 +22,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_test")
-all_upgrades = Array[ExtResource("2_xdeqe")]([ExtResource("3_rsbvu")])
+all_upgrades = Array[ExtResource("2_xdeqe")]([ExtResource("3_rsbvu"), SubResource("Resource_l5c7t")])
 
 [node name="background" type="ColorRect" parent="." unique_id=693829280]
 layout_mode = 1

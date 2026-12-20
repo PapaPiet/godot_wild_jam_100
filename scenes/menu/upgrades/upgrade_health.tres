@@ -1,12 +1,13 @@
 [gd_resource type="Resource" script_class="UpgradeData" format=3 uid="uid://d1qv0fy48blth"]
 
 [ext_resource type="Script" uid="uid://dy0pj5i0io2al" path="res://scenes/menu/upgrades/upgrade_data.gd" id="1_1heyd"]
-[ext_resource type="Texture2D" uid="uid://bwinbd8inh141" path="res://assets/textures/upgrades/pictures/picture_default.png" id="1_l5c7t"]
+[ext_resource type="Texture2D" uid="uid://dm1rd7ih3cxwb" path="res://assets/textures/upgrades/pictures/picture_juggernaut.png" id="1_l5c7t"]
 
 [resource]
 script = ExtResource("1_1heyd")
 title = "Health Upgrade"
-text = "Increase your life points by 10!"
+text = "Increase your life points by 150!"
 picture = ExtResource("1_l5c7t")
 rarity = 1
+value = 150.0
 metadata/_custom_type_script = "uid://dy0pj5i0io2al"
