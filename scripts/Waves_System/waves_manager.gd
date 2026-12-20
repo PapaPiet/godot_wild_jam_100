@@ -96,16 +96,13 @@ func skip_wave() -> void:
 func pick_enemy_for_wave() -> PackedScene:
 	var pool: Array[PackedScene] = [light_unit,light_unit,light_unit] # 3 times means they spawn the most in the pool
 	if wave >= 2:
-		pool.append([hound_unit, hound_unit]) # adds 2 hounds to the pool
-		print("Added hounds")
-	if wave >= 2:
-		pool.append([medium_unit,medium_unit]) # adds 2 medium to the pool
-		print("Added Medium")
+		pool.append(medium_unit) # adds 2 hounds to the pool
+		print("Added medium_unit")
 	if wave >= 5:
 		pool.append(heavy_unit) # adds 1 heavy to the pool
 		print("Added Heavy")
 	return pool.pick_random() # picks random units from the pool
 
 func _input(event: InputEvent) -> void:
-	if event.is_action_pressed("ui_accept"): # space to skip wave for testing
+	if event.is_action_pressed("skip_wave"): # space to skip wave for testing
 		skip_wave()

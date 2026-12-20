@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://kq8xsbv45qbx"]
 
 [ext_resource type="Script" uid="uid://b4c1bcvux1wik" path="res://scenes/entities/enemy/light_unit/light_unit.gd" id="1_xtvdx"]
-[ext_resource type="PackedScene" uid="uid://dpc6g1x1kp2fo" path="res://scenes/entities/projectile/projectile_enemy.tscn" id="2_vorig"]
+[ext_resource type="PackedScene" uid="uid://dpc6g1x1kp2fo" path="res://scenes/entities/projectile/projectile_light_unit.tscn" id="2_xuegi"]
 [ext_resource type="Script" uid="uid://br408rl284flj" path="res://scenes/entities/enemy/light_unit/drone_animation.gd" id="3_anim"]
 [ext_resource type="PackedScene" uid="uid://da2dopyc4jxsh" path="res://scenes/entities/enemy/light_unit/drone_crash.tscn" id="4_crash"]
 [ext_resource type="Texture2D" uid="uid://cdrp877dgivjh" path="res://assets/textures/enemies/drone/drone_shadow.png" id="5_shadow"]
@@ -22,13 +22,15 @@ radius = 26.0
 collision_layer = 4
 collision_mask = 3
 script = ExtResource("1_xtvdx")
-attack_range = 450.0
+attack_range = 200.0
 nav_agent = NodePath("NavigationAgent2D")
 entity_name = "Drone"
 description = "The drone ist a light unit that tracks the player and deals low demage"
+health = 60.0
+max_health = 60.0
 speed = 200
 current_anim = "idle"
-projectile_scene = ExtResource("2_vorig")
+projectile_scene = ExtResource("2_xuegi")
 muzzle = NodePath("view/gun/bullet_start_point")
 
 [node name="view" type="Node2D" parent="." unique_id=357781805]

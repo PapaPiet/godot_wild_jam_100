@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cay7ovh4m6ulb"]
 
 [ext_resource type="Script" uid="uid://c8smx4q8mxesr" path="res://scenes/entities/enemy/medium_unit/medium_unit.gd" id="1_script"]
-[ext_resource type="PackedScene" uid="uid://dpc6g1x1kp2fo" path="res://scenes/entities/projectile/projectile_enemy.tscn" id="2_projectile"]
+[ext_resource type="PackedScene" uid="uid://dx7q3h7bif3bx" path="res://scenes/entities/projectile/projectile_medium_unit.tscn" id="2_8dsgn"]
 [ext_resource type="Script" uid="uid://bwmhielrqee07" path="res://scenes/entities/enemy/medium_unit/guard_animation.gd" id="3_anim"]
 [ext_resource type="Texture2D" uid="uid://d4mlew032pxt1" path="res://assets/textures/enemies/guard/guard_shadow.png" id="4_shadow"]
 [ext_resource type="SpriteFrames" uid="uid://c1n14m66n5g7t" path="res://assets/textures/enemies/guard/frames/guard.tres" id="5_body"]
@@ -25,7 +25,7 @@ nav_agent = NodePath("NavigationAgent2D")
 entity_name = "Guard"
 description = "The guard is a medium unit: marches up, its eye flares, then it shoots. Badly hurt it loses its gun arm and blows itself up"
 speed = 79
-projectile_scene = ExtResource("2_projectile")
+projectile_scene = ExtResource("2_8dsgn")
 muzzle = NodePath("view/gun/muzzle")
 
 [node name="view" type="Node2D" parent="." unique_id=810798342]
@@ -66,8 +66,8 @@ position = Vector2(-2, 3)
 shape = SubResource("RectangleShape2D_body")
 
 [node name="NavigationAgent2D" type="NavigationAgent2D" parent="." unique_id=656584613]
-path_desired_distance = 15.0
-target_desired_distance = 15.0
+target_desired_distance = 20.0
+debug_enabled = true
 
 [node name="animation" type="Node" parent="." unique_id=1452664962 node_paths=PackedStringArray("gun", "shield", "view", "body")]
 script = ExtResource("3_anim")
@@ -82,3 +82,9 @@ step_speeds = Dictionary[StringName, float]({
 &"run": 228.0,
 &"walk": 79.0
 })
+
+[node name="Timer" type="Timer" parent="." unique_id=11937413]
+wait_time = 0.3
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

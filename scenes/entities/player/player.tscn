@@ -6,7 +6,6 @@
 [ext_resource type="Script" uid="uid://c374d7q021n8k" path="res://scenes/entities/player/shoot.gd" id="10_ovg4i"]
 [ext_resource type="Script" uid="uid://don5cqpmjj4bd" path="res://scenes/entities/player/player_animation.gd" id="11_7wli1"]
 [ext_resource type="PackedScene" uid="uid://c1xfuvrann75v" path="res://scenes/entities/projectile/projectile.tscn" id="11_j0oqr"]
-[ext_resource type="PackedScene" uid="uid://cmedonicjakao" path="res://scenes/entities/player_hud/player_hud.tscn" id="12_j0oqr"]
 [ext_resource type="SpriteFrames" uid="uid://badnqw8xqofgo" path="res://assets/textures/player/frames/head.tres" id="frames_head"]
 [ext_resource type="SpriteFrames" uid="uid://ch0uj5sg0u61w" path="res://assets/textures/player/frames/head_badly_hurt.tres" id="frames_head_badly_hurt"]
 [ext_resource type="SpriteFrames" uid="uid://65qalwii6f2g" path="res://assets/textures/player/frames/head_hurt.tres" id="frames_head_hurt"]
@@ -36,13 +35,12 @@ size = Vector2(65, 121)
 
 [node name="player" type="CharacterBody2D" unique_id=1014712633 node_paths=PackedStringArray("parts") groups=["player"]]
 collision_layer = 2
-collision_mask = 5
 script = ExtResource("1_8akj5")
 entity_name = "player"
 description = "The player"
 health = 1000.0
 max_health = 1000.0
-speed = 120
+speed = 160
 parts = {
 "head": NodePath("body/upper/head"),
 "legs": NodePath("body/legs"),
@@ -126,6 +124,7 @@ head = NodePath("../body/upper/head")
 shoulder = NodePath("../body/upper/shoulder")
 weapon_back = NodePath("../body/upper/shoulder/weapon_back")
 weapon_front = NodePath("../body/upper/shoulder/weapon_front")
+arm_max_angle = 2.0
 
 [node name="shoot" type="Node" parent="." unique_id=337293207 node_paths=PackedStringArray("aim", "shoulder", "weapon_back", "weapon_front")]
 script = ExtResource("10_ovg4i")

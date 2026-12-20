@@ -1,0 +1,76 @@
+[gd_scene format=3 uid="uid://dyn1huvj68nnl"]
+
+[ext_resource type="PackedScene" uid="uid://c1xfuvrann75v" path="res://scenes/entities/projectile/projectile.tscn" id="1_con4t"]
+[ext_resource type="Texture2D" uid="uid://bikhggxjyvbt3" path="res://assets/textures/enemies/furnace/flame_end.png" id="2_2ubdy"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cgd3m"]
+atlas = ExtResource("2_2ubdy")
+region = Rect2(0, 0, 241, 111)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tnaqm"]
+atlas = ExtResource("2_2ubdy")
+region = Rect2(241, 0, 241, 111)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hr5qg"]
+atlas = ExtResource("2_2ubdy")
+region = Rect2(482, 0, 241, 111)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ynp27"]
+atlas = ExtResource("2_2ubdy")
+region = Rect2(723, 0, 241, 111)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x60wb"]
+atlas = ExtResource("2_2ubdy")
+region = Rect2(964, 0, 241, 111)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nucoa"]
+atlas = ExtResource("2_2ubdy")
+region = Rect2(1205, 0, 241, 111)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6vakr"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cgd3m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tnaqm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hr5qg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ynp27")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x60wb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nucoa")
+}],
+"loop": 1,
+"name": &"fly",
+"speed": 10.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_con4t"]
+radius = 21.0
+height = 196.0
+
+[node name="projectile_heavy_unit" unique_id=312160679 instance=ExtResource("1_con4t")]
+collision_layer = 16
+collision_mask = 3
+speed = 200.0
+damage = 50.0
+
+[node name="AnimatedSprite2D" parent="." index="0" unique_id=504738431]
+sprite_frames = SubResource("SpriteFrames_6vakr")
+frame_progress = 0.067695186
+offset = Vector2(120, 0)
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=279794682]
+position = Vector2(97.99999, 0.99999994)
+shape = SubResource("CapsuleShape2D_con4t")
+
+[node name="Timer" parent="." index="2" unique_id=2002592630]
+wait_time = 0.5

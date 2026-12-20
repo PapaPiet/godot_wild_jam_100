@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://86eq6buictm4"]
 
 [ext_resource type="Script" uid="uid://be48ixwndmx4r" path="res://scenes/entities/enemy/heavy_unit/heavy_unit.gd" id="1_script"]
-[ext_resource type="PackedScene" uid="uid://dpc6g1x1kp2fo" path="res://scenes/entities/projectile/projectile_enemy.tscn" id="2_projectile"]
+[ext_resource type="PackedScene" uid="uid://dyn1huvj68nnl" path="res://scenes/entities/projectile/projectile_heavy_unit.tscn" id="2_ef1jh"]
 [ext_resource type="Script" uid="uid://b6aqd8jw246hp" path="res://scenes/entities/enemy/heavy_unit/furnace_animation.gd" id="3_anim"]
 [ext_resource type="Texture2D" uid="uid://dttth3j2or4lo" path="res://assets/textures/enemies/furnace/furnace_shadow.png" id="4_shadow"]
 [ext_resource type="SpriteFrames" uid="uid://b8jlv5teqkhr4" path="res://assets/textures/enemies/furnace/frames/furnace.tres" id="5_body"]
@@ -19,12 +19,14 @@ size = Vector2(110, 160)
 collision_layer = 4
 collision_mask = 3
 script = ExtResource("1_script")
-attack_range = 230.0
+attack_range = 400.0
 nav_agent = NodePath("NavigationAgent2D")
 entity_name = "Furnace"
 description = "The furnace is a heavy unit: slow and armoured, hammer blow with a shockwave, flamethrower. Only with the door open it takes full damage"
+health = 300.0
+max_health = 300.0
 speed = 63
-projectile_scene = ExtResource("2_projectile")
+projectile_scene = ExtResource("2_ef1jh")
 muzzle = NodePath("view/flamer/nozzle")
 
 [node name="view" type="Node2D" parent="." unique_id=1887322035]
@@ -66,8 +68,11 @@ position = Vector2(-3, -21)
 shape = SubResource("RectangleShape2D_body")
 
 [node name="NavigationAgent2D" type="NavigationAgent2D" parent="." unique_id=1659711452]
-path_desired_distance = 15.0
-target_desired_distance = 15.0
+path_desired_distance = 40.0
+target_desired_distance = 40.0
+
+[node name="Timer" type="Timer" parent="NavigationAgent2D" unique_id=1967486296]
+autostart = true
 
 [node name="animation" type="Node" parent="." unique_id=1892591011 node_paths=PackedStringArray("flamer", "flame", "view", "body")]
 script = ExtResource("3_anim")
@@ -80,3 +85,5 @@ levels = Array[SpriteFrames]([ExtResource("5_body"), ExtResource("6_body_hurt"),
 step_speeds = Dictionary[StringName, float]({
 &"walk": 63.0
 })
+
+[connection signal="timeout" from="NavigationAgent2D/Timer" to="." method="_on_timer_timeout"]

@@ -1,14 +1,14 @@
 [gd_scene format=3 uid="uid://dpc6g1x1kp2fo"]
 
-[ext_resource type="PackedScene" uid="uid://c1xfuvrann75v" path="res://scenes/entities/projectile/projectile.tscn" id="1_wpnos"]
-[ext_resource type="Texture2D" uid="uid://dp7m1g88031je" path="res://assets/textures/projectile/bullet_enemy_fly.png" id="2_fly"]
+[ext_resource type="PackedScene" uid="uid://c1xfuvrann75v" path="res://scenes/entities/projectile/projectile.tscn" id="1_xqxdb"]
+[ext_resource type="Texture2D" uid="uid://dp7m1g88031je" path="res://assets/textures/projectile/bullet_enemy_fly.png" id="2_tdb6s"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_fly0"]
-atlas = ExtResource("2_fly")
+atlas = ExtResource("2_tdb6s")
 region = Rect2(0, 0, 16, 5)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_fly1"]
-atlas = ExtResource("2_fly")
+atlas = ExtResource("2_tdb6s")
 region = Rect2(16, 0, 16, 5)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_enemy"]
@@ -25,9 +25,11 @@ animations = [{
 "speed": 20.0
 }]
 
-[node name="Enemy_Projectile" unique_id=312160679 instance=ExtResource("1_wpnos")]
+[node name="Enemy_Projectile" unique_id=312160679 instance=ExtResource("1_xqxdb")]
 collision_layer = 16
 collision_mask = 3
+speed = 600.0
+damage = 10.0
 
 [node name="AnimatedSprite2D" parent="." index="0" unique_id=504738431]
 sprite_frames = SubResource("SpriteFrames_enemy")
