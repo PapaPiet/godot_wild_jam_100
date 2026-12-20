@@ -25,3 +25,4 @@ func _on_body_entered(body: Node2D) -> void:
 	if (body != shooter and body is Entity):
 		body.reduce_health(damage)
 		queue_free()
+	queue_free()
